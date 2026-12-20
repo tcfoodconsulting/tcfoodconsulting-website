@@ -193,13 +193,16 @@ function init() {
     const mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
       new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }));
     mesh.position.copy(pos); mesh.rotation.y = rotY;
+    mesh.renderOrder = 10; // immer nach Boden/Raster zeichnen
     scene.add(mesh);
     return { c, ctx: c.getContext('2d'), tex, mesh };
   }
   const panelRot = Math.atan2(camBase.x - 0, camBase.z - 0) * 0.85;
-  const P1 = makePanel(4.4, 2.6, new THREE.Vector3(-5.2, 6.4, -0.6), panelRot);
-  const P2 = makePanel(3.6, 2.2, new THREE.Vector3(3.6, 6.0, -0.4), panelRot);
-  const anchors = [new THREE.Vector3(-5.2, 5.1, -0.6), new THREE.Vector3(3.6, 4.9, -0.4)];
+  // Auf dem Handy: Tafeln tiefer und naeher zur Mitte, damit sie nicht unter den Text/Button rutschen
+  const P1Y = mobile ? 5.2 : 6.4, P2Y = mobile ? 4.9 : 6.0, P1X = mobile ? -4.3 : -5.2;
+  const P1 = makePanel(4.4, 2.6, new THREE.Vector3(P1X, P1Y, -0.6), panelRot);
+  const P2 = makePanel(3.6, 2.2, new THREE.Vector3(3.6, P2Y, -0.4), panelRot);
+  const anchors = [new THREE.Vector3(P1X, P1Y - 1.3, -0.6), new THREE.Vector3(3.6, P2Y - 1.1, -0.4)];
 
   // ---------- Kennzahlen ----------
   const kpi = { good: 1874, bad: 15, history: Array.from({ length: 40 }, (_, i) => 1180 + Math.sin(i / 3) * 40 + i * 1.6), rate: 1248, last: performance.now() };
@@ -209,7 +212,7 @@ function init() {
     // Panel 1: Output
     let { ctx, c } = P1; const W = c.width, H = c.height;
     ctx.clearRect(0, 0, W, H);
-    rr(ctx, 4, 4, W - 8, H - 8, 22); ctx.fillStyle = 'rgba(14,22,15,.8)'; ctx.fill();
+    rr(ctx, 4, 4, W - 8, H - 8, 22); ctx.fillStyle = 'rgba(14,22,15,.97)'; ctx.fill();
     ctx.strokeStyle = 'rgba(154,205,124,.55)'; ctx.lineWidth = 3; ctx.stroke();
     ctx.fillStyle = 'rgba(205,220,235,.75)'; ctx.font = '600 22px "JetBrains Mono", monospace';
     ctx.fillText('OUTPUT · LINIE 2', 34, 52);
@@ -232,7 +235,7 @@ function init() {
     // Panel 2: Qualität
     ({ ctx, c } = P2); const W2 = c.width, H2 = c.height;
     ctx.clearRect(0, 0, W2, H2);
-    rr(ctx, 4, 4, W2 - 8, H2 - 8, 22); ctx.fillStyle = 'rgba(14,22,15,.8)'; ctx.fill();
+    rr(ctx, 4, 4, W2 - 8, H2 - 8, 22); ctx.fillStyle = 'rgba(14,22,15,.97)'; ctx.fill();
     ctx.strokeStyle = 'rgba(255,181,71,.5)'; ctx.lineWidth = 3; ctx.stroke();
     ctx.fillStyle = 'rgba(205,220,235,.75)'; ctx.font = '600 22px "JetBrains Mono", monospace';
     ctx.fillText('QUALITÄT · PRÜFUNG', 34, 52);
@@ -336,7 +339,7 @@ function init() {
       camera.setViewOffset(w, h, -w * 0.24, -h * 0.06, w, h);
       camera.fov = 34;
     } else {
-      camera.setViewOffset(w, h, w * 0.04, -h * (w / h < 0.6 ? 0.34 : 0.22), w, h);
+      camera.setViewOffset(w, h, w * 0.04, -h * (w / h < 0.6 ? 0.40 : 0.26), w, h);
       camera.fov = w / h < 0.7 ? 58 : 46;
     }
     camera.updateProjectionMatrix();
@@ -375,14 +378,14 @@ function init() {
       kpi.history.push(kpi.rate); kpi.history.shift();
       drawPanels();
     }
-    P1.mesh.position.y = 6.4 + Math.sin(t * 0.8) * 0.08;
-    P2.mesh.position.y = 6.0 + Math.sin(t * 0.8 + 1.5) * 0.08;
+    P1.mesh.position.y = P1Y + Math.sin(t * 0.8) * 0.08;
+    P2.mesh.position.y = P2Y + Math.sin(t * 0.8 + 1.5) * 0.08;
 
     pointer.x += (pointer.tx - pointer.x) * 0.04; pointer.y += (pointer.ty - pointer.y) * 0.04;
     const drift = reduced ? 0 : Math.sin(t * 0.12) * 0.8;
     camera.position.set(
       camBase.x + pointer.x * 2.4 + drift,
-      camBase.y - pointer.y * 1.4 + scrollK * 3.5,
+      camBase.y - pointer.y * 1.4 + scrollK * (mobile ? 1.2 : 3.5),
       camBase.z - pointer.x * 1.2 + scrollK * 2
     );
     camera.lookAt(target.x, target.y + scrollK * 0.8, target.z);
