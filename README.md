@@ -10,9 +10,9 @@ Kontakt: info@tcfoodconsulting.de
 - Domain: https://tcfoodconsulting.de (GitHub Pages, Custom Domain)
 - Pages: https://tcfoodconsulting.github.io/tcfoodconsulting-website/
 - Repo: https://github.com/tcfoodconsulting/tcfoodconsulting-website
-- Datei: index.html (eine Datei, alles inline)
+- Dateien: index.html + assets/ (Fonts lokal, hero.js mit Three.js für die 3D-Linie, Favicon, OG-Bild)
 
 ## Für Claude / weitere Bearbeitung
-Änderungen an index.html committen und auf main pushen – GitHub Pages veröffentlicht automatisch.
+Änderungen an index.html bzw. assets/ committen und auf main pushen – GitHub Pages veröffentlicht automatisch.
 Impressum: Tim Clausen, Schlüsselstraße 22, 96047 Bamberg.
 E-Mail überall: info@tcfoodconsulting.de
