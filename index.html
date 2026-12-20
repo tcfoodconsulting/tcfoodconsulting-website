@@ -417,12 +417,12 @@ details .a{padding:0 0 26px;color:var(--muted);max-width:640px}
 .contact-info span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:2px}
 form{display:grid;gap:14px}
 .f{position:relative}
-.f input,.f textarea,.f select{width:100%;background:rgba(243,240,232,.04);border:1px solid var(--line-d);border-radius:16px;padding:24px 18px 10px;color:var(--paper);font:inherit;font-size:16px;outline:none;transition:border-color .3s,background .3s;appearance:none;-webkit-appearance:none}
+.f input,.f textarea,.f select{width:100%;background:rgba(243,240,232,.06);border:1px solid rgba(243,240,232,.2);border-radius:16px;padding:24px 18px 10px;color:var(--paper);font:inherit;font-size:16px;outline:none;transition:border-color .3s,background .3s;appearance:none;-webkit-appearance:none}
 .f textarea{min-height:140px;resize:vertical}
 .f select{padding-top:24px;background-image:linear-gradient(45deg,transparent 50%,var(--muted-d) 50%),linear-gradient(135deg,var(--muted-d) 50%,transparent 50%);background-position:calc(100% - 22px) 55%,calc(100% - 16px) 55%;background-size:6px 6px;background-repeat:no-repeat}
 .f select option{background:var(--navy);color:var(--paper)}
 .f input:focus,.f textarea:focus,.f select:focus{border-color:var(--mint);background:rgba(154,205,124,.05)}
-.f label{position:absolute;left:19px;top:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);pointer-events:none}
+.f label{position:absolute;left:19px;top:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c7cec4;pointer-events:none}
 .form-note{font-size:13px;color:var(--muted-d)}
 form .btn{justify-self:start;margin-top:4px}
 @media (max-width:980px){.contact-grid{grid-template-columns:1fr;gap:50px}}
@@ -926,8 +926,12 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   const feed = $('#feed');
   const EV = [['ok', 'Formatwechsel abgeschlossen – 11 min'], ['warn', 'Stillstand Verpackung: Folienriss'], ['ok', 'Schicht im Ziel: 103 %'], ['ok', 'Linie 2 wieder in Produktion'], ['warn', 'Ausschuss Prüfung leicht erhöht'], ['ok', 'Qualitätsprüfung i. O.']];
   let evi = 0, stopMin = 14, dashTimer = null;
+  // Simulierte Uhr der Spätschicht (14–22 Uhr), unabhängig von der echten Uhrzeit
+  let simMin = 18 * 60 + 37;
   function addEv() {
-    const [k, t] = EV[evi++ % EV.length]; const now = new Date();
+    const [k, t] = EV[evi++ % EV.length];
+    simMin += 4 + Math.floor(Math.random() * 9); if (simMin > 21 * 60 + 50) simMin = 14 * 60 + 12 + Math.floor(Math.random() * 20);
+    const now = { getHours: () => Math.floor(simMin / 60), getMinutes: () => simMin % 60 };
     const el = document.createElement('div'); el.className = 'ev' + (k === 'warn' ? ' warn' : '');
     el.innerHTML = `<i></i>${t}<time>${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}</time>`;
     feed.prepend(el); while (feed.children.length > 3) feed.lastChild.remove();
