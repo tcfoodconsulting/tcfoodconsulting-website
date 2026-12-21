@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TC Food Consulting | Produktionsberatung für Lebensmittelbetriebe | Tim Clausen, Bamberg</title>
 <meta name="claude:search" content="Website einer Produktionsberatung für Lebensmittelbetriebe mit animierter 3D-Produktionslinie im Kopfbereich. Besucher lesen Leistungen, wählen ihre Ausgangslage in einer interaktiven Diagnose, sehen ein Live-Kennzahlen-Dashboard als Beispiel und nehmen Kontakt auf. Dunkles Navy mit Mint-Akzent und hellen Sandtönen, Serifen-Überschriften. Beraterseite, Landingpage, Firmenwebsite.">
-<meta name="description" content="Mehr Leistung, stabile Qualität und ruhigere Schichten für mittelständische Lebensmittelbetriebe in Franken und Bayern. Beratung von Tim Clausen: aus der Produktion, für die Produktion.">
+<meta name="description" content="Mehr Leistung, stabile Qualität und ruhigere Schichten für mittelständische Lebensmittelbetriebe in Franken und ganz Bayern. Beratung von Tim Clausen: aus der Produktion, für die Produktion.">
 <meta name="theme-color" content="#0b100c">
 <link rel="canonical" href="https://tcfoodconsulting.de/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="TC Food Consulting">
 <meta property="og:title" content="TC Food Consulting: Ihre Produktion kann mehr.">
-<meta property="og:description" content="Leistung, Qualität und Stabilität für mittelständische Lebensmittelbetriebe in Franken und Bayern.">
+<meta property="og:description" content="Leistung, Qualität und Stabilität für mittelständische Lebensmittelbetriebe in Franken und ganz Bayern.">
 <meta property="og:url" content="https://tcfoodconsulting.de/">
 <meta property="og:image" content="https://tcfoodconsulting.de/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,7 +22,7 @@
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="modulepreload" href="assets/three.module.min.js">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"TC Food Consulting","url":"https://tcfoodconsulting.de/","email":"info@tcfoodconsulting.de","founder":{"@type":"Person","name":"Tim Clausen"},"address":{"@type":"PostalAddress","streetAddress":"Schlüsselstraße 22","postalCode":"96047","addressLocality":"Bamberg","addressCountry":"DE"},"areaServed":["Franken","Bayern"],"description":"Produktionsberatung für mittelständische Lebensmittelbetriebe: Leistung, Qualität, Stabilität und Digitalisierung der Produktion."}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"TC Food Consulting","url":"https://tcfoodconsulting.de/","email":"info@tcfoodconsulting.de","founder":{"@type":"Person","name":"Tim Clausen"},"address":{"@type":"PostalAddress","streetAddress":"Schlüsselstraße 22","postalCode":"96047","addressLocality":"Bamberg","addressCountry":"DE"},"areaServed":"Bayern","description":"Produktionsberatung für mittelständische Lebensmittelbetriebe: Leistung, Qualität, Stabilität und Digitalisierung der Produktion."}
 </script>
 <style>
 @font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -54,6 +54,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 .dark .eyebrow,.diag .eyebrow,.ki .eyebrow{color:var(--mint)}
 h1,h2,h3{font-weight:400;letter-spacing:-.01em}
+h1,h2,h3,p,blockquote,li,summary{overflow-wrap:break-word}
+h1,h2,.statement p{hyphens:auto;-webkit-hyphens:auto}
 h2{font-family:var(--serif);font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin:18px 0 0}
 h1 em{font-style:italic;color:var(--mint-deep)}
 h2 em,h3 em{font-style:normal;color:inherit}
@@ -171,11 +173,11 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 
 /* STATEMENT */
 .statement{padding:clamp(100px,14vw,200px) 0}
-.statement p{font-family:var(--serif);font-size:clamp(32px,4.4vw,64px);line-height:1.12;max-width:1100px;letter-spacing:-.01em}
+.statement p{font-family:var(--serif);font-size:clamp(28px,4.4vw,64px);line-height:1.12;max-width:1100px;letter-spacing:-.01em}
 .statement .word{color:rgba(14,23,38,.16);transition:color .5s}
 .statement .word.on{color:var(--text)}
 .statement .word.hl.on{color:var(--mint-deep);font-style:italic}
-.statement .sig{margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;color:var(--muted)}
+.statement .sig{margin-top:44px;color:var(--muted)}
 
 /* HEBEL */
 .levers{padding:0 0 clamp(90px,12vw,160px)}
@@ -712,7 +714,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <span class="w"><span style="--i:0">Ihre</span></span> <span class="w"><span style="--i:1">Produktion</span></span><br>
       <span class="w"><span style="--i:2">kann</span></span> <span class="w"><span style="--i:3"><em>mehr.</em></span></span>
     </h1>
-    <p class="hero-sub" data-reveal style="--d:6"><strong>Analysen vor Ort, Shopfloor-Systeme, Führungskräfte und Projekte, die zu Ende gebracht werden</strong>. Für mittelständische Lebensmittelbetriebe in Franken und Bayern. Erarbeitet mit Ihrem Team, immer auditkonform.</p>
+    <p class="hero-sub" data-reveal style="--d:6"><strong>Analysen vor Ort, Shopfloor-Systeme, Führungskräfte und Projekte, die zu Ende gebracht werden</strong>. Für mittelständische Lebensmittelbetriebe in Franken und ganz Bayern. Erarbeitet mit Ihrem Team, immer auditkonform.</p>
     <div class="hero-cta" data-reveal style="--d:7">
       <a class="btn btn-primary magnetic" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Erstgespräch buchen <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#diagnose">Wo drückt es bei Ihnen?</a>
@@ -722,7 +724,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="wrap">
       <div class="facts" data-reveal style="--d:9">
         <div><span>Betriebsgröße</span>50 bis 500 Mitarbeitende</div>
-        <div><span>Einsatzgebiet</span>Franken &amp; Bayern</div>
+        <div><span>Einsatzgebiet</span>Franken &amp; ganz Bayern</div>
         <div><span>Arbeitsweise</span>Vor Ort, an der Linie</div>
       </div>
       <div class="live-chip" data-reveal style="--d:10" aria-hidden="true">
@@ -770,7 +772,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="lever-grid">
       <article class="lever tilt" data-reveal style="--d:1">
         <div class="lever-viz" aria-hidden="true">
-          <svg viewBox="0 0 300 120"><path d="M30 100 A70 70 0 0 1 170 100" fill="none" stroke="rgba(14,23,38,.1)" stroke-width="10" stroke-linecap="round"/><path class="gauge" d="M30 100 A70 70 0 0 1 170 100" fill="none" stroke="#1f5a17" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><line class="needle" x1="100" y1="100" x2="100" y2="44" stroke="#0e1726" stroke-width="3" stroke-linecap="round" style="transform-origin:100px 100px;transform:rotate(-90deg)"/><circle cx="100" cy="100" r="6" fill="#0e1726"/><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">OUTPUT</text><text class="gauge-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">+0 %</text></svg>
+          <svg viewBox="0 0 300 120"><path d="M30 100 A70 70 0 0 1 170 100" fill="none" stroke="rgba(14,23,38,.1)" stroke-width="10" stroke-linecap="round"/><path class="gauge" d="M30 100 A70 70 0 0 1 170 100" fill="none" stroke="#1f5a17" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><line class="needle" x1="100" y1="100" x2="100" y2="44" stroke="#0e1726" stroke-width="3" stroke-linecap="round" style="transform-origin:100px 100px;transform:rotate(-90deg)"/><circle cx="100" cy="100" r="6" fill="#0e1726"/><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">OUTPUT</text><text class="gauge-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">Ist</text></svg>
         </div>
         <span class="num">Leistung</span>
         <h3>Mehr Output.</h3>
@@ -780,7 +782,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       </article>
       <article class="lever tilt" data-reveal style="--d:2">
         <div class="lever-viz" aria-hidden="true">
-          <svg viewBox="0 0 300 120"><g class="dots"></g><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">AUSSCHUSS</text><text class="q-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">−0 %</text></svg>
+          <svg viewBox="0 0 300 120"><g class="dots"></g><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">AUSSCHUSS</text><text class="q-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">Ist</text></svg>
         </div>
         <span class="num">Qualität</span>
         <h3>Weniger Ausschuss.</h3>
@@ -946,7 +948,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="ki-part" id="machPart">
       <header>
         <h3>Alle Anlagen<br>auf einen Blick.</h3>
-        <p>Herstellerunabhängig: Wir greifen die relevanten Daten jeder Anlage ab, egal von welchem Hersteller und aus welchem Baujahr, und zeigen sie live, statt sie in Steuerungen und Excel-Listen zu verstecken.</p>
+        <p>Herstellerunabhängig: Die relevanten Daten jeder Anlage werden abgegriffen, egal von welchem Hersteller und aus welchem Baujahr, und live angezeigt, statt sie in Steuerungen und Excel-Listen zu verstecken.</p>
       </header>
       <div class="mach">
         <div class="ki-card m-box">
@@ -1041,11 +1043,11 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <p data-reveal>Mit TC Food Consulting begleite ich <strong>ausgewählte Mandate</strong>: pragmatisch, direkt und mit Verantwortung für das Ergebnis, nicht nur für die Empfehlung. Sie sprechen immer mit mir, nicht mit einem wechselnden Beraterteam.</p>
         <div class="timeline" id="timeline">
           <i class="tl-bar" id="tlBar"></i>
-          <div class="tl"><span>Der Anfang</span><b>Mit 15 die eigene kleine Lebensmittelmarke</b><p>Vegane Cookies, selbst produziert und an Cafés und den Handel verkauft. Daher kommt das „TC“.</p></div>
+          <div class="tl"><span>Der Anfang</span><b>Mit 15 die eigene kleine Lebensmittelmarke</b><p>Vegane Cookies, selbst produziert und an Cafés, Onlineshops und den Handel verkauft.</p></div>
           <div class="tl"><span>Das Handwerk</span><b>Fachkraft für Lebensmitteltechnik</b><p>Ausbildung und Arbeit als Maschinen- und Anlagenführer. Produktion von der Linie aus verstehen.</p></div>
           <div class="tl"><span>Die Führung</span><b>Stellv. Produktionsleitung, dann Produktionsleitung</b><p>Verantwortung für bis zu 250 Mitarbeitende: Anläufe neuer Linien, Shopfloor-Management, Führungskräfteentwicklung, Audits.</p></div>
-          <div class="tl"><span>Die Digitalisierung</span><b>Daten an die Linie</b><p>Maschinendaten, Live-Kennzahlen und KI-Anwendungen im laufenden Produktionsbetrieb eingeführt.</p></div>
-          <div class="tl now"><span>Heute</span><b>TC Food Consulting</b><p>Analysen, Projekte und Interim-Mandate für Lebensmittelbetriebe in Franken und Bayern.</p></div>
+          <div class="tl"><span>Die Digitalisierung</span><b>Daten an die Linie</b><p>Maschinendaten, Live-Kennzahlen und KI-Anwendungen im laufenden Produktionsbetrieb aufgebaut.</p></div>
+          <div class="tl now"><span>Heute</span><b>TC Food Consulting</b><p>Analysen, Projekte und Interim-Mandate für Lebensmittelbetriebe in Franken und ganz Bayern.</p></div>
         </div>
         <div class="principles" data-reveal>
           <span>Ein Ansprechpartner</span><span>Ergebnis vor Empfehlung</span><span>Klein starten, dann skalieren</span><span>Ehrliche Zahlen</span>
@@ -1084,7 +1086,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <h2 id="faq-h" data-reveal style="--d:1">Kurz <em>beantwortet.</em></h2>
     </div>
     <div data-reveal style="--d:2">
-      <details><summary>Für welche Betriebe passt das?<span class="pm"></span></summary><div class="a">Für mittelständische Lebensmittelbetriebe mit eigener Produktion, grob 50 bis 500 Mitarbeitende, vor allem in Franken und Bayern. Ob Backwaren, Tiefkühl oder Feinkost ist zweitrangig. Wichtig ist eine Produktion, die mehr leisten, gleichmäßiger liefern oder ruhiger laufen soll.</div></details>
+      <details><summary>Für welche Betriebe passt das?<span class="pm"></span></summary><div class="a">Für mittelständische Lebensmittelbetriebe mit eigener Produktion, grob 50 bis 500 Mitarbeitende, vor allem in Franken und ganz Bayern. Ob Backwaren, Tiefkühl oder Feinkost ist zweitrangig. Wichtig ist eine Produktion, die mehr leisten, gleichmäßiger liefern oder ruhiger laufen soll.</div></details>
       <details><summary>Geht es auch ohne Digitalisierung?<span class="pm"></span></summary><div class="a">Ja. Der größte Teil meiner Arbeit hat mit Abläufen, Führung und Organisation zu tun. Digitale Werkzeuge kommen nur dort dazu, wo sie im Alltag wirklich helfen.</div></details>
       <details><summary>Wie viel Zeit verbringen Sie bei uns im Betrieb?<span class="pm"></span></summary><div class="a">So viel wie nötig, so wenig wie möglich. Am Anfang bin ich häufiger vor Ort, um Abläufe und Leute kennenzulernen. Danach arbeiten wir in einem festen Rhythmus, der zu Ihrem Betrieb passt. Ihre Führungskräfte übernehmen Schritt für Schritt.</div></details>
       <details><summary>Übernehmen Sie auch die Projektleitung?<span class="pm"></span></summary><div class="a">Ja. Ob Anlauf einer neuen Linie, Einführung von Shopfloor-Management oder Umstrukturierung: Ich übernehme die Verantwortung für das Projekt und steuere es mit Ihrem Team durch, bis das Ergebnis im Alltag angekommen ist.</div></details>
@@ -1108,7 +1110,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <div style="margin-top:36px"><a class="mail-big" href="mailto:info@tcfoodconsulting.de">info@tcfoodconsulting.de <span>↗</span></a></div>
         <button class="copy" id="copyMail" type="button">Adresse kopieren</button>
         <div class="contact-info">
-          <div><span>Sitz</span>Bamberg, Einsatz in Franken und Bayern</div>
+          <div><span>Sitz</span>Bamberg, Einsatz in Franken und ganz Bayern</div>
           <div><span>Antwort</span>In der Regel innerhalb eines Werktags</div>
         </div>
       </div>
@@ -1418,7 +1420,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     const g = $('.gauge'), nd = $('.needle'), gv = $('.gauge-val');
     let t0 = null;
     const step = ts => { t0 ??= ts; const p = Math.min(1, (ts - t0) / 1800), e = 1 - Math.pow(1 - p, 3);
-      g.style.strokeDashoffset = 100 - 78 * e; nd.style.transform = `rotate(${-90 + 140 * e}deg)`; gv.textContent = '+' + Math.round(18 * e) + ' %';
+      g.style.strokeDashoffset = 100 - 78 * e; nd.style.transform = `rotate(${-90 + 140 * e}deg)`; gv.textContent = e > .5 ? 'steigt' : 'Ist';
       if (p < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step); }, () => {
     // Qualität: Punkte, die grün werden
@@ -1426,7 +1428,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     for (let r = 0; r < 4; r++) for (let c = 0; c < 9; c++) html += `<circle cx="${22 + c * 18}" cy="${30 + r * 20}" r="5.5" fill="${(r * 9 + c) % 5 === 2 ? '#ffb547' : 'rgba(14,23,38,.12)'}"/>`;
     dg.innerHTML = html;
     const cs = $$('circle', dg); let k = 0;
-    const iv = setInterval(() => { if (k >= cs.length) { clearInterval(iv); return; } cs[k].setAttribute('fill', '#1f5a17'); k++; qv.textContent = '−' + Math.round(k / cs.length * 42) + ' %'; }, 45); }, () => {
+    const iv = setInterval(() => { if (k >= cs.length) { clearInterval(iv); return; } cs[k].setAttribute('fill', '#1f5a17'); k++; qv.textContent = k > cs.length / 2 ? 'sinkt' : 'Ist'; }, 45); }, () => {
     // Stabilität: Welle beruhigt sich
     const wave = $('.wave'), sv = $('.s-val'); let a = 1, t = 0;
     const wstep = () => { t += .06; a = Math.max(.08, a * .985); let d = '';
