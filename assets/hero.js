@@ -1,4 +1,4 @@
-// TC Food Consulting – 3D-Szene im Hero: eine stilisierte Produktionslinie,
+// TC Food Consulting: 3D-Szene im Hero: eine stilisierte Produktionslinie,
 // deren Daten live nach oben in Kennzahlen-Tafeln steigen.
 import * as THREE from './three.module.min.js';
 

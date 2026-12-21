@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TC Food Consulting – Produktionsberatung für Lebensmittelbetriebe | Tim Clausen, Bamberg</title>
+<title>TC Food Consulting | Produktionsberatung für Lebensmittelbetriebe | Tim Clausen, Bamberg</title>
 <meta name="claude:search" content="Website einer Produktionsberatung für Lebensmittelbetriebe mit animierter 3D-Produktionslinie im Kopfbereich. Besucher lesen Leistungen, wählen ihre Ausgangslage in einer interaktiven Diagnose, sehen ein Live-Kennzahlen-Dashboard als Beispiel und nehmen Kontakt auf. Dunkles Navy mit Mint-Akzent und hellen Sandtönen, Serifen-Überschriften. Beraterseite, Landingpage, Firmenwebsite.">
-<meta name="description" content="Mehr Leistung, stabile Qualität und ruhigere Schichten für mittelständische Lebensmittelbetriebe in Franken und Bayern. Beratung von Tim Clausen – aus der Produktion, für die Produktion.">
+<meta name="description" content="Mehr Leistung, stabile Qualität und ruhigere Schichten für mittelständische Lebensmittelbetriebe in Franken und Bayern. Beratung von Tim Clausen: aus der Produktion, für die Produktion.">
 <meta name="theme-color" content="#0b100c">
 <link rel="canonical" href="https://tcfoodconsulting.de/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="TC Food Consulting">
-<meta property="og:title" content="TC Food Consulting – Ihre Produktion kann mehr.">
+<meta property="og:title" content="TC Food Consulting: Ihre Produktion kann mehr.">
 <meta property="og:description" content="Leistung, Qualität und Stabilität für mittelständische Lebensmittelbetriebe in Franken und Bayern.">
 <meta property="og:url" content="https://tcfoodconsulting.de/">
 <meta property="og:image" content="https://tcfoodconsulting.de/assets/og.jpg">
@@ -49,14 +49,15 @@ a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ::selection{background:var(--mint);color:var(--ink)}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-.mono{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.eyebrow::before{content:"";width:22px;height:1px;background:currentColor;opacity:.6}
-.dark .eyebrow{color:var(--muted-d)}
+.mono{font-size:13.5px;font-weight:600;letter-spacing:.01em}
+.eyebrow{display:inline-block;font-size:15px;font-weight:600;letter-spacing:.01em;color:var(--mint-deep)}
+
+.dark .eyebrow,.diag .eyebrow,.ki .eyebrow{color:var(--mint)}
 h1,h2,h3{font-weight:400;letter-spacing:-.01em}
 h2{font-family:var(--serif);font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin:18px 0 0}
-h2 em,h1 em{font-style:italic;color:var(--mint-deep)}
-.dark h2 em,.dark h1 em,.diag h2 em,.digital h2 em{color:var(--mint)}
+h1 em{font-style:italic;color:var(--mint-deep)}
+h2 em,h3 em{font-style:normal;color:inherit}
+.dark h1 em{color:var(--mint)}
 .lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:620px;margin-top:22px}
 .dark .lead{color:var(--muted-d)}
 section{position:relative}
@@ -138,7 +139,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .hero-meta .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
 .facts{display:flex;gap:44px}
 .facts div{font-size:14px;color:var(--paper)}
-.facts span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:4px}
+.facts span{display:block;font-size:10.5px;letter-spacing:.01em;color:var(--muted-d);margin-bottom:4px;font-weight:600}
 .live-chip{display:flex;align-items:center;gap:14px;padding:12px 18px;border:1px solid var(--line-d);border-radius:14px;background:rgba(11,16,12,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-family:var(--mono);font-size:12px;color:var(--muted-d);letter-spacing:.06em}
 .live-chip b{color:var(--paper);font-weight:600;font-size:13px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(154,205,124,.6);animation:ping 2s infinite}
@@ -165,7 +166,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .marquee{background:var(--ink);color:var(--muted-d);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;padding:22px 0}
 .marquee-track{display:flex;gap:56px;width:max-content;animation:marq 40s linear infinite}
 .marquee span{font-family:var(--serif);font-size:30px;color:var(--paper);white-space:nowrap;display:flex;align-items:center;gap:56px}
-.marquee span::after{content:"✳";font-size:16px;color:var(--mint)}
+.marquee span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint);opacity:.7}
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* STATEMENT */
@@ -181,14 +182,14 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .lever-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px}
 .lever{position:relative;background:#fbfaf6;border:1px solid var(--line-l);border-radius:26px;padding:34px 30px 30px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease);transform-style:preserve-3d}
 .lever:hover{box-shadow:0 30px 60px -30px rgba(14,23,38,.35)}
-.lever .num{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.14em}
+.lever .num{font-size:14px;font-weight:600;color:var(--mint-deep)}
 .lever h3{font-family:var(--serif);font-size:44px;line-height:1;margin:22px 0 12px}
 .lever p{color:var(--muted);font-size:16px}
 .lever ul{list-style:none;margin-top:22px;border-top:1px solid var(--line-l)}
 .lever li{padding:12px 0;border-bottom:1px solid var(--line-l);font-size:15px;display:flex;gap:12px}
 .lever li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--mint-deep);margin-top:9px}
 .lever .when{margin-top:20px;font-size:14px;color:var(--muted);background:var(--paper);border-radius:14px;padding:14px 16px}
-.lever .when b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--text);margin-bottom:4px;font-weight:600}
+.lever .when b{display:block;font-size:11px;letter-spacing:.01em;color:var(--text);margin-bottom:4px;font-weight:600}
 .lever-viz{height:120px;margin:-6px -6px 6px;position:relative}
 .lever-viz svg{width:100%;height:100%;overflow:visible}
 @media (max-width:980px){.lever-grid{grid-template-columns:1fr}}
@@ -211,9 +212,9 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .answer .chain{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0}
 .answer .chain div{border-top:2px solid var(--line-d);padding-top:12px;font-size:14px;color:#c7cec4}
 .answer .chain div:nth-child(3){border-color:var(--mint)}
-.answer .chain span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:6px}
+.answer .chain span{display:block;font-size:10.5px;letter-spacing:.01em;color:var(--muted-d);margin-bottom:6px;font-weight:600}
 .answer .out{background:rgba(154,205,124,.08);border-radius:14px;padding:16px 18px;font-size:15px;color:var(--paper)}
-.answer .out b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:4px;font-weight:600}
+.answer .out b{display:block;font-size:11px;letter-spacing:.01em;color:var(--mint);margin-bottom:4px;font-weight:600}
 .answer-body{transition:opacity .35s,transform .45s var(--ease)}
 .answer-body.swap{opacity:0;transform:translateY(10px)}
 @media (max-width:980px){.diag-grid{grid-template-columns:1fr}.answer{position:relative;top:0;min-height:0;padding:28px}.answer .chain{grid-template-columns:1fr}}
@@ -261,7 +262,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 /* Fähigkeiten */
 .caps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:clamp(80px,10vw,130px)}
 .cap{border:1px solid var(--line-d);border-radius:24px;padding:30px;background:rgba(243,240,232,.02);display:flex;flex-direction:column}
-.cap .mono{color:var(--mint)}
+.cap .mono{color:var(--mint);font-weight:600}
 .cap h3{font-family:var(--serif);font-size:32px;line-height:1.05;margin:14px 0 12px}
 .cap p{color:#c7cec4;font-size:15.5px}
 .chat{margin-top:auto;padding-top:22px}
@@ -275,7 +276,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 @keyframes blink{50%{opacity:0}}
 .mini-kpi{margin-top:auto;padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .mini-kpi div{border-radius:14px;background:#0d140e;border:1px solid var(--line-d);padding:14px}
-.mini-kpi span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--muted-d)}
+.mini-kpi span{font-size:10px;letter-spacing:.01em;color:var(--muted-d);font-weight:600}
 .mini-kpi b{display:block;font-size:24px;font-weight:600;margin-top:4px;font-variant-numeric:tabular-nums}
 .docs{margin-top:auto;padding-top:22px;display:flex;flex-direction:column;gap:8px}
 .doc{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:#0d140e;border:1px solid var(--line-d);font-size:14px;transform:translateX(0);transition:transform .5s var(--ease),border-color .5s}
@@ -293,7 +294,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .svc{border-bottom:1px solid var(--line-d);position:relative}
 .svc::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .svc:hover::before,.svc.open::before{transform:scaleX(1)}
-.svc-h{width:100%;display:grid;grid-template-columns:70px 1fr auto 44px;gap:24px;align-items:center;padding:30px 0;text-align:left}
+.svc-h{width:100%;display:grid;grid-template-columns:1fr auto 44px;gap:24px;align-items:center;padding:30px 0;text-align:left}
 .svc-h .n{font-family:var(--mono);font-size:13px;color:var(--muted-d)}
 .svc-h h3{font-family:var(--serif);font-size:clamp(28px,3.4vw,48px);line-height:1.02;transition:transform .5s var(--ease),color .3s}
 .svc:hover .svc-h h3{transform:translateX(10px)}
@@ -306,14 +307,15 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .svc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
 .svc.open .svc-b{grid-template-rows:1fr}
 .svc-b>div{overflow:hidden}
-.svc-in{display:grid;grid-template-columns:70px 1.2fr 1fr;gap:24px;padding:0 0 36px}
-.svc-in ul{list-style:none;grid-column:2}
+.svc-in>span:first-child,.svc-h .n{display:none}
+.svc-in{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;padding:0 0 36px}
+.svc-in ul{list-style:none}
 .svc-in li{padding:11px 0;border-top:1px solid var(--line-d);color:#c7cec4;display:flex;gap:12px}
 .svc-in li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--mint);margin-top:10px}
 .svc-in .res{align-self:start;background:rgba(154,205,124,.08);border:1px solid rgba(154,205,124,.25);border-radius:18px;padding:20px 22px}
-.svc-in .res span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:6px}
+.svc-in .res span{display:block;font-size:11px;letter-spacing:.01em;color:var(--mint);margin-bottom:6px;font-weight:600}
 .svc-in .res p{font-family:var(--serif);font-size:24px;line-height:1.2}
-@media (max-width:900px){.svc-h{grid-template-columns:40px 1fr 44px;gap:14px;padding:24px 0}.svc-h .k{display:none}.svc-in{grid-template-columns:1fr;padding-left:54px}.svc-in ul{grid-column:auto}}
+@media (max-width:900px){.svc-h{grid-template-columns:1fr 44px;gap:14px;padding:24px 0}.svc-h .k{display:none}.svc-in{grid-template-columns:1fr;padding-left:0}.svc-in ul{grid-column:auto}}
 
 /* AUDIT */
 .audit{background:var(--paper-2);padding:clamp(90px,11vw,150px) 0}
@@ -352,16 +354,16 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .ki{padding:clamp(100px,12vw,170px) 0;background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
 .ki::before{content:"";position:absolute;width:1100px;height:1100px;left:-400px;top:-300px;background:radial-gradient(closest-side,rgba(154,205,124,.08),transparent);pointer-events:none}
 .ki .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad);position:relative}
-.ki .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
-.ki .eyebrow::before{content:"";width:22px;height:1px;background:currentColor;opacity:.6}
+
+
 .ki h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin-top:18px;letter-spacing:-.01em}
-.ki h2 em,.ki h3 em{font-style:italic;color:var(--mint)}
+
 .ki .lead{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:660px;margin-top:22px}
 .ki-part{margin-top:clamp(80px,10vw,130px)}
 .ki-part>header{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
 .ki-part h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,46px);line-height:1.05}
 .ki-part header p{color:var(--soft);font-size:16px}
-.ki-k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.ki-k{font-size:13.5px;font-weight:600;color:var(--muted-d)}
 .ki-card{background:linear-gradient(180deg,#131c15,#0d140e);border:1px solid var(--line-d);border-radius:24px}
 .ki-note{font-size:12.5px;color:var(--muted-d);margin-top:14px}
 @media (max-width:900px){.ki-part>header{grid-template-columns:1fr;gap:12px}}
@@ -430,7 +432,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .bi-card.on{opacity:1}
 #biSend.on{border-color:rgba(154,205,124,.55);background:rgba(154,205,124,.07)}
 #biBack.on{border-color:rgba(255,181,71,.55);background:rgba(255,181,71,.06)}
-.bi-card .tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--mint)}
+.bi-card .tag{font-size:11px;letter-spacing:.01em;color:var(--mint);font-weight:600}
 #biBack .tag{color:var(--amber)}
 .bi-card b{display:block;font-size:14.5px;margin:6px 0 10px;font-weight:600}
 .bi-card ul{list-style:none}
@@ -589,7 +591,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .tl{position:relative;padding-bottom:26px}
 .tl::before{content:"";position:absolute;left:-30px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:1.5px solid var(--muted);transition:all .4s}
 .tl.on::before{background:var(--mint-deep);border-color:var(--mint-deep)}
-.tl span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.tl span{font-size:11px;letter-spacing:.01em;color:var(--muted);font-weight:600}
 .tl b{display:block;font-size:18px;font-weight:600;margin-top:2px}
 .tl p{font-size:15px;color:var(--muted)}
 .tl.now b{color:var(--mint-deep)}
@@ -608,7 +610,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .proc.in .p-step .n{background:var(--text);color:var(--paper);border-color:var(--text)}
 .p-step h3{font-family:var(--serif);font-size:32px;margin:24px 0 10px;line-height:1.05}
 .p-step p{color:var(--muted);font-size:15.5px}
-.p-step .dur{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint-deep)}
+.p-step .dur{display:inline-block;margin-top:14px;font-size:11px;letter-spacing:.01em;color:var(--mint-deep);font-weight:600}
 @media (max-width:980px){.proc{grid-template-columns:1fr;gap:34px;padding-left:76px}.proc-line{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}.proc-line i{transform:scaleY(0);transform-origin:top}.proc.in .proc-line i{transform:scaleY(1)}.p-step .n{position:absolute;left:-76px;top:0}.p-step h3{margin-top:8px}}
 
 /* FAQ */
@@ -636,7 +638,7 @@ details .a{padding:0 0 26px;color:var(--muted);max-width:640px}
 .copy{margin-top:16px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--muted-d);border:1px solid var(--line-d);padding:8px 14px;border-radius:999px;transition:all .3s}
 .copy:hover{color:var(--paper);border-color:var(--paper)}
 .contact-info{margin-top:40px;display:grid;gap:18px;color:#c7cec4;font-size:15.5px}
-.contact-info span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:2px}
+.contact-info span{display:block;font-size:10.5px;letter-spacing:.01em;color:var(--muted-d);margin-bottom:2px;font-weight:600}
 form{display:grid;gap:14px}
 .f{position:relative}
 .f input,.f textarea,.f select{width:100%;background:rgba(243,240,232,.06);border:1px solid rgba(243,240,232,.2);border-radius:16px;padding:24px 18px 10px;color:var(--paper);font:inherit;font-size:16px;outline:none;transition:border-color .3s,background .3s;appearance:none;-webkit-appearance:none}
@@ -644,7 +646,7 @@ form{display:grid;gap:14px}
 .f select{padding-top:24px;background-image:linear-gradient(45deg,transparent 50%,var(--muted-d) 50%),linear-gradient(135deg,var(--muted-d) 50%,transparent 50%);background-position:calc(100% - 22px) 55%,calc(100% - 16px) 55%;background-size:6px 6px;background-repeat:no-repeat}
 .f select option{background:var(--navy);color:var(--paper)}
 .f input:focus,.f textarea:focus,.f select:focus{border-color:var(--mint);background:rgba(154,205,124,.05)}
-.f label{position:absolute;left:19px;top:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c7cec4;pointer-events:none}
+.f label{position:absolute;left:19px;top:8px;font-size:11px;letter-spacing:.01em;color:#c7cec4;pointer-events:none;font-weight:600}
 .form-note{font-size:13px;color:var(--muted-d)}
 form .btn{justify-self:start;margin-top:4px}
 @media (max-width:980px){.contact-grid{grid-template-columns:1fr;gap:50px}}
@@ -685,7 +687,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 <a class="skip" href="#top">Zum Inhalt springen</a>
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="TC Food Consulting – zum Seitenanfang">
+    <a class="brand" href="#top" aria-label="TC Food Consulting, zum Seitenanfang">
       <svg viewBox="0 0 538 665" aria-hidden="true"><use href="#tcmark"/></svg>
       <span class="wm"><b><i>TC</i> Food Consulting</b><small>Food Industry · Operations · Digital Transformation</small></span>
     </a>
@@ -710,7 +712,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <span class="w"><span style="--i:0">Ihre</span></span> <span class="w"><span style="--i:1">Produktion</span></span><br>
       <span class="w"><span style="--i:2">kann</span></span> <span class="w"><span style="--i:3"><em>mehr.</em></span></span>
     </h1>
-    <p class="hero-sub" data-reveal style="--d:6"><strong>Analysen vor Ort, Shopfloor-Systeme, Führungskräfte und Projekte, die zu Ende gebracht werden</strong> – für mittelständische Lebensmittelbetriebe in Franken und Bayern. Erarbeitet mit Ihrem Team, immer auditkonform.</p>
+    <p class="hero-sub" data-reveal style="--d:6"><strong>Analysen vor Ort, Shopfloor-Systeme, Führungskräfte und Projekte, die zu Ende gebracht werden</strong>. Für mittelständische Lebensmittelbetriebe in Franken und Bayern. Erarbeitet mit Ihrem Team, immer auditkonform.</p>
     <div class="hero-cta" data-reveal style="--d:7">
       <a class="btn btn-primary magnetic" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Erstgespräch buchen <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#diagnose">Wo drückt es bei Ihnen?</a>
@@ -719,7 +721,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   <div class="hero-meta">
     <div class="wrap">
       <div class="facts" data-reveal style="--d:9">
-        <div><span>Betriebsgröße</span>50–500 Mitarbeitende</div>
+        <div><span>Betriebsgröße</span>50 bis 500 Mitarbeitende</div>
         <div><span>Einsatzgebiet</span>Franken &amp; Bayern</div>
         <div><span>Arbeitsweise</span>Vor Ort, an der Linie</div>
       </div>
@@ -744,7 +746,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   <div class="wrap">
     <span class="eyebrow" data-reveal>Worum es geht</span>
     <p id="statement" style="margin-top:28px">Die meisten Betriebe haben kein Technikproblem. Sie haben ein Problem mit allem, was um die Technik herum passiert: Übergaben, Anläufe, Wissen in wenigen Köpfen. Genau dort liegt die *Leistung,* die Ihnen jeden Tag fehlt.</p>
-    <div class="sig" data-reveal><span class="mono">Tim Clausen</span> — Gründer, TC Food Consulting</div>
+    <div class="sig" data-reveal><span class="mono">Tim Clausen</span>, Gründer von TC Food Consulting</div>
   </div>
 </section>
 
@@ -753,8 +755,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 <section class="services dark" id="leistungen" aria-labelledby="leist-h">
   <div class="wrap">
     <span class="eyebrow" data-reveal>Leistungen</span>
-    <h2 id="leist-h" data-reveal style="--d:1">Was ich für Ihren<br>Betrieb <em>tue.</em></h2>
-    <p class="lead" data-reveal style="--d:2">Von der ehrlichen Bestandsaufnahme bis zum Projekt, das ich selbst übernehme und durchsteuere. Vor Ort, mit Ihren Leuten – und so, dass es im nächsten Audit besteht.</p>
+    <h2 id="leist-h" data-reveal style="--d:1">Was ich für Ihren<br>Betrieb <em>leiste.</em></h2>
+    <p class="lead" data-reveal style="--d:2">Von der ehrlichen Bestandsaufnahme bis zum Projekt, das ich selbst übernehme und durchsteuere. Vor Ort, mit Ihren Leuten und so, dass es im nächsten Audit besteht.</p>
     <div class="svc-list" id="svcList"></div>
   </div>
 </section>
@@ -770,19 +772,19 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <div class="lever-viz" aria-hidden="true">
           <svg viewBox="0 0 300 120"><path d="M30 100 A70 70 0 0 1 170 100" fill="none" stroke="rgba(14,23,38,.1)" stroke-width="10" stroke-linecap="round"/><path class="gauge" d="M30 100 A70 70 0 0 1 170 100" fill="none" stroke="#1f5a17" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><line class="needle" x1="100" y1="100" x2="100" y2="44" stroke="#0e1726" stroke-width="3" stroke-linecap="round" style="transform-origin:100px 100px;transform:rotate(-90deg)"/><circle cx="100" cy="100" r="6" fill="#0e1726"/><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">OUTPUT</text><text class="gauge-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">+0 %</text></svg>
         </div>
-        <span class="num">01 / LEISTUNG</span>
+        <span class="num">Leistung</span>
         <h3>Mehr Output.</h3>
-        <p>Aus der vorhandenen Linie, mit der vorhandenen Mannschaft – ohne dass die Qualität darunter leidet.</p>
+        <p>Aus der vorhandenen Linie, mit der vorhandenen Mannschaft. Ohne dass die Qualität darunter leidet.</p>
         <ul><li>Engpässe und Stillstände sichtbar machen und abstellen</li><li>Neue Anlagen und Linien in den Regelbetrieb bringen</li><li>Rüst- und Anlaufzeiten verkürzen, Übergaben ordnen</li><li>Tagesziele, an denen sich jede Schicht messen kann</li></ul>
-        <div class="when"><b>Typisch, wenn</b>die Nachfrage da ist, die Produktion aber nicht hinterherkommt – oder eine neue Linie ihre Leistung nicht bringt.</div>
+        <div class="when"><b>Typisch, wenn</b>die Nachfrage da ist, die Produktion aber nicht hinterherkommt oder eine neue Linie ihre Leistung nicht bringt.</div>
       </article>
       <article class="lever tilt" data-reveal style="--d:2">
         <div class="lever-viz" aria-hidden="true">
-          <svg viewBox="0 0 300 120"><g class="dots"></g><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">AUSSCHUSS</text><text class="q-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">–0 %</text></svg>
+          <svg viewBox="0 0 300 120"><g class="dots"></g><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">AUSSCHUSS</text><text class="q-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">−0 %</text></svg>
         </div>
-        <span class="num">02 / QUALITÄT</span>
+        <span class="num">Qualität</span>
         <h3>Weniger Ausschuss.</h3>
-        <p>Gleichbleibende Qualität in jeder Schicht, auf die sich Ihre Kunden verlassen können – und weniger Verlust, der Ihre Marge kostet.</p>
+        <p>Gleichbleibende Qualität in jeder Schicht, auf die sich Ihre Kunden verlassen können. Und weniger Verlust, der Ihre Marge kostet.</p>
         <ul><li>Ursachen für Ausschuss und Reklamationen finden statt Symptome bekämpfen</li><li>Arbeitsweisen, die in jeder Schicht gleich gelebt werden</li><li>Prüfungen dort, wo sie Fehler wirklich verhindern</li><li>Sicher durchs nächste Audit</li></ul>
         <div class="when"><b>Typisch, wenn</b>Reklamationen zunehmen, ein wichtiger Kunde Druck macht oder ein Audit ansteht.</div>
       </article>
@@ -790,11 +792,11 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <div class="lever-viz" aria-hidden="true">
           <svg viewBox="0 0 300 120"><path class="wave" d="" fill="none" stroke="#1f5a17" stroke-width="3" stroke-linecap="round"/><text x="200" y="70" font-family="JetBrains Mono" font-size="11" fill="#5a6576" letter-spacing="1.5">SCHWANKUNG</text><text class="s-val" x="200" y="100" font-family="Inter" font-weight="600" font-size="30" fill="#0e1726">hoch</text></svg>
         </div>
-        <span class="num">03 / STABILITÄT</span>
+        <span class="num">Stabilität</span>
         <h3>Ruhigere Schichten.</h3>
-        <p>Ein Betrieb, der auch dann läuft, wenn Sie nicht danebenstehen – planbar für Sie, verlässlich für Ihre Kunden.</p>
+        <p>Ein Betrieb, der auch dann läuft, wenn Sie nicht danebenstehen: planbar für Sie, verlässlich für Ihre Kunden.</p>
         <ul><li>Führungskräfte in der Produktion stärken und entlasten</li><li>Wissen aus den Köpfen Einzelner in den Betrieb holen</li><li>Klare Verantwortlichkeiten statt Feuerwehrmodus</li><li>Veränderungen, die im Alltag ankommen</li></ul>
-        <div class="when"><b>Typisch, wenn</b>der Betrieb an wenigen Personen hängt – bei Wachstum, Nachfolge oder Eigentümerwechsel.</div>
+        <div class="when"><b>Typisch, wenn</b>der Betrieb an wenigen Personen hängt, etwa bei Wachstum, Nachfolge oder Eigentümerwechsel.</div>
       </article>
     </div>
   </div>
@@ -804,8 +806,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 <section class="diag" id="diagnose" aria-labelledby="diag-h">
   <div class="wrap">
     <span class="eyebrow" data-reveal>Diagnose</span>
-    <h2 id="diag-h" data-reveal style="--d:1">Kein Programm von der Stange.<br><em>Sondern das, was fehlt.</em></h2>
-    <p class="lead" data-reveal style="--d:2">Vier Sätze, die ich in Betrieben immer wieder höre. Wählen Sie den, der Ihrer Lage am nächsten kommt – und sehen Sie, wie mein erster Schritt bei Ihnen aussähe.</p>
+    <h2 id="diag-h" data-reveal style="--d:1">Erst verstehen,<br>dann handeln.</h2>
+    <p class="lead" data-reveal style="--d:2">Vier Sätze, die ich in Betrieben immer wieder höre. Wählen Sie den, der Ihrer Lage am nächsten kommt, und sehen Sie, wie mein erster Schritt bei Ihnen aussähe.</p>
     <div class="diag-grid">
       <div class="quotes" role="tablist" aria-label="Ausgangslagen" data-reveal style="--d:2">
         <button class="q" role="tab" aria-selected="true" data-i="0"><span class="k">A</span><span class="t">„Die neue Linie steht, aber die Leistung kommt nicht.“</span></button>
@@ -826,7 +828,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   <div class="wrap audit-grid">
     <div>
       <span class="eyebrow" data-reveal>Grundsatz</span>
-      <h2 id="audit-h" data-reveal style="--d:1">Alles <em>auditkonform.</em><br>Von Anfang an.</h2>
+      <h2 id="audit-h" data-reveal style="--d:1">Von Anfang an<br>auditkonform.</h2>
       <p class="lead" data-reveal style="--d:2">Jede Veränderung wird so umgesetzt und dokumentiert, dass sie im nächsten Audit besteht. Lebensmittelsicherheit und Nachweise sind kein Nachgedanke, sondern Teil der Lösung.</p>
       <div class="std" data-reveal style="--d:3"><span>IFS Food</span><span>BRCGS</span><span>HACCP</span><span>QM-Dokumentation</span><span>Arbeitssicherheit</span></div>
     </div>
@@ -845,12 +847,12 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   <div class="wrap">
     <span class="eyebrow">Digitalisierungsprojekte</span>
     <h2 id="ki-h">Ihr Bindeglied zur<br><em>richtigen Technik.</em></h2>
-    <p class="lead">Ich verkaufe keine Software. Ich kläre, was Ihr Betrieb wirklich braucht, bringe die passenden Partner an den Tisch und verantworte die Umsetzung – vom Lastenheft bis zur Einführung an der Linie.</p>
+    <p class="lead">Ich verkaufe keine Software. Ich kläre, was Ihr Betrieb wirklich braucht, bringe die passenden Partner an den Tisch und verantworte die Umsetzung vom Lastenheft bis zur Einführung an der Linie.</p>
 
     <ol class="role">
-      <li><span>01</span><b>Bedarf &amp; Lastenheft</b><p>Was soll das System leisten – aus Sicht von Produktion, Qualität, Technik und Planung.</p></li>
+      <li><span>01</span><b>Bedarf &amp; Lastenheft</b><p>Was soll das System leisten? Aus Sicht von Produktion, Qualität, Technik und Planung.</p></li>
       <li><span>02</span><b>Partnerauswahl</b><p>Software, SAP-Spezialisten, Anlagenanbindung: aus meinem Netzwerk geprüfter Partner.</p></li>
-      <li><span>03</span><b>Projektsteuerung</b><p>Termine, Budget, Schnittstellen und Abnahmen – ein Verantwortlicher für alle Gewerke.</p></li>
+      <li><span>03</span><b>Projektsteuerung</b><p>Termine, Budget, Schnittstellen und Abnahmen. Ein Verantwortlicher für alle Gewerke.</p></li>
       <li><span>04</span><b>Einführung an der Linie</b><p>Schulung, Begleitung im Schichtbetrieb, bis das System im Alltag genutzt wird.</p></li>
     </ol>
     <p class="ki-note">Mit welchen Partnern ich arbeite und wie, lege ich Ihnen offen.</p>
@@ -858,7 +860,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="ki-teaser">
       <div>
         <span class="ki-k">Beispielprojekt</span>
-        <b>Eine Plattform für Produktion, Qualität, Technik und Planung – mit KI-Agenten</b>
+        <b>Eine Plattform für Produktion, Qualität, Technik und Planung, mit KI-Agenten</b>
         <div class="ki-chips"><span>Andocken oder ablösen</span><span>Auftrag direkt an die Anlage</span><span>Externe Partner</span><span>KI-Agenten</span><span>Anlagendaten live</span><span>Personal- &amp; Anlagenplanung</span></div>
       </div>
       <button class="ki-toggle" type="button" id="kiToggle" aria-expanded="false" aria-controls="kiMore"><span class="lbl">Beispielprojekt ansehen</span><span class="pm" aria-hidden="true"></span></button>
@@ -869,7 +871,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="ki-part">
       <header>
         <h3>Andocken oder ablösen.<br><em>Sie entscheiden.</em></h3>
-        <p>Die Plattform kann Ihre bestehenden Systeme verbinden und darüber eine gemeinsame Oberfläche legen. Sie kann aber auch Systeme komplett ablösen – wenn eines fehlt, das alte nicht leistet, was es soll, oder Lizenzkosten gespart werden sollen.</p>
+        <p>Die Plattform kann Ihre bestehenden Systeme verbinden und darüber eine gemeinsame Oberfläche legen. Sie kann aber auch Systeme komplett ablösen, wenn eines fehlt, das alte nicht leistet, was es soll, oder Lizenzkosten gespart werden sollen.</p>
       </header>
       <div class="hub-wrap">
         <div class="ki-card hub">
@@ -894,7 +896,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       </header>
       <div class="bi">
         <div class="ki-card bi-flow" id="biFlow">
-          <span class="ki-k">Auftrag an die Anlage – und zurück</span>
+          <span class="ki-k">Auftrag an die Anlage und zurück</span>
           <div class="bi-track">
             <div class="bi-node"><b>SAP</b><small>Auftrag</small></div>
             <div class="bi-line"><i class="pk out" id="pkOut"></i><i class="pk back" id="pkBack"></i></div>
@@ -913,9 +915,9 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <div class="ki-card ext">
           <span class="ki-k">Externe Partner</span>
           <div class="ext-list">
-            <div class="ext-i"><span class="dir in">← ein</span><b>Kunden</b><p>Abverkaufszahlen und Forecasts direkt aus dem Kundensystem – die Planung rechnet sofort neu.</p></div>
+            <div class="ext-i"><span class="dir in">← ein</span><b>Kunden</b><p>Abverkaufszahlen und Forecasts direkt aus dem Kundensystem. Die Planung rechnet sofort neu.</p></div>
             <div class="ext-i"><span class="dir both">⇄ beide</span><b>Logistikdienstleister</b><p>Palettenbestände abrufen, Kommissionieraufträge übergeben, Abholungen abstimmen.</p></div>
-            <div class="ext-i"><span class="dir out">→ aus</span><b>Lieferanten</b><p>Intelligente Bestellvorschläge für Ersatzteile – aus Laufzeiten, Verschleiß, Lagerbestand und Lieferzeiten. Bestellt wird nach Freigabe.</p></div>
+            <div class="ext-i"><span class="dir out">→ aus</span><b>Lieferanten</b><p>Intelligente Bestellvorschläge für Ersatzteile aus Laufzeiten, Verschleiß, Lagerbestand und Lieferzeiten. Bestellt wird nach Freigabe.</p></div>
           </div>
         </div>
       </div>
@@ -925,7 +927,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <!-- B: KI-Agenten -->
     <div class="ki-part">
       <header>
-        <h3>KI-Agenten, die<br><em>mitarbeiten.</em></h3>
+        <h3>KI-Agenten, die<br>mitarbeiten.</h3>
         <p>Agenten übernehmen wiederkehrende Aufgaben über Abteilungsgrenzen hinweg: Sie lesen aus Ihren Systemen, bereiten vor, erinnern und dokumentieren. Entschieden und freigegeben wird weiterhin von Menschen.</p>
       </header>
       <div class="agents">
@@ -943,8 +945,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <!-- C: Anlagendaten -->
     <div class="ki-part" id="machPart">
       <header>
-        <h3>Jede Anlage.<br><em>Ein Bild.</em></h3>
-        <p>Herstellerunabhängig: Wir greifen die relevanten Daten jeder Anlage ab, egal von welchem Hersteller und aus welchem Baujahr – und zeigen sie live, statt sie in Steuerungen und Excel-Listen zu verstecken.</p>
+        <h3>Alle Anlagen<br>auf einen Blick.</h3>
+        <p>Herstellerunabhängig: Wir greifen die relevanten Daten jeder Anlage ab, egal von welchem Hersteller und aus welchem Baujahr, und zeigen sie live, statt sie in Steuerungen und Excel-Listen zu verstecken.</p>
       </header>
       <div class="mach">
         <div class="ki-card m-box">
@@ -965,7 +967,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <div class="ki-card m-box">
           <span class="ki-k">Wartung nach Laufzeit</span><h4>Was als Nächstes fällig ist</h4>
           <div class="wart">
-            <div><p>Siegelbacken Schlauchbeutler<span>1.420 / 1.500 h</span></p><i style="--w:95%;--c:var(--amber)"></i><p class="hint">Fällig in ca. 3 Produktionstagen – Termin vorgeschlagen</p></div>
+            <div><p>Siegelbacken Schlauchbeutler<span>1.420 / 1.500 h</span></p><i style="--w:95%;--c:var(--amber)"></i><p class="hint">Fällig in ca. 3 Produktionstagen, Termin vorgeschlagen</p></div>
             <div><p>Förderkette Tunnelofen<span>2.600 / 4.000 h</span></p><i style="--w:65%"></i></div>
             <div><p>Ventilatoren Spiralfroster<span>3.900 / 8.000 h</span></p><i style="--w:49%"></i></div>
             <div><p>Teigteiler Messerwalze<span>380 / 1.000 h</span></p><i style="--w:38%"></i></div>
@@ -1002,8 +1004,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
           </div>
         </div>
         <div class="cost">
-          <div><span>KI-Vorschlag</span><b id="cAi">–</b></div>
-          <div><span>Ihr Plan</span><b id="cMe">–</b></div>
+          <div><span>KI-Vorschlag</span><b id="cAi">0 €</b></div>
+          <div><span>Ihr Plan</span><b id="cMe">0 €</b></div>
           <div class="dev" id="cDevBox"><span>Abweichung</span><b id="cDev">0 €</b></div>
         </div>
         <p class="why" id="why"></p>
@@ -1011,7 +1013,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <p class="ki-note">Vereinfachtes Beispiel mit Demodaten: Personalkosten, Anlagenstundensatz, Rüstkosten und Mehrarbeitszuschlag.</p>
     </div>
 
-    <p class="ki-foot">Das ist <b>ein Beispiel</b> für ein Digitalisierungsprojekt. Was in Ihrem Betrieb sinnvoll ist – verbinden, ablösen oder erst einmal gar nichts –, klären wir gemeinsam. Gestartet wird mit einem Bereich und einem klaren Ziel.</p>
+    <p class="ki-foot">Das ist <b>ein Beispiel</b> für ein Digitalisierungsprojekt. Was in Ihrem Betrieb sinnvoll ist, klären wir gemeinsam: verbinden, ablösen oder erst einmal gar nichts. Gestartet wird mit einem Bereich und einem klaren Ziel.</p>
     <button class="ki-close" type="button" id="kiClose">Beispielprojekt schließen ↑</button>
     </div></div></div>
 
@@ -1034,13 +1036,13 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         </div>
       </div>
       <div class="about-text">
-        <p class="big" data-reveal>Ich kenne Produktion nicht aus Präsentationen, sondern aus dem Alltag: Schichtpläne, Anläufe, Reklamationen, Personalausfälle – und die Frage, wie ein Betrieb trotzdem verlässlich liefert.</p>
+        <p class="big" data-reveal>Ich kenne Produktion nicht aus Präsentationen, sondern aus dem Alltag: Schichtpläne, Anläufe, Reklamationen, Personalausfälle. Und die Frage, wie ein Betrieb trotzdem verlässlich liefert.</p>
         <p data-reveal>Angefangen habe ich an der Maschine, heute verantworte ich ganze Produktionen. Was ich dabei gelernt habe: Den Unterschied macht nicht die nächste Methode, sondern klare Führung, ehrliche Zahlen und Abläufe, die jede Schicht gleich gut hinbekommt.</p>
-        <p data-reveal>Mit TC Food Consulting begleite ich <strong>ausgewählte Mandate</strong> – pragmatisch, direkt und mit Verantwortung für das Ergebnis, nicht nur für die Empfehlung. Sie sprechen immer mit mir, nicht mit einem wechselnden Beraterteam.</p>
+        <p data-reveal>Mit TC Food Consulting begleite ich <strong>ausgewählte Mandate</strong>: pragmatisch, direkt und mit Verantwortung für das Ergebnis, nicht nur für die Empfehlung. Sie sprechen immer mit mir, nicht mit einem wechselnden Beraterteam.</p>
         <div class="timeline" id="timeline">
           <i class="tl-bar" id="tlBar"></i>
           <div class="tl"><span>Der Anfang</span><b>Mit 15 die eigene kleine Lebensmittelmarke</b><p>Vegane Cookies, selbst produziert und an Cafés und den Handel verkauft. Daher kommt das „TC“.</p></div>
-          <div class="tl"><span>Das Handwerk</span><b>Fachkraft für Lebensmitteltechnik</b><p>Ausbildung und Arbeit als Maschinen- und Anlagenführer – Produktion von der Linie aus verstehen.</p></div>
+          <div class="tl"><span>Das Handwerk</span><b>Fachkraft für Lebensmitteltechnik</b><p>Ausbildung und Arbeit als Maschinen- und Anlagenführer. Produktion von der Linie aus verstehen.</p></div>
           <div class="tl"><span>Die Führung</span><b>Stellv. Produktionsleitung, dann Produktionsleitung</b><p>Verantwortung für bis zu 250 Mitarbeitende: Anläufe neuer Linien, Shopfloor-Management, Führungskräfteentwicklung, Audits.</p></div>
           <div class="tl"><span>Die Digitalisierung</span><b>Daten an die Linie</b><p>Maschinendaten, Live-Kennzahlen und KI-Anwendungen im laufenden Produktionsbetrieb eingeführt.</p></div>
           <div class="tl now"><span>Heute</span><b>TC Food Consulting</b><p>Analysen, Projekte und Interim-Mandate für Lebensmittelbetriebe in Franken und Bayern.</p></div>
@@ -1060,8 +1062,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <h2 id="ablauf-h" data-reveal style="--d:1">Drei Wege,<br><em>zusammenzuarbeiten.</em></h2>
     <div class="forms">
       <article class="form-card" data-reveal style="--d:1"><span class="mono">Kompakt</span><h3>Analyse vor Ort</h3><p>Einige Tage in Ihrer Produktion: Technik, Abläufe und Gespräche mit Ihren Mitarbeitenden. Am Ende steht ein klares Bild mit Prioritäten.</p><b>Ergebnis: Bericht und Maßnahmenplan</b></article>
-      <article class="form-card" data-reveal style="--d:2"><span class="mono">Begleitend</span><h3>Projekt mit Ihrem Team</h3><p>Shopfloor-Management, Führungskräfteentwicklung oder Neuausrichtung – erarbeitet mit Ihren Leuten, in festem Rhythmus vor Ort.</p><b>Ergebnis: ein System, das Ihr Team trägt</b></article>
-      <article class="form-card featured" data-reveal style="--d:3"><span class="mono">Verantwortlich</span><h3>Projektleitung &amp; Interim</h3><p>Ich übernehme ein Projekt oder eine Rolle auf Zeit und steuere durch: Team, Termine, Budget und Lieferanten – bis das Ergebnis steht.</p><b>Ergebnis: ein Projekt, das ankommt</b></article>
+      <article class="form-card" data-reveal style="--d:2"><span class="mono">Begleitend</span><h3>Projekt mit Ihrem Team</h3><p>Shopfloor-Management, Führungskräfteentwicklung oder Neuausrichtung, erarbeitet mit Ihren Leuten in festem Rhythmus vor Ort.</p><b>Ergebnis: ein System, das Ihr Team trägt</b></article>
+      <article class="form-card featured" data-reveal style="--d:3"><span class="mono">Verantwortlich</span><h3>Projektleitung &amp; Interim</h3><p>Ich übernehme ein Projekt oder eine Rolle auf Zeit und steuere durch: Team, Termine, Budget und Lieferanten, bis das Ergebnis steht.</p><b>Ergebnis: ein Projekt, das ankommt</b></article>
     </div>
     <h3 class="sub-h" data-reveal>So läuft der Start</h3>
     <div class="proc" id="proc" style="margin-top:40px">
@@ -1069,7 +1071,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <div class="p-step" style="--d:0"><div class="n">01</div><h3>Kennenlernen</h3><p>Ein unverbindliches Gespräch: Wo drückt es, was soll sich ändern, passt das zusammen? Ehrlich und ohne Verkaufsdruck.</p><span class="dur">45 Minuten · kostenfrei</span><br><a class="dur-link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Termin wählen →</a></div>
       <div class="p-step" style="--d:1"><div class="n">02</div><h3>Blick in die Produktion</h3><p>Ich schaue mir Ihre Abläufe vor Ort an, spreche mit Ihren Leuten und finde die Stellen mit der größten Wirkung.</p><span class="dur">vor Ort</span></div>
       <div class="p-step" style="--d:2"><div class="n">03</div><h3>Plan mit Prioritäten</h3><p>Sie bekommen einen klaren Plan: was zuerst angegangen wird, was es bringen soll und woran wir den Fortschritt messen.</p><span class="dur">schriftlich, mit Rahmen</span></div>
-      <div class="p-step" style="--d:3"><div class="n">04</div><h3>Umsetzung</h3><p>Gemeinsam mit Ihren Führungskräften, bis es im Alltag läuft – danach übernehmen Ihre Leute, ich steuere und prüfe.</p><span class="dur">im Rhythmus Ihres Betriebs</span></div>
+      <div class="p-step" style="--d:3"><div class="n">04</div><h3>Umsetzung</h3><p>Gemeinsam mit Ihren Führungskräften, bis es im Alltag läuft. Danach übernehmen Ihre Leute, ich steuere und prüfe.</p><span class="dur">im Rhythmus Ihres Betriebs</span></div>
     </div>
   </div>
 </section>
@@ -1082,13 +1084,13 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <h2 id="faq-h" data-reveal style="--d:1">Kurz <em>beantwortet.</em></h2>
     </div>
     <div data-reveal style="--d:2">
-      <details><summary>Für welche Betriebe passt das?<span class="pm"></span></summary><div class="a">Für mittelständische Lebensmittelbetriebe mit eigener Produktion, grob 50 bis 500 Mitarbeitende, vor allem in Franken und Bayern. Ob Backwaren, Tiefkühl oder Feinkost ist zweitrangig – wichtig ist eine Produktion, die mehr leisten, gleichmäßiger liefern oder ruhiger laufen soll.</div></details>
-      <details><summary>Geht es auch ohne Digitalisierung?<span class="pm"></span></summary><div class="a">Ja – der größte Teil meiner Arbeit hat mit Abläufen, Führung und Organisation zu tun. Digitale Werkzeuge kommen nur dort dazu, wo sie im Alltag wirklich helfen.</div></details>
-      <details><summary>Wie viel Zeit verbringen Sie bei uns im Betrieb?<span class="pm"></span></summary><div class="a">So viel wie nötig, so wenig wie möglich. Am Anfang bin ich häufiger vor Ort, um Abläufe und Leute kennenzulernen. Danach arbeiten wir in einem festen Rhythmus, der zu Ihrem Betrieb passt – Ihre Führungskräfte übernehmen Schritt für Schritt.</div></details>
-      <details><summary>Übernehmen Sie auch die Projektleitung?<span class="pm"></span></summary><div class="a">Ja. Ob Anlauf einer neuen Linie, Einführung von Shopfloor-Management oder Umstrukturierung: Ich übernehme die Verantwortung für das Projekt und steuere es mit Ihrem Team durch – bis das Ergebnis im Alltag angekommen ist.</div></details>
-      <details><summary>Wie stellen Sie sicher, dass alles auditkonform ist?<span class="pm"></span></summary><div class="a">Lebensmittelsicherheit und Dokumentation laufen von Anfang an mit: Änderungen werden bewertet, freigegeben, geschult und nachweisbar dokumentiert – passend zu den Anforderungen von IFS, BRCGS und Ihrem HACCP-Konzept.</div></details>
-      <details><summary>Warum nur ausgewählte Mandate?<span class="pm"></span></summary><div class="a">Weil ich jedes Projekt selbst betreue. Lieber wenige Betriebe richtig als viele halb – deshalb sage ich Ihnen im Erstgespräch auch offen, ob und wann es passt.</div></details>
-      <details><summary>Was kostet die Zusammenarbeit?<span class="pm"></span></summary><div class="a">Das hängt von Umfang und Dauer ab und besprechen wir offen im Erstgespräch – mit einem klaren Rahmen, bevor wir starten. Mein Anspruch: Der Nutzen für Ihren Betrieb muss deutlich über dem Honorar liegen. Sonst sage ich es Ihnen.</div></details>
+      <details><summary>Für welche Betriebe passt das?<span class="pm"></span></summary><div class="a">Für mittelständische Lebensmittelbetriebe mit eigener Produktion, grob 50 bis 500 Mitarbeitende, vor allem in Franken und Bayern. Ob Backwaren, Tiefkühl oder Feinkost ist zweitrangig. Wichtig ist eine Produktion, die mehr leisten, gleichmäßiger liefern oder ruhiger laufen soll.</div></details>
+      <details><summary>Geht es auch ohne Digitalisierung?<span class="pm"></span></summary><div class="a">Ja. Der größte Teil meiner Arbeit hat mit Abläufen, Führung und Organisation zu tun. Digitale Werkzeuge kommen nur dort dazu, wo sie im Alltag wirklich helfen.</div></details>
+      <details><summary>Wie viel Zeit verbringen Sie bei uns im Betrieb?<span class="pm"></span></summary><div class="a">So viel wie nötig, so wenig wie möglich. Am Anfang bin ich häufiger vor Ort, um Abläufe und Leute kennenzulernen. Danach arbeiten wir in einem festen Rhythmus, der zu Ihrem Betrieb passt. Ihre Führungskräfte übernehmen Schritt für Schritt.</div></details>
+      <details><summary>Übernehmen Sie auch die Projektleitung?<span class="pm"></span></summary><div class="a">Ja. Ob Anlauf einer neuen Linie, Einführung von Shopfloor-Management oder Umstrukturierung: Ich übernehme die Verantwortung für das Projekt und steuere es mit Ihrem Team durch, bis das Ergebnis im Alltag angekommen ist.</div></details>
+      <details><summary>Wie stellen Sie sicher, dass alles auditkonform ist?<span class="pm"></span></summary><div class="a">Lebensmittelsicherheit und Dokumentation laufen von Anfang an mit: Änderungen werden bewertet, freigegeben, geschult und nachweisbar dokumentiert, passend zu den Anforderungen von IFS, BRCGS und Ihrem HACCP-Konzept.</div></details>
+      <details><summary>Warum nur ausgewählte Mandate?<span class="pm"></span></summary><div class="a">Weil ich jedes Projekt selbst betreue. Lieber wenige Betriebe richtig als viele halb. Deshalb sage ich Ihnen im Erstgespräch auch offen, ob und wann es passt.</div></details>
+      <details><summary>Was kostet die Zusammenarbeit?<span class="pm"></span></summary><div class="a">Das hängt von Umfang und Dauer ab und besprechen wir offen im Erstgespräch, mit einem klaren Rahmen, bevor wir starten. Mein Anspruch: Der Nutzen für Ihren Betrieb muss deutlich über dem Honorar liegen. Sonst sage ich es Ihnen.</div></details>
     </div>
   </div>
 </section>
@@ -1106,7 +1108,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <div style="margin-top:36px"><a class="mail-big" href="mailto:info@tcfoodconsulting.de">info@tcfoodconsulting.de <span>↗</span></a></div>
         <button class="copy" id="copyMail" type="button">Adresse kopieren</button>
         <div class="contact-info">
-          <div><span>Sitz</span>Bamberg – Einsatz in Franken und Bayern</div>
+          <div><span>Sitz</span>Bamberg, Einsatz in Franken und Bayern</div>
           <div><span>Antwort</span>In der Regel innerhalb eines Werktags</div>
         </div>
       </div>
@@ -1210,7 +1212,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       li: ['Daten liegen verteilt und werden von Hand abgeglichen', 'Jedes System hat eigene Lizenzen und Schulungen', 'Wissen darüber, wo was steht, hängt an Einzelnen'] },
     { lbl: 'Verbinden: Plattform über Ihren Systemen', n: '1', t: 'Oberfläche für den Alltag. Die bestehenden Systeme laufen weiter und werden im Hintergrund gesteuert.',
       li: ['Bestehende Investitionen bleiben erhalten', 'Daten werden automatisch zwischen den Systemen abgeglichen', 'Neue Mitarbeitende sind in Tagen statt Wochen arbeitsfähig'] },
-    { lbl: 'Ablösen: Plattform übernimmt Funktionen', n: '2', t: 'Systeme statt sieben – die Plattform bildet Dokumente, Instandhaltung, Qualität und Personal selbst ab, nur das ERP bleibt angebunden.',
+    { lbl: 'Ablösen: Plattform übernimmt Funktionen', n: '2', t: 'Systeme statt sieben. Die Plattform bildet Dokumente, Instandhaltung, Qualität und Personal selbst ab, nur das ERP bleibt angebunden.',
       li: ['Lizenz- und Wartungskosten für Altsysteme entfallen', 'Lücken schließen, wo bisher Excel und Papier herhalten', 'Umfang je Bereich frei wählbar: verbinden, wo es passt, ablösen, wo es sich lohnt'] },
   ];
   let mode = -1;
@@ -1245,19 +1247,19 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   const AG = [
     { t: 'Qualifizierung', s: 'Schulungen, Einweisungen, Qualifikationsmatrix', ask: 'Wer darf nächste Woche an Linie 3 eingesetzt werden?',
       log: [['Schichtplan KW 3 gelesen', 'Zeiterfassung'], ['Qualifikationsmatrix abgeglichen', 'SharePoint'], ['2 Einweisungen laufen in 14 Tagen ab', 'DMS'], ['Schulungstermine vorgeschlagen', 'Kalender']],
-      res: '14 Mitarbeitende freigegeben, 2 Nachschulungen terminiert – Schichtleitung informiert.' },
+      res: '14 Mitarbeitende freigegeben, 2 Nachschulungen terminiert, Schichtleitung informiert.' },
     { t: 'Audits & Dokumentation', s: 'Nachweise, Versionen, Abweichungen', ask: 'Bereite die Unterlagen für das Audit im März vor.',
       log: [['Arbeitsanweisungen auf aktuelle Version geprüft', 'DMS'], ['Schulungsnachweise zusammengestellt', 'SharePoint'], ['Prüfprotokolle der letzten 12 Monate', 'QM-System'], ['3 offene Abweichungen gefunden', 'QM-System']],
-      res: 'Auditordner vollständig bis auf 3 Punkte – Verantwortliche und Fristen sind zugewiesen.' },
+      res: 'Auditordner vollständig bis auf 3 Punkte. Verantwortliche und Fristen sind zugewiesen.' },
     { t: 'Maßnahmenverfolgung', s: 'Aus Besprechungen, Audits und Störungen', ask: 'Was ist bei den Maßnahmen aus dem letzten Audit offen?',
-      log: [['Maßnahmen aus Auditbericht erfasst', 'DMS'], ['Status bei Verantwortlichen abgefragt', 'E-Mail'], ['Instandhaltungsauftrag verknüpft', 'Instandhaltung'], ['2 Maßnahmen überfällig – Eskalation', 'Regeltermin']],
-      res: '9 von 12 erledigt, 1 in Arbeit, 2 überfällig – automatisch auf die Agenda der Wochenrunde gesetzt.' },
+      log: [['Maßnahmen aus Auditbericht erfasst', 'DMS'], ['Status bei Verantwortlichen abgefragt', 'E-Mail'], ['Instandhaltungsauftrag verknüpft', 'Instandhaltung'], ['2 Maßnahmen überfällig, Eskalation', 'Regeltermin']],
+      res: '9 von 12 erledigt, 1 in Arbeit, 2 überfällig. Automatisch auf die Agenda der Wochenrunde gesetzt.' },
     { t: 'Projekt- & Budgetplanung', s: 'Meilensteine, Budget, Risiken', ask: 'Wie steht das Projekt neue Verpackungslinie?',
       log: [['Bestellungen und Rechnungen gelesen', 'SAP'], ['Meilensteine mit Projektplan abgeglichen', 'SharePoint'], ['Abnahmetermin Lieferant verschoben', 'E-Mail'], ['Budgetprognose aktualisiert', 'SAP']],
-      res: 'Budget bei 87 % Ausschöpfung im Plan, Meilenstein „Abnahme“ +9 Tage – Risiko für den Anlauf gemeldet.' },
+      res: 'Budget bei 87 % Ausschöpfung im Plan, Meilenstein „Abnahme“ +9 Tage. Risiko für den Anlauf gemeldet.' },
     { t: 'Ersatzteile', s: 'Bestellvorschläge aus Laufzeit und Bestand', ask: 'Welche Ersatzteile müssen wir jetzt bestellen?',
       log: [['Laufzeiten und Störmeldungen ausgewertet', 'Anlagen'], ['Lagerbestand und Mindestmengen geprüft', 'SAP'], ['Lieferzeiten abgefragt', 'Lieferantenportal'], ['Bestellvorschlag angelegt', 'SAP']],
-      res: '3 Positionen zur Bestellung vorgeschlagen, u. a. Siegelbacken (Lieferzeit 3 Wochen) – wartet auf Freigabe.' },
+      res: '3 Positionen zur Bestellung vorgeschlagen, u. a. Siegelbacken (Lieferzeit 3 Wochen), wartet auf Freigabe.' },
   ];
   const tabs = $('#agTabs'); let agTimer = [], agI = 0, agAuto = null;
   tabs.innerHTML = AG.map((a, i) => `<button class="ag-tab" role="tab" type="button" aria-selected="${i === 0}" data-i="${i}"><b>${a.t}</b><span>${a.s}</span></button>`).join('');
@@ -1316,7 +1318,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     best = optimize();
     if (!mine) mine = best.asg.slice();
     const me = evalPlan(mine);
-    $('#pt tbody').innerHTML = P.map((p, i) => `<tr><td><b>${p.n}</b>${p.note ? `<span class="flag">${p.note}</span>` : ''}</td><td>${num(p.fc)}</td><td>${num(p.st)}</td><td>${p.bl ? num(p.bl) : '–'}</td><td class="net">${num(need(p))}</td>
+    $('#pt tbody').innerHTML = P.map((p, i) => `<tr><td><b>${p.n}</b>${p.note ? `<span class="flag">${p.note}</span>` : ''}</td><td>${num(p.fc)}</td><td>${num(p.st)}</td><td>${p.bl ? num(p.bl) : '0'}</td><td class="net">${num(need(p))}</td>
       <td><select data-i="${i}" class="${mine[i] !== best.asg[i] ? 'diff' : ''}" aria-label="Anlage für ${p.n}">${LN.map((l, j) => l.ok.includes(p.a) ? `<option value="${j}" ${mine[i] === j ? 'selected' : ''}>${l.n}</option>` : '').join('')}</select><span class="ai">KI: ${LN[best.asg[i]].n}</span></td></tr>`).join('');
     $$('#pt select').forEach(s => s.onchange = () => { mine[+s.dataset.i] = +s.value; render(); });
     $('#lines').innerHTML = LN.map((l, j) => { const ld = me.load[j], pct = ld.h / (l.cap * 1.2) * 100, shifts = Math.ceil(ld.h / 8), over = ld.h > l.cap;
@@ -1327,8 +1329,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     const box = $('#cDevBox'); box.className = 'dev ' + (dev > 0.5 ? 'bad' : 'good');
     const diffs = mine.map((m, i) => m !== best.asg[i] ? P[i].a : null).filter(Boolean);
     $('#why').textContent = dev > 0.5
-      ? `Bewusste Abweichung bei Artikel ${diffs.join(', ')}: ${eur(dev)} Mehrkosten pro Woche – z. B. durch Mehrarbeit oder zusätzliche Rüstvorgänge. Grund dokumentieren?`
-      : flash ? `Forecast V${ver} eingerechnet – die KI hat die Belegung neu berechnet.` : 'Ihr Plan entspricht dem KI-Vorschlag. Ändern Sie eine Anlage, um die Kostenwirkung zu sehen.';
+      ? `Bewusste Abweichung bei Artikel ${diffs.join(', ')}: ${eur(dev)} Mehrkosten pro Woche, z. B. durch Mehrarbeit oder zusätzliche Rüstvorgänge. Grund dokumentieren?`
+      : flash ? `Forecast V${ver} eingerechnet. Die KI hat die Belegung neu berechnet.` : 'Ihr Plan entspricht dem KI-Vorschlag. Ändern Sie eine Anlage, um die Kostenwirkung zu sehen.';
   }
   $('#fcNew').onclick = () => {
     ver++; $('#fcVer').textContent = 'V' + ver;
@@ -1394,16 +1396,16 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   // Leistungen
   const SV = [
     ['Analyse vor Ort', 'Technik und Mitarbeitende, ehrlich bewertet.', ['Linien, Anlagen und Instandhaltung im laufenden Betrieb', 'Gespräche mit Mitarbeitenden in allen Schichten und Ebenen', 'Abläufe, Übergaben, Materialfluss und Kennzahlen'], 'Ein klares Bild mit Prioritäten: was es kostet, was es bringt, was zuerst kommt.'],
-    ['Shopfloor-Management aufbauen', 'Mit Ihrem Team erarbeitet, nicht übergestülpt.', ['Regelkommunikation von der Schicht bis zur Geschäftsleitung', 'Kennzahlen-Tafeln und Tagesziele an der Linie', 'Klare Eskalationswege: Probleme landen dort, wo sie gelöst werden'], 'Ein System, das Ihr Team selbst trägt – auch wenn ich nicht mehr da bin.'],
-    ['Führungskräfte entwickeln', 'Schichtleiter, Meister, Teamleiter: die Ebene, an der alles hängt.', ['Rollenklarheit und Verantwortung', 'Führen im Schichtalltag: Gespräche, Übergaben, Konflikte', 'Begleitung im Betrieb statt im Seminarraum'], 'Führungskräfte, die entscheiden – und Sie entlasten.'],
+    ['Shopfloor-Management aufbauen', 'Mit Ihrem Team erarbeitet, nicht übergestülpt.', ['Regelkommunikation von der Schicht bis zur Geschäftsleitung', 'Kennzahlen-Tafeln und Tagesziele an der Linie', 'Klare Eskalationswege: Probleme landen dort, wo sie gelöst werden'], 'Ein System, das Ihr Team selbst trägt, auch wenn ich nicht mehr da bin.'],
+    ['Führungskräfte entwickeln', 'Schichtleiter, Meister, Teamleiter: die Ebene, an der alles hängt.', ['Rollenklarheit und Verantwortung', 'Führen im Schichtalltag: Gespräche, Übergaben, Konflikte', 'Begleitung im Betrieb statt im Seminarraum'], 'Führungskräfte, die entscheiden und Sie entlasten.'],
     ['Projekte identifizieren', 'Wo liegt das Potenzial, und was lohnt sich wirklich?', ['Potenziale in Leistung, Qualität und Kosten bewerten', 'Projekte nach Nutzen, Aufwand und Reihenfolge ordnen', 'Entscheidungsvorlage für die Geschäftsleitung'], 'Eine priorisierte Projektliste mit belastbarem Business Case.'],
-    ['Neuausrichtung begleiten', 'Wenn sich der Betrieb verändern muss.', ['Wachstum, neue Linien und neue Produkte', 'Umstrukturierung von Produktion und Organisation', 'Übergänge bei Nachfolge oder Eigentümerwechsel'], 'Veränderung mit Plan – ohne dass der Betrieb aus dem Tritt kommt.'],
-    ['Projekte übernehmen & durchsteuern', 'Projektleitung oder Interim, bis das Ergebnis steht.', ['Projektleitung für Anläufe, Umbauten und Einführungen', 'Verantwortung auf Zeit in der Produktion', 'Steuerung von Team, Budget, Terminen und Lieferanten'], 'Ein Projekt, das ankommt – mit einem Verantwortlichen, der durchzieht.'],
-    ['Digitalisierung mit Augenmaß', 'Wo Daten wirklich helfen, und nur dort.', ['Maschinendaten und Kennzahlen live an der Linie', 'Wissen und Anweisungen für alle Schichten verfügbar', 'KI-Anwendungen aus Ihren eigenen Daten'], 'Digitale Werkzeuge, die im Alltag genutzt werden – umgesetzt mit den passenden Partnern.'],
+    ['Neuausrichtung begleiten', 'Wenn sich der Betrieb verändern muss.', ['Wachstum, neue Linien und neue Produkte', 'Umstrukturierung von Produktion und Organisation', 'Übergänge bei Nachfolge oder Eigentümerwechsel'], 'Veränderung mit Plan, ohne dass der Betrieb aus dem Tritt kommt.'],
+    ['Projekte übernehmen & durchsteuern', 'Projektleitung oder Interim, bis das Ergebnis steht.', ['Projektleitung für Anläufe, Umbauten und Einführungen', 'Verantwortung auf Zeit in der Produktion', 'Steuerung von Team, Budget, Terminen und Lieferanten'], 'Ein Projekt, das ankommt. Mit einem Verantwortlichen, der durchzieht.'],
+    ['Digitalisierung mit Augenmaß', 'Wo Daten wirklich helfen, und nur dort.', ['Maschinendaten und Kennzahlen live an der Linie', 'Wissen und Anweisungen für alle Schichten verfügbar', 'KI-Anwendungen aus Ihren eigenen Daten'], 'Digitale Werkzeuge, die im Alltag genutzt werden, umgesetzt mit den passenden Partnern.'],
   ];
   const sl = $('#svcList');
   sl.innerHTML = SV.map(([t, k, li, r], i) => `<div class="svc${i === 0 ? ' open' : ''}" data-reveal style="--d:${i % 4}">
-    <button class="svc-h" type="button" aria-expanded="${i === 0}" aria-controls="svc${i}"><span class="n">${String(i + 1).padStart(2, '0')}</span><h3>${t}</h3><span class="k">${k}</span><span class="pm" aria-hidden="true"></span></button>
+    <button class="svc-h" type="button" aria-expanded="${i === 0}" aria-controls="svc${i}"><span class="n"></span><h3>${t}</h3><span class="k">${k}</span><span class="pm" aria-hidden="true"></span></button>
     <div class="svc-b" id="svc${i}"><div><div class="svc-in"><span></span><ul>${li.map(x => `<li>${x}</li>`).join('')}</ul><div class="res"><span>Ergebnis</span><p>${r}</p></div></div></div></div></div>`).join('');
   $$('.svc', sl).forEach(el => { io.observe(el); $('.svc-h', el).addEventListener('click', () => { const o = el.classList.toggle('open'); $('.svc-h', el).setAttribute('aria-expanded', o); }); });
 
@@ -1424,7 +1426,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     for (let r = 0; r < 4; r++) for (let c = 0; c < 9; c++) html += `<circle cx="${22 + c * 18}" cy="${30 + r * 20}" r="5.5" fill="${(r * 9 + c) % 5 === 2 ? '#ffb547' : 'rgba(14,23,38,.12)'}"/>`;
     dg.innerHTML = html;
     const cs = $$('circle', dg); let k = 0;
-    const iv = setInterval(() => { if (k >= cs.length) { clearInterval(iv); return; } cs[k].setAttribute('fill', '#1f5a17'); k++; qv.textContent = '–' + Math.round(k / cs.length * 42) + ' %'; }, 45); }, () => {
+    const iv = setInterval(() => { if (k >= cs.length) { clearInterval(iv); return; } cs[k].setAttribute('fill', '#1f5a17'); k++; qv.textContent = '−' + Math.round(k / cs.length * 42) + ' %'; }, 45); }, () => {
     // Stabilität: Welle beruhigt sich
     const wave = $('.wave'), sv = $('.s-val'); let a = 1, t = 0;
     const wstep = () => { t += .06; a = Math.max(.08, a * .985); let d = '';
@@ -1450,10 +1452,10 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 
   // Diagnose
   const D = [
-    { h: 'Anlauf übernehmen und Engpässe abstellen', p: 'Investiert ist, die Technik läuft – nur Output und Anlauf bleiben hinter der Rechnung zurück. Meist liegt es nicht an der Maschine, sondern an allem drumherum: Übergaben, Rüstzeiten, Materialfluss, Tagesziele.', c: ['Anlauf, Übergaben und Materialfluss passen nicht zur neuen Technik', 'Stillstände und Wartezeiten messen', 'Engpässe in der richtigen Reihenfolge abstellen'], o: 'Welche Stillstände Sie wirklich Output kosten – und in welcher Reihenfolge wir sie abstellen.' },
-    { h: 'Die Stelle finden, an der die Qualität kippt', p: 'Ausschuss ist selten ein Zufall. Er schwankt von Schicht zu Schicht, weil Arbeitsweisen, Einstellungen und Prüfungen nicht überall gleich gelebt werden.', c: ['Qualität schwankt je Schicht, Ursache unklar', 'Ausschuss nach Ort und Zeitpunkt erfassen', 'Ursachen abstellen statt nachsortieren'], o: 'Wo genau Ihr Ausschuss entsteht – und welche drei Maßnahmen den größten Teil davon verhindern.' },
-    { h: 'Wissen und Verantwortung in den Betrieb holen', p: 'Wenn Ergebnisse an wenigen Personen hängen, ist der Betrieb verwundbar: bei Krankheit, Urlaub, Kündigung. Das Wissen steckt in Köpfen statt in Abläufen.', c: ['Ergebnisse hängen an Einzelnen', 'Kritisches Wissen erfassen und teilen', 'Verantwortung klar auf mehrere Schultern verteilen'], o: 'Wo Ihr Betrieb von Einzelnen abhängt – und ein Plan, wie die Produktion auch ohne sie stabil läuft.' },
-    { h: 'Shopfloor-Management mit echten Zahlen aufbauen', p: 'Entschieden wird aus Erfahrung, Probleme werden zu spät sichtbar, und Besprechungen drehen sich im Kreis. Was fehlt, ist ein fester Rhythmus mit wenigen, ehrlichen Kennzahlen.', c: ['Kein gemeinsames Bild der Lage', 'Kennzahlen und Gesprächsrunden festlegen', 'Mit dem Team einführen, Eskalation klären'], o: 'Ein täglicher Rhythmus, in dem jede Schicht weiß, wo sie steht – und Probleme dort landen, wo sie gelöst werden.' },
+    { h: 'Anlauf übernehmen und Engpässe abstellen', p: 'Investiert ist, die Technik läuft. Nur Output und Anlauf bleiben hinter der Rechnung zurück. Meist liegt es nicht an der Maschine, sondern an allem drumherum: Übergaben, Rüstzeiten, Materialfluss, Tagesziele.', c: ['Anlauf, Übergaben und Materialfluss passen nicht zur neuen Technik', 'Stillstände und Wartezeiten messen', 'Engpässe in der richtigen Reihenfolge abstellen'], o: 'Welche Stillstände Sie wirklich Output kosten und in welcher Reihenfolge wir sie abstellen.' },
+    { h: 'Die Stelle finden, an der die Qualität kippt', p: 'Ausschuss ist selten ein Zufall. Er schwankt von Schicht zu Schicht, weil Arbeitsweisen, Einstellungen und Prüfungen nicht überall gleich gelebt werden.', c: ['Qualität schwankt je Schicht, Ursache unklar', 'Ausschuss nach Ort und Zeitpunkt erfassen', 'Ursachen abstellen statt nachsortieren'], o: 'Wo genau Ihr Ausschuss entsteht und welche drei Maßnahmen den größten Teil davon verhindern.' },
+    { h: 'Wissen und Verantwortung in den Betrieb holen', p: 'Wenn Ergebnisse an wenigen Personen hängen, ist der Betrieb verwundbar: bei Krankheit, Urlaub, Kündigung. Das Wissen steckt in Köpfen statt in Abläufen.', c: ['Ergebnisse hängen an Einzelnen', 'Kritisches Wissen erfassen und teilen', 'Verantwortung klar auf mehrere Schultern verteilen'], o: 'Wo Ihr Betrieb von Einzelnen abhängt, und ein Plan, wie die Produktion auch ohne sie stabil läuft.' },
+    { h: 'Shopfloor-Management mit echten Zahlen aufbauen', p: 'Entschieden wird aus Erfahrung, Probleme werden zu spät sichtbar, und Besprechungen drehen sich im Kreis. Was fehlt, ist ein fester Rhythmus mit wenigen, ehrlichen Kennzahlen.', c: ['Kein gemeinsames Bild der Lage', 'Kennzahlen und Gesprächsrunden festlegen', 'Mit dem Team einführen, Eskalation klären'], o: 'Ein täglicher Rhythmus, in dem jede Schicht weiß, wo sie steht und Probleme dort landen, wo sie gelöst werden.' },
   ];
   const ans = $('#answer');
   function showD(i, anim = true) {
@@ -1515,7 +1517,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     e.preventDefault();
     const f = e.target, name = f.name.value.trim();
     if (!name) { f.name.focus(); f.name.parentElement.style.outline = '1px solid #ffb547'; f.name.parentElement.style.borderRadius = '16px'; return; }
-    const subject = `Anfrage: ${f.topic.value}${f.firm.value ? ' – ' + f.firm.value : ''}`;
+    const subject = `Anfrage: ${f.topic.value}${f.firm.value ? ', ' + f.firm.value : ''}`;
     const body = `Hallo Herr Clausen,\n\n${f.msg.value || '[Ihre Nachricht]'}\n\nViele Grüße\n${name}${f.firm.value ? '\n' + f.firm.value : ''}`;
     location.href = `mailto:info@tcfoodconsulting.de?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
