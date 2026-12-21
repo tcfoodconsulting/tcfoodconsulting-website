@@ -637,6 +637,10 @@ details .a{padding:0 0 26px;color:var(--muted);max-width:640px}
 .contact{padding:clamp(100px,12vw,170px) 0 80px;overflow:hidden}
 .contact::before{content:"";position:absolute;left:50%;top:0;width:1400px;height:800px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(154,205,124,.12),transparent);pointer-events:none}
 .contact h2{font-size:clamp(48px,8vw,128px);line-height:.95}
+.contact .flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 45%,transparent 75%);mask-image:linear-gradient(180deg,#000 0%,#000 45%,transparent 75%)}
+.contact .cmark{position:absolute;right:-4%;top:40px;width:min(42vw,560px);height:auto;color:var(--paper);opacity:.06;pointer-events:none}
+.contact > .wrap{position:relative;z-index:1}
+@media (max-width:760px){.contact .cmark{width:78vw;right:-18%;top:20px;opacity:.05}}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:64px;position:relative}
 .mail-big{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-size:clamp(28px,3vw,42px);text-decoration:none;border-bottom:1px solid var(--line-d);padding-bottom:6px;transition:color .3s,border-color .3s;word-break:break-all}
 .mail-big:hover{color:var(--mint);border-color:var(--mint)}
@@ -1110,6 +1114,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 
 <!-- KONTAKT -->
 <section class="contact dark" id="kontakt" aria-labelledby="kontakt-h">
+  <canvas class="flow" id="flow" aria-hidden="true"></canvas>
+  <svg class="cmark" viewBox="0 0 538 665" aria-hidden="true"><use href="#tcmark"/></svg>
   <div class="wrap">
     <span class="eyebrow" data-reveal>Kontakt</span>
     <h2 id="kontakt-h" data-reveal style="--d:1">Lassen Sie uns über<br>Ihre Produktion <em>sprechen.</em></h2>
@@ -1506,6 +1512,25 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 
   // Ablauf
   new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $('#proc').classList.add('in'); o.disconnect(); } }, { threshold: .35 }).observe($('#proc'));
+
+  // Fließende Linien im Kontakt-Hintergrund
+  const fc = $('#flow'), fx = fc.getContext('2d'); let fw, fh, ft = 0, fRun = false;
+  function fResize() { const r = fc.getBoundingClientRect(), d = Math.min(devicePixelRatio, 2); fw = fc.width = r.width * d; fh = fc.height = r.height * d; if (reduced) fDraw(); }
+  function fDraw() {
+    ft += .004; fx.clearRect(0, 0, fw, fh);
+    const base = Math.min(fh * .16, 260 * Math.min(devicePixelRatio, 2)), step = Math.min(fh * .012, 16 * Math.min(devicePixelRatio, 2)), amp = step * 3.2;
+    for (let l = 0; l < 26; l++) {
+      fx.beginPath();
+      for (let x = 0; x <= fw; x += 8) {
+        const y = base + l * step + Math.sin(x / fw * 4 + ft * 3 + l * .25) * amp * (1 - l / 34) + Math.sin(x / fw * 9 - ft * 2) * amp * .25;
+        x ? fx.lineTo(x, y) : fx.moveTo(x, y);
+      }
+      fx.strokeStyle = l === 13 ? 'rgba(154,205,124,.75)' : `rgba(200,225,190,${.05 + (l % 5 === 0 ? .07 : 0)})`; fx.lineWidth = l === 13 ? 2 : 1; fx.stroke();
+    }
+    if (fRun && !reduced) requestAnimationFrame(fDraw);
+  }
+  new ResizeObserver(fResize).observe(fc); fResize();
+  new IntersectionObserver(([e]) => { const was = fRun; fRun = e.isIntersecting; if (fRun && !was && !reduced) requestAnimationFrame(fDraw); }).observe(fc);
 
   // Kontakt
   $('#copyMail').addEventListener('click', async e => { try { await navigator.clipboard.writeText('info@tcfoodconsulting.de'); e.target.textContent = 'Kopiert ✓'; } catch { e.target.textContent = 'info@tcfoodconsulting.de'; } setTimeout(() => e.target.textContent = 'Adresse kopieren', 2200); });
