@@ -55,7 +55,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dark .eyebrow,.diag .eyebrow,.ki .eyebrow{color:var(--mint)}
 h1,h2,h3{font-weight:400;letter-spacing:-.01em}
 h1,h2,h3,p,blockquote,li,summary{overflow-wrap:break-word}
-h1,h2,.statement p{hyphens:auto;-webkit-hyphens:auto}
+.statement p{hyphens:auto;-webkit-hyphens:auto}
 h2{font-family:var(--serif);font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin:18px 0 0}
 h1 em{font-style:italic;color:var(--mint-deep)}
 h2 em,h3 em{font-style:normal;color:inherit}
@@ -579,13 +579,15 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .about{padding:clamp(100px,12vw,170px) 0}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:64px;align-items:start}
 .portrait{position:sticky;top:110px;border-radius:28px;overflow:hidden;background:var(--ink);color:var(--paper);aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:space-between;padding:34px}
-.portrait canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
 .portrait > *{position:relative}
-.portrait .mono{color:var(--muted-d)}
+.portrait > .ph,.portrait > .shade{position:absolute;inset:0}
+.portrait .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.portrait > .shade{background:linear-gradient(180deg,rgba(11,16,12,.55) 0%,rgba(11,16,12,0) 22%,rgba(11,16,12,0) 45%,rgba(11,16,12,.88) 78%,rgba(11,16,12,.95) 100%)}
+.portrait .mono{color:rgba(243,240,232,.9)}
 .portrait .pmark{position:absolute;right:-8%;top:8%;width:62%;height:auto;color:var(--paper);opacity:.07}
 .portrait blockquote{font-family:var(--serif);font-size:clamp(28px,2.8vw,38px);line-height:1.12}
 .portrait blockquote em{color:var(--mint)}
-.portrait cite{display:block;font-style:normal;font-size:14px;color:var(--muted-d);margin-top:18px}
+.portrait cite{display:block;font-style:normal;font-size:14px;color:rgba(243,240,232,.75);margin-top:18px}
 .about-text p{font-size:18px;color:#2a3546;margin-bottom:18px}
 .about-text p.big{font-family:var(--serif);font-size:clamp(26px,2.4vw,32px);line-height:1.2;color:var(--text)}
 .timeline{margin-top:46px;position:relative;padding-left:30px}
@@ -600,7 +602,7 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .tl.now b{color:var(--mint-deep)}
 .principles{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .principles span{border:1px solid var(--line-l);border-radius:999px;padding:9px 16px;font-size:14px;background:#fbfaf6}
-@media (max-width:980px){.about-grid{grid-template-columns:1fr;gap:44px}.portrait{position:relative;top:0;aspect-ratio:auto;min-height:420px}}
+@media (max-width:980px){.about-grid{grid-template-columns:1fr;gap:44px}.portrait{position:relative;top:0;aspect-ratio:4/5;padding:24px}.portrait blockquote{font-size:24px}}
 
 /* ABLAUF */
 .process{background:var(--paper-2);padding:clamp(100px,12vw,160px) 0}
@@ -638,7 +640,7 @@ details .a{padding:0 0 26px;color:var(--muted);max-width:640px}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:64px;position:relative}
 .mail-big{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-size:clamp(28px,3vw,42px);text-decoration:none;border-bottom:1px solid var(--line-d);padding-bottom:6px;transition:color .3s,border-color .3s;word-break:break-all}
 .mail-big:hover{color:var(--mint);border-color:var(--mint)}
-.copy{margin-top:16px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--muted-d);border:1px solid var(--line-d);padding:8px 14px;border-radius:999px;transition:all .3s}
+.copy{margin-top:16px;font-size:13.5px;font-weight:500;color:var(--muted-d);border:1px solid var(--line-d);padding:8px 14px;border-radius:999px;transition:all .3s}
 .copy:hover{color:var(--paper);border-color:var(--paper)}
 .contact-info{margin-top:40px;display:grid;gap:18px;color:#c7cec4;font-size:15.5px}
 .contact-info span{display:block;font-size:10.5px;letter-spacing:.01em;color:var(--muted-d);margin-bottom:2px;font-weight:600}
@@ -659,6 +661,10 @@ form .btn{justify-self:start;margin-top:4px}
 .dur-link{display:inline-block;margin-top:8px;font-size:14.5px;font-weight:600;color:var(--mint-deep);text-decoration:none;border-bottom:1px solid currentColor}
 .dur-link:hover{opacity:.75}
 
+.me{display:flex;align-items:center;gap:16px;margin-top:28px}
+.me img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid rgba(154,205,124,.5)}
+.me b{display:block;font-size:17px}
+.me span{font-size:14px;color:var(--muted-d)}
 /* FOOTER */
 footer{background:var(--ink);color:var(--muted-d);border-top:1px solid var(--line-d);padding:40px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
@@ -1031,8 +1037,11 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <h2 id="ueber-h" data-reveal style="--d:1">Kein Berater von außen.<br><em>Einer aus der Produktion.</em></h2>
     <div class="about-grid">
       <div class="portrait" data-reveal style="--d:1">
-        <canvas id="flow" aria-hidden="true"></canvas>
-        <svg class="pmark" viewBox="0 0 538 665" aria-hidden="true"><use href="#tcmark"/></svg>
+        <picture class="ph">
+          <source type="image/webp" srcset="assets/tim-clausen-640.webp 640w, assets/tim-clausen-1000.webp 1000w" sizes="(max-width:980px) 92vw, 560px">
+          <img src="assets/tim-clausen-1000.jpg" srcset="assets/tim-clausen-640.jpg 640w, assets/tim-clausen-1000.jpg 1000w" sizes="(max-width:980px) 92vw, 560px" alt="Tim Clausen, Gründer von TC Food Consulting" width="1000" height="1250" loading="lazy" decoding="async">
+        </picture>
+        <i class="shade" aria-hidden="true"></i>
         <span class="mono">Tim Clausen · Gründer</span>
         <div>
           <blockquote>„Die Technik steht in vielen Betrieben schon. Entscheidend ist, <em>was jeden Tag</em> in der Produktion daraus gemacht wird.“</blockquote>
@@ -1107,6 +1116,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="contact-grid">
       <div data-reveal style="--d:2">
         <p class="lead" style="margin-top:0">Ein kurzes, unverbindliches Erstgespräch. Ich höre zu, stelle die richtigen Fragen und sage Ihnen ehrlich, ob und wie ich helfen kann.</p>
+        <div class="me"><picture><source type="image/webp" srcset="assets/tim-clausen-avatar.webp"><img src="assets/tim-clausen-avatar.jpg" alt="" width="120" height="120" loading="lazy"></picture><div><b>Tim Clausen</b><span>Ihr Ansprechpartner</span></div></div>
         <a class="btn btn-primary book-cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Termin online buchen <span class="arr">→</span></a>
         <p class="book-note">45 Minuten per Video · kostenfrei · Wochentags ab 16:30 und samstags vormittags</p>
         <div style="margin-top:36px"><a class="mail-big" href="mailto:info@tcfoodconsulting.de">info@tcfoodconsulting.de <span>↗</span></a></div>
@@ -1496,24 +1506,6 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 
   // Ablauf
   new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $('#proc').classList.add('in'); o.disconnect(); } }, { threshold: .35 }).observe($('#proc'));
-
-  // Fließende Linien im Porträt-Feld
-  const fc = $('#flow'), fx = fc.getContext('2d'); let fw, fh, ft = 0, fRun = false;
-  function fResize() { const r = fc.getBoundingClientRect(), d = Math.min(devicePixelRatio, 2); fw = fc.width = r.width * d; fh = fc.height = r.height * d; }
-  new ResizeObserver(fResize).observe(fc); fResize();
-  function fDraw() {
-    ft += .004; fx.clearRect(0, 0, fw, fh);
-    for (let l = 0; l < 26; l++) {
-      fx.beginPath();
-      for (let x = 0; x <= fw; x += 8) {
-        const y = fh * .18 + l * fh * .022 + Math.sin(x / fw * 4 + ft * 3 + l * .25) * fh * .05 * (1 - l / 34) + Math.sin(x / fw * 9 - ft * 2) * fh * .012;
-        x ? fx.lineTo(x, y) : fx.moveTo(x, y);
-      }
-      fx.strokeStyle = l === 13 ? 'rgba(154,205,124,.9)' : `rgba(143,211,255,${.05 + (l % 5 === 0 ? .08 : 0)})`; fx.lineWidth = l === 13 ? 2 : 1; fx.stroke();
-    }
-    if (fRun && !reduced) requestAnimationFrame(fDraw);
-  }
-  new IntersectionObserver(([e]) => { const was = fRun; fRun = e.isIntersecting; if (fRun && !was) requestAnimationFrame(fDraw); }).observe(fc);
 
   // Kontakt
   $('#copyMail').addEventListener('click', async e => { try { await navigator.clipboard.writeText('info@tcfoodconsulting.de'); e.target.textContent = 'Kopiert ✓'; } catch { e.target.textContent = 'info@tcfoodconsulting.de'; } setTimeout(() => e.target.textContent = 'Adresse kopieren', 2200); });
