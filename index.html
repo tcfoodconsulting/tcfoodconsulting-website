@@ -427,6 +427,11 @@ form{display:grid;gap:14px}
 form .btn{justify-self:start;margin-top:4px}
 @media (max-width:980px){.contact-grid{grid-template-columns:1fr;gap:50px}}
 
+.book-cta{margin-top:30px}
+.book-note{margin-top:12px;font-size:14px;color:var(--muted-d)}
+.dur-link{display:inline-block;margin-top:8px;font-size:14.5px;font-weight:600;color:var(--mint-deep);text-decoration:none;border-bottom:1px solid currentColor}
+.dur-link:hover{opacity:.75}
+
 /* FOOTER */
 footer{background:var(--ink);color:var(--muted-d);border-top:1px solid var(--line-d);padding:40px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
@@ -485,7 +490,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     </h1>
     <p class="hero-sub" data-reveal style="--d:6"><strong>Analysen vor Ort, Shopfloor-Systeme, Führungskräfte und Projekte, die zu Ende gebracht werden</strong> – für mittelständische Lebensmittelbetriebe in Franken und Bayern. Erarbeitet mit Ihrem Team, immer auditkonform.</p>
     <div class="hero-cta" data-reveal style="--d:7">
-      <a class="btn btn-primary magnetic" href="#kontakt">Erstgespräch vereinbaren <span class="arr">→</span></a>
+      <a class="btn btn-primary magnetic" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Erstgespräch buchen <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#diagnose">Wo drückt es bei Ihnen?</a>
     </div>
   </div>
@@ -693,7 +698,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <h3 class="sub-h" data-reveal>So läuft der Start</h3>
     <div class="proc" id="proc" style="margin-top:40px">
       <div class="proc-line"><i></i></div>
-      <div class="p-step" style="--d:0"><div class="n">01</div><h3>Kennenlernen</h3><p>Ein unverbindliches Gespräch: Wo drückt es, was soll sich ändern, passt das zusammen? Ehrlich und ohne Verkaufsdruck.</p><span class="dur">45 Minuten · kostenfrei</span></div>
+      <div class="p-step" style="--d:0"><div class="n">01</div><h3>Kennenlernen</h3><p>Ein unverbindliches Gespräch: Wo drückt es, was soll sich ändern, passt das zusammen? Ehrlich und ohne Verkaufsdruck.</p><span class="dur">45 Minuten · kostenfrei</span><br><a class="dur-link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Termin wählen →</a></div>
       <div class="p-step" style="--d:1"><div class="n">02</div><h3>Blick in die Produktion</h3><p>Ich schaue mir Ihre Abläufe vor Ort an, spreche mit Ihren Leuten und finde die Stellen mit der größten Wirkung.</p><span class="dur">vor Ort</span></div>
       <div class="p-step" style="--d:2"><div class="n">03</div><h3>Plan mit Prioritäten</h3><p>Sie bekommen einen klaren Plan: was zuerst angegangen wird, was es bringen soll und woran wir den Fortschritt messen.</p><span class="dur">schriftlich, mit Rahmen</span></div>
       <div class="p-step" style="--d:3"><div class="n">04</div><h3>Umsetzung</h3><p>Gemeinsam mit Ihren Führungskräften, bis es im Alltag läuft – danach übernehmen Ihre Leute, ich steuere und prüfe.</p><span class="dur">im Rhythmus Ihres Betriebs</span></div>
@@ -728,6 +733,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div class="contact-grid">
       <div data-reveal style="--d:2">
         <p class="lead" style="margin-top:0">Ein kurzes, unverbindliches Erstgespräch. Ich höre zu, stelle die richtigen Fragen und sage Ihnen ehrlich, ob und wie ich helfen kann.</p>
+        <a class="btn btn-primary book-cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Termin online buchen <span class="arr">→</span></a>
+        <p class="book-note">45 Minuten per Video · kostenfrei · Wochentags ab 16:30 und samstags vormittags</p>
         <div style="margin-top:36px"><a class="mail-big" href="mailto:info@tcfoodconsulting.de">info@tcfoodconsulting.de <span>↗</span></a></div>
         <button class="copy" id="copyMail" type="button">Adresse kopieren</button>
         <div class="contact-info">
@@ -776,6 +783,8 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   <p>Diese Website wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie Ihre IP-Adresse, um die Seite auszuliefern und die Sicherheit des Dienstes zu gewährleisten. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist unter dem EU-US Data Privacy Framework zertifiziert.</p>
   <h3>Keine Cookies, kein Tracking</h3>
   <p>Diese Website setzt keine Cookies und nutzt keine Analyse- oder Tracking-Dienste. Schriftarten und alle weiteren Inhalte werden direkt von diesem Server geladen, es werden keine Inhalte von Drittanbietern eingebunden.</p>
+  <h3>Terminbuchung</h3>
+  <p>Für die Buchung eines Erstgesprächs verlinke ich auf die Terminbuchung von Google Kalender (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Erst wenn Sie den Link anklicken, werden Daten an Google übertragen. Ihre Angaben bei der Buchung (Name, E-Mail-Adresse, Betrieb) nutze ich ausschließlich zur Durchführung des Gesprächs (Art. 6 Abs. 1 lit. b DSGVO). Das Gespräch findet über Google Meet statt; es gilt die Datenschutzerklärung von Google.</p>
   <h3>Kontaktformular und E-Mail</h3>
   <p>Das Formular speichert keine Daten. Es öffnet lediglich Ihr E-Mail-Programm mit einem vorbereiteten Text, den Sie selbst absenden. Wenn Sie mir schreiben, nutze ich Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO). Eine Weitergabe an Dritte erfolgt nicht. Die Daten werden gelöscht, sobald sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
   <h3>Ihre Rechte</h3>
