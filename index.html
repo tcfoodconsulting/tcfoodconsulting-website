@@ -348,6 +348,228 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .sub-h{font-family:var(--serif);font-size:clamp(28px,3vw,40px);margin-top:clamp(70px,9vw,110px)}
 @media (max-width:980px){.forms{grid-template-columns:1fr}}
 
+/* KI-BAUSTEIN */
+.ki{padding:clamp(100px,12vw,170px) 0;background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.ki::before{content:"";position:absolute;width:1100px;height:1100px;left:-400px;top:-300px;background:radial-gradient(closest-side,rgba(154,205,124,.08),transparent);pointer-events:none}
+.ki .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad);position:relative}
+.ki .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.ki .eyebrow::before{content:"";width:22px;height:1px;background:currentColor;opacity:.6}
+.ki h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,80px);line-height:1.02;margin-top:18px;letter-spacing:-.01em}
+.ki h2 em,.ki h3 em{font-style:italic;color:var(--mint)}
+.ki .lead{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:660px;margin-top:22px}
+.ki-part{margin-top:clamp(80px,10vw,130px)}
+.ki-part>header{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
+.ki-part h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,46px);line-height:1.05}
+.ki-part header p{color:var(--soft);font-size:16px}
+.ki-k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.ki-card{background:linear-gradient(180deg,#131c15,#0d140e);border:1px solid var(--line-d);border-radius:24px}
+.ki-note{font-size:12.5px;color:var(--muted-d);margin-top:14px}
+@media (max-width:900px){.ki-part>header{grid-template-columns:1fr;gap:12px}}
+
+.role{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px;counter-reset:r}
+.role li{position:relative;padding:22px 20px;border:1px solid var(--line-d);border-radius:20px;background:rgba(243,240,232,.02)}
+.role li span{font-family:var(--mono);font-size:12px;color:var(--mint)}
+.role li b{display:block;font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.1;margin:10px 0 8px}
+.role li p{font-size:14.5px;color:var(--soft)}
+.role li:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--mint);font-size:14px;z-index:1}
+.example{margin-top:clamp(70px,9vw,110px);padding-top:28px;border-top:1px solid var(--line-d)}
+.example b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin-top:8px;max-width:760px}
+.example+.ki-part{margin-top:44px}
+@media (max-width:980px){.role{grid-template-columns:1fr 1fr}.role li::after{display:none}}
+@media (max-width:520px){.role{grid-template-columns:1fr}}
+.hub .sys{transition:opacity .7s var(--ease)}
+.hub .sys.gone{opacity:.12}
+.hub .sys.in rect{fill:rgba(154,205,124,.16);stroke:rgba(154,205,124,.6)}
+/* A: Hub */
+.hub-wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:20px}
+.hub{padding:20px;position:relative}
+.hub-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line-d);border-radius:999px;padding:4px}
+.seg button{padding:9px 15px;border-radius:999px;font-size:14px;color:var(--soft);transition:background .3s,color .3s;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--mint);color:var(--ink);font-weight:600}
+.hub svg{width:100%;height:auto;display:block;margin-top:8px}
+.hub .sys rect{fill:#18221a;stroke:rgba(243,240,232,.16)}
+.hub .sys text{fill:var(--paper);font-family:var(--sans);font-size:13px;font-weight:500}
+.hub .sys .s2{fill:var(--muted-d);font-size:10.5px;font-family:var(--mono);letter-spacing:.06em}
+.hub .wire{stroke:rgba(243,240,232,.16);stroke-width:1.5;fill:none;transition:opacity .6s}
+.hub .wire.direct{stroke:rgba(255,181,71,.5);stroke-dasharray:4 5}
+.hub .pulse{fill:var(--mint)}
+.hub .core rect{fill:var(--mint)}
+.hub .core text{fill:var(--ink);font-family:var(--sans);font-weight:650;font-size:14px}
+.hub .core .s2{font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.1em}
+.hub .layer{transition:opacity .7s var(--ease)}
+.hub-side{padding:26px;display:flex;flex-direction:column;gap:18px}
+.stat b{display:block;font-weight:600;font-size:48px;line-height:1;letter-spacing:-.02em}
+.stat p{color:var(--soft);font-size:14.5px;margin-top:6px}
+.hub-side ul{list-style:none;border-top:1px solid var(--line-d)}
+.hub-side li{padding:11px 0;border-bottom:1px solid var(--line-d);font-size:14.5px;color:var(--soft);display:flex;gap:10px}
+.hub-side li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--mint);margin-top:9px}
+@media (max-width:980px){.hub-wrap{grid-template-columns:1fr}}
+
+/* A2: beide Richtungen */
+.bi{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.bi-flow{padding:22px}
+.bi-track{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:10px;margin:22px 0 20px}
+.bi-node{border:1px solid var(--line-d);border-radius:14px;padding:12px 14px;text-align:center;background:#18221a;min-width:86px}
+.bi-node b{display:block;font-size:15px}
+.bi-node small{font-family:var(--mono);font-size:10.5px;color:var(--muted-d)}
+.bi-node.core{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.bi-node.core small{color:rgba(11,16,12,.65)}
+.bi-line{position:relative;height:22px}
+.bi-line::before,.bi-line::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:rgba(243,240,232,.18)}
+.bi-line::before{top:5px}.bi-line::after{bottom:5px}
+.pk{position:absolute;width:10px;height:10px;border-radius:50%;opacity:0}
+.pk.out{top:1px;background:var(--mint);box-shadow:0 0 10px var(--mint)}
+.pk.back{bottom:1px;background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.pk.go{animation:pkR 1s var(--ease) forwards}
+.pk.ret{animation:pkL 1s var(--ease) forwards}
+@keyframes pkR{0%{left:0;opacity:1}90%{opacity:1}100%{left:calc(100% - 10px);opacity:0}}
+@keyframes pkL{0%{left:calc(100% - 10px);opacity:1}90%{opacity:1}100%{left:0;opacity:0}}
+.bi-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bi-card{border:1px solid var(--line-d);border-radius:16px;padding:16px;background:rgba(243,240,232,.03);transition:border-color .5s,background .5s,opacity .5s;opacity:.4}
+.bi-card.on{opacity:1}
+#biSend.on{border-color:rgba(154,205,124,.55);background:rgba(154,205,124,.07)}
+#biBack.on{border-color:rgba(255,181,71,.55);background:rgba(255,181,71,.06)}
+.bi-card .tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--mint)}
+#biBack .tag{color:var(--amber)}
+.bi-card b{display:block;font-size:14.5px;margin:6px 0 10px;font-weight:600}
+.bi-card ul{list-style:none}
+.bi-card li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:7px 0;border-top:1px solid var(--line-d);font-variant-numeric:tabular-nums}
+.bi-card li span{color:var(--muted-d)}
+.ext{padding:22px}
+.ext-list{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.ext-i{border:1px solid var(--line-d);border-radius:16px;padding:16px 18px;background:rgba(243,240,232,.02)}
+.ext-i b{font-family:var(--serif);font-weight:400;font-size:25px;display:block;margin:6px 0 4px;line-height:1.1}
+.ext-i p{font-size:14.5px;color:var(--soft)}
+.dir{font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 9px;border-radius:999px;border:1px solid}
+.dir.in{color:var(--mint);border-color:rgba(154,205,124,.45)}
+.dir.out{color:var(--amber);border-color:rgba(255,181,71,.45)}
+.dir.both{color:var(--paper);border-color:var(--line-d)}
+@media (max-width:980px){.bi{grid-template-columns:1fr}}
+@media (max-width:560px){.bi-cards{grid-template-columns:1fr}.bi-node{min-width:0;padding:10px 8px}.bi-node b{font-size:13.5px}.bi-node small{font-size:9.5px}.bi-track{gap:6px}}
+
+/* B: Agenten */
+.agents{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}
+.ag-tabs{display:flex;flex-direction:column;gap:8px}
+.ag-tab{text-align:left;padding:18px 20px;border:1px solid var(--line-d);border-radius:18px;transition:background .3s,border-color .3s,transform .4s var(--ease)}
+.ag-tab b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1}
+.ag-tab span{font-size:13.5px;color:var(--muted-d)}
+.ag-tab[aria-selected=true]{background:rgba(154,205,124,.08);border-color:rgba(154,205,124,.45);transform:translateX(6px)}
+.ag-run{padding:22px;min-height:470px;display:flex;flex-direction:column}
+.ag-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line-d)}
+.ag-head .live{display:flex;gap:8px;align-items:center;font-family:var(--mono);font-size:11px;color:var(--mint);letter-spacing:.12em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(154,205,124,.6)}70%,100%{box-shadow:0 0 0 10px rgba(154,205,124,0)}}
+.ag-ask{margin:16px 0 6px;padding:12px 14px;border-radius:14px;background:var(--navy-2);font-size:14.5px;align-self:flex-end;max-width:90%;border-bottom-right-radius:4px}
+.ag-log{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.ag-log li{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--soft);padding:9px 12px;border-radius:12px;background:rgba(243,240,232,.03);animation:inn .5s var(--ease)}
+.ag-log li i{flex:none;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line-d);display:grid;place-items:center}
+.ag-log li.done i{background:var(--mint);border-color:var(--mint)}
+.ag-log li.done i::after{content:"";width:7px;height:4px;border:2px solid var(--ink);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.ag-log li.busy i{border-top-color:var(--mint);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes inn{from{opacity:0;transform:translateY(6px)}}
+.ag-log .tx{flex:1;min-width:0}
+.ag-log .sys{flex:none;font-family:var(--mono);font-size:10.5px;padding:3px 7px;border-radius:6px;background:rgba(243,240,232,.07);color:var(--muted-d);white-space:nowrap}
+.ag-res{margin-top:auto;padding-top:14px}
+.ag-res div{border-radius:16px;padding:16px 18px;background:rgba(154,205,124,.08);border:1px solid rgba(154,205,124,.28);animation:inn .6s var(--ease)}
+.ag-res b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:4px;font-weight:600}
+.ag-res p{font-size:15px}
+@media (max-width:600px){.ag-log li{flex-wrap:wrap;column-gap:10px;row-gap:6px}.ag-log .tx{flex-basis:calc(100% - 28px)}.ag-log .sys{margin-left:28px}}
+@media (max-width:980px){.agents{grid-template-columns:1fr}.ag-tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory}.ag-tab{flex:0 0 72%;scroll-snap-align:start}.ag-tab[aria-selected=true]{transform:none}.ag-run{min-height:0}}
+
+/* C: Anlagendaten */
+.mach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.m-box{padding:22px}
+.m-box h4{font-family:var(--serif);font-weight:400;font-size:26px;margin:6px 0 16px;line-height:1.1}
+.assets{display:flex;flex-direction:column;gap:10px}
+.asset{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:rgba(243,240,232,.03);border:1px solid var(--line-d)}
+.asset .st{width:10px;height:10px;border-radius:50%;background:var(--mint)}
+.asset.stop .st{background:var(--amber);animation:ping 1.4s infinite}
+.asset b{font-size:14.5px;font-weight:600;display:block}
+.asset small{font-size:12px;color:var(--muted-d)}
+.asset .v{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.par{display:flex;flex-direction:column;gap:10px}
+.par div{display:grid;grid-template-columns:9.5em 1fr 2.6em;gap:10px;align-items:center;font-size:13.5px;color:var(--soft)}
+.par i{height:10px;border-radius:6px;background:rgba(243,240,232,.07);position:relative;overflow:hidden}
+.par i::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--mint);border-radius:6px;transform:scaleX(0);transform-origin:left;transition:transform 1.2s var(--ease)}
+.par div:first-child i::after{background:var(--amber)}
+.in .par i::after{transform:scaleX(1)}
+.par span{font-family:var(--mono);font-size:12px;text-align:right}
+.wart{display:flex;flex-direction:column;gap:14px}
+.wart div{font-size:13.5px}
+.wart div p{display:flex;justify-content:space-between;gap:10px;color:var(--soft)}
+.wart div p span{font-family:var(--mono);font-size:12px;color:var(--muted-d);white-space:nowrap}
+.wart i{display:block;height:8px;border-radius:6px;background:rgba(243,240,232,.07);margin-top:6px;overflow:hidden}
+.wart i::after{content:"";display:block;height:100%;width:var(--w);background:var(--c,var(--mint));border-radius:6px;transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease)}
+.in .wart i::after{transform:scaleX(1)}
+.wart .hint{font-size:12.5px;color:var(--amber);margin-top:4px}
+@media (max-width:980px){.mach{grid-template-columns:1fr}}
+
+/* D: Planer */
+.plan{padding:24px}
+.plan-top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line-d)}
+.plan-top .fc{font-family:var(--mono);font-size:12px;color:var(--muted-d)}
+.plan-top .fc b{color:var(--paper);font-weight:600}
+.btn-s{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;border:1px solid var(--line-d);font-size:14px;transition:background .25s,border-color .25s;min-height:44px}
+.btn-s:hover{background:rgba(243,240,232,.06)}
+.btn-s.pri{background:var(--mint);color:var(--ink);border-color:var(--mint);font-weight:600}
+.plan-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;margin-top:20px}
+.pt{width:100%;border-collapse:collapse;font-size:14px}
+.pt th{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-d);font-weight:500;text-align:right;padding:0 8px 10px;white-space:nowrap}
+.pt th:first-child,.pt td:first-child{text-align:left;padding-left:0}
+.pt td{padding:11px 8px;border-top:1px solid var(--line-d);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pt td.net{font-weight:650}
+.pt .flag{font-family:var(--mono);font-size:10.5px;color:var(--amber);display:block;font-weight:400}
+.pt select{background:#18221a;border:1px solid var(--line-d);border-radius:10px;padding:8px 28px 8px 10px;font-size:14px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted-d) 50%),linear-gradient(135deg,var(--muted-d) 50%,transparent 50%);background-position:calc(100% - 14px) 52%,calc(100% - 9px) 52%;background-size:5px 5px;background-repeat:no-repeat;min-height:40px}
+.pt select.diff{border-color:var(--amber);color:var(--amber)}
+.pt .ai{font-family:var(--mono);font-size:10.5px;color:var(--mint);display:block;margin-top:3px}
+.lines{display:flex;flex-direction:column;gap:12px}
+.ln{padding:14px 16px;border-radius:16px;background:rgba(243,240,232,.03);border:1px solid var(--line-d)}
+.ln header{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ln header b{font-size:15px}
+.ln header span{font-family:var(--mono);font-size:11.5px;color:var(--muted-d)}
+.ln .bar{height:12px;border-radius:7px;background:rgba(243,240,232,.07);margin:10px 0 8px;position:relative;overflow:hidden}
+.ln .bar i{position:absolute;top:0;bottom:0;left:0;background:var(--mint);border-radius:7px;transition:width .7s var(--ease),background .4s}
+.ln .bar i.over{background:var(--amber)}
+.ln .bar::after{content:"";position:absolute;top:0;bottom:0;left:83.3%;width:2px;background:rgba(243,240,232,.45)}
+.ln p{font-size:13px;color:var(--soft);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cost{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cost div{padding:16px;border-radius:16px;background:rgba(243,240,232,.03);border:1px solid var(--line-d)}
+.cost span{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d)}
+.cost b{display:block;font-size:clamp(20px,2.2vw,28px);font-weight:600;margin-top:6px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.cost .dev{transition:border-color .4s,background .4s}
+.cost .dev.bad{border-color:rgba(255,181,71,.55);background:rgba(255,181,71,.07)}
+.cost .dev.bad b{color:var(--amber)}
+.cost .dev.good b{color:var(--mint)}
+.why{margin-top:12px;font-size:13.5px;color:var(--soft);min-height:1.6em}
+@media (max-width:980px){.plan-grid{grid-template-columns:1fr}.cost{grid-template-columns:1fr 1fr}.cost .dev{grid-column:1/-1}.tscroll{overflow-x:auto}}
+.ki-foot{margin-top:56px;text-align:center;color:var(--muted-d);font-size:15px;max-width:720px;margin-inline:auto}
+.ki-foot b{color:var(--paper);font-weight:600}
+
+.ki{--soft:#c7cec4}
+.ki select{font:inherit;color:var(--paper)}
+.ki select option{background:var(--navy);color:var(--paper)}
+.ki-teaser{margin-top:clamp(60px,8vw,96px);display:flex;align-items:center;justify-content:space-between;gap:28px;padding:30px 32px;border-radius:26px;border:1px solid rgba(154,205,124,.35);background:linear-gradient(135deg,rgba(154,205,124,.10),rgba(154,205,124,.02))}
+.ki-teaser b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.6vw,36px);line-height:1.12;margin:8px 0 16px;max-width:720px}
+.ki-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ki-chips span{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line-d);color:var(--soft)}
+.ki-toggle{flex:none;display:inline-flex;align-items:center;gap:14px;padding:14px 16px 14px 24px;border-radius:999px;background:var(--mint);color:var(--ink);font-weight:600;font-size:15.5px;min-height:52px;transition:box-shadow .3s}
+.ki-toggle:hover{box-shadow:0 14px 36px -12px rgba(154,205,124,.7)}
+.ki-toggle .pm{width:28px;height:28px;border-radius:50%;background:var(--ink);position:relative;transition:transform .45s var(--ease)}
+.ki-toggle .pm::before,.ki-toggle .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.6px;background:var(--mint);transform:translate(-50%,-50%)}
+.ki-toggle .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.ki-toggle[aria-expanded=true] .pm{transform:rotate(45deg)}
+.ki-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s var(--ease)}
+.ki-more>div{overflow:hidden;min-height:0}
+.ki-more.open{grid-template-rows:1fr}
+.ki-more-in{opacity:0;transition:opacity .6s}
+.ki-more.open .ki-more-in{opacity:1;transition-delay:.25s}
+.ki-more-in>.ki-part:first-child{margin-top:clamp(56px,7vw,90px)}
+.ki-close{display:block;margin:36px auto 0;padding:12px 22px;border-radius:999px;border:1px solid var(--line-d);color:var(--soft);font-size:14.5px;min-height:44px}
+.ki-close:hover{color:var(--paper);border-color:var(--paper)}
+@media (max-width:760px){.ki-teaser{flex-direction:column;align-items:flex-start;padding:24px 22px}.ki-toggle{width:100%;justify-content:space-between}}
+
 /* ÜBER MICH */
 .about{padding:clamp(100px,12vw,170px) 0}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:64px;align-items:start}
@@ -618,35 +840,181 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   </div>
 </section>
 
-<!-- DIGITAL -->
-<section class="digital" id="digital" aria-labelledby="dig-h">
+<!-- DIGITALISIERUNG / KI -->
+<section class="ki" id="digital" aria-labelledby="ki-h">
   <div class="wrap">
-    <span class="eyebrow" data-reveal>Digitalisierung</span>
-    <h2 id="dig-h" data-reveal style="--d:1">Daten, wo sie helfen.<br><em>Und nur dort.</em></h2>
-    <div class="dig-grid">
-      <div data-reveal style="--d:1">
-        <p class="lead" style="margin-top:0">Digitalisierung ist für mich ein Werkzeug von mehreren – kein Selbstzweck und kein Softwareprojekt. Herstellerunabhängig und ausgehend von dem, was Ihre Anlagen und Ihre Leute schon hergeben.</p>
-        <ul class="dig-list">
-          <li><b>Kennzahlen live an der Linie</b>Output, Stillstände und Ausschuss in Echtzeit – damit die Schicht noch in derselben Stunde reagiert.</li>
-          <li><b>Wissen im Betrieb sichern</b>Arbeitsanweisungen, Schichtlogs und Erfahrung an einem Ort, für alle Schichten verfügbar.</li>
-          <li><b>KI aus Ihren eigenen Daten</b>Antworten auf Fragen wie „Warum stand die Linie letzte Woche?“ – aus Ihren Unterlagen, nicht aus dem Internet.</li>
-        </ul>
-        <p class="small-print" style="text-align:left;margin-top:28px">Angefangen wird klein – mit <b>einer Linie</b>. Ausgebaut wird nur, was sich im Alltag bewährt.</p>
+    <span class="eyebrow">Digitalisierungsprojekte</span>
+    <h2 id="ki-h">Ihr Bindeglied zur<br><em>richtigen Technik.</em></h2>
+    <p class="lead">Ich verkaufe keine Software. Ich kläre, was Ihr Betrieb wirklich braucht, bringe die passenden Partner an den Tisch und verantworte die Umsetzung – vom Lastenheft bis zur Einführung an der Linie.</p>
+
+    <ol class="role">
+      <li><span>01</span><b>Bedarf &amp; Lastenheft</b><p>Was soll das System leisten – aus Sicht von Produktion, Qualität, Technik und Planung.</p></li>
+      <li><span>02</span><b>Partnerauswahl</b><p>Software, SAP-Spezialisten, Anlagenanbindung: aus meinem Netzwerk geprüfter Partner.</p></li>
+      <li><span>03</span><b>Projektsteuerung</b><p>Termine, Budget, Schnittstellen und Abnahmen – ein Verantwortlicher für alle Gewerke.</p></li>
+      <li><span>04</span><b>Einführung an der Linie</b><p>Schulung, Begleitung im Schichtbetrieb, bis das System im Alltag genutzt wird.</p></li>
+    </ol>
+    <p class="ki-note">Mit welchen Partnern ich arbeite und wie, lege ich Ihnen offen.</p>
+
+    <div class="ki-teaser">
+      <div>
+        <span class="ki-k">Beispielprojekt</span>
+        <b>Eine Plattform für Produktion, Qualität, Technik und Planung – mit KI-Agenten</b>
+        <div class="ki-chips"><span>Andocken oder ablösen</span><span>Auftrag direkt an die Anlage</span><span>Externe Partner</span><span>KI-Agenten</span><span>Anlagendaten live</span><span>Personal- &amp; Anlagenplanung</span></div>
       </div>
-      <div data-reveal style="--d:2">
-        <div class="dash" id="dash" aria-label="Beispielansicht eines Produktions-Dashboards" role="img">
-          <div class="dash-head"><span class="mono">Linie 2 · Spätschicht</span><span class="tag"><i class="dot"></i>LIVE</span></div>
-          <div class="tiles">
-            <div class="tile"><span>Output / h</span><b id="dOut">1.248</b><small class="up" id="dOutT">▲ 3,1 % zum Ziel</small></div>
-            <div class="tile" id="dStopTile"><span>Stillstand</span><b id="dStop">14 min</b><small id="dStopT">heute</small></div>
-            <div class="tile"><span>Ausschuss</span><b id="dQ">0,8 %</b><small class="up">▼ ggü. Vorwoche</small></div>
+      <button class="ki-toggle" type="button" id="kiToggle" aria-expanded="false" aria-controls="kiMore"><span class="lbl">Beispielprojekt ansehen</span><span class="pm" aria-hidden="true"></span></button>
+    </div>
+    <div class="ki-more" id="kiMore"><div><div class="ki-more-in">
+
+    <!-- A: Oberfläche über bestehenden Systemen -->
+    <div class="ki-part">
+      <header>
+        <h3>Andocken oder ablösen.<br><em>Sie entscheiden.</em></h3>
+        <p>Die Plattform kann Ihre bestehenden Systeme verbinden und darüber eine gemeinsame Oberfläche legen. Sie kann aber auch Systeme komplett ablösen – wenn eines fehlt, das alte nicht leistet, was es soll, oder Lizenzkosten gespart werden sollen.</p>
+      </header>
+      <div class="hub-wrap">
+        <div class="ki-card hub">
+          <div class="hub-top">
+            <span class="ki-k" id="hubLbl">Heute: jedes System einzeln</span>
+            <div class="seg" role="group" aria-label="Ansicht wählen"><button type="button" data-m="0" aria-pressed="true">Heute</button><button type="button" data-m="1" aria-pressed="false">Verbinden</button><button type="button" data-m="2" aria-pressed="false">Ablösen</button></div>
           </div>
-          <div class="chart"><svg id="dChart" viewBox="0 0 600 170" preserveAspectRatio="none" aria-hidden="true"></svg></div>
-          <div class="feed" id="feed"></div>
+          <svg id="hubSvg" viewBox="0 0 640 400" role="img" aria-label="Schaubild: Mitarbeitende arbeiten vorher mit sieben Systemen einzeln, nachher über eine gemeinsame Oberfläche"></svg>
         </div>
-        <p class="dash-note">Beispielansicht mit Demodaten.</p>
+        <div class="ki-card hub-side">
+          <div class="stat"><b id="hubNum">7</b><p id="hubTxt">Systeme, Logins und Oberflächen, in die sich jede Führungskraft einarbeiten muss.</p></div>
+          <ul id="hubList"></ul>
+        </div>
       </div>
     </div>
+
+    <!-- A2: In beide Richtungen, über die Werksgrenze -->
+    <div class="ki-part">
+      <header>
+        <h3>In beide Richtungen.<br><em>Über die Werksgrenze.</em></h3>
+        <p>Daten werden nicht nur gelesen, sondern auch geschrieben: Ein Auftrag aus SAP geht mit allen Einstellungen direkt an die Anlage, die Rückmeldung zurück. Und auch Kunden, Logistikdienstleister und Lieferanten sind angebunden.</p>
+      </header>
+      <div class="bi">
+        <div class="ki-card bi-flow" id="biFlow">
+          <span class="ki-k">Auftrag an die Anlage – und zurück</span>
+          <div class="bi-track">
+            <div class="bi-node"><b>SAP</b><small>Auftrag</small></div>
+            <div class="bi-line"><i class="pk out" id="pkOut"></i><i class="pk back" id="pkBack"></i></div>
+            <div class="bi-node core"><b>Plattform</b><small>übersetzt</small></div>
+            <div class="bi-line"><i class="pk out" id="pkOut2"></i><i class="pk back" id="pkBack2"></i></div>
+            <div class="bi-node"><b>Anlage</b><small>Steuerung</small></div>
+          </div>
+          <div class="bi-cards">
+            <div class="bi-card" id="biSend"><span class="tag">→ An die Anlage</span><b>Auftrag 400318 · Artikel C · 8.400 Stk</b>
+              <ul><li><span>Rezept</span>C-250 v4</li><li><span>Ofentemperatur</span>215 °C</li><li><span>Bandgeschwindigkeit</span>3,2 m/min</li><li><span>Beutelformat</span>250 g · 180 mm</li></ul></div>
+            <div class="bi-card" id="biBack"><span class="tag">← Zurück an SAP</span><b>Rückmeldung automatisch gebucht</b>
+              <ul><li><span>Gutmenge</span>8.352 Stk</li><li><span>Ausschuss</span>48 Stk</li><li><span>Laufzeit</span>3:42 h</li><li><span>Charge</span>L-25-0612</li></ul></div>
+          </div>
+          <p class="ki-note" style="margin-top:12px">Keine Abschreibfehler, keine Zettel, kein falsch eingestelltes Rezept.</p>
+        </div>
+        <div class="ki-card ext">
+          <span class="ki-k">Externe Partner</span>
+          <div class="ext-list">
+            <div class="ext-i"><span class="dir in">← ein</span><b>Kunden</b><p>Abverkaufszahlen und Forecasts direkt aus dem Kundensystem – die Planung rechnet sofort neu.</p></div>
+            <div class="ext-i"><span class="dir both">⇄ beide</span><b>Logistikdienstleister</b><p>Palettenbestände abrufen, Kommissionieraufträge übergeben, Abholungen abstimmen.</p></div>
+            <div class="ext-i"><span class="dir out">→ aus</span><b>Lieferanten</b><p>Intelligente Bestellvorschläge für Ersatzteile – aus Laufzeiten, Verschleiß, Lagerbestand und Lieferzeiten. Bestellt wird nach Freigabe.</p></div>
+          </div>
+        </div>
+      </div>
+      <p class="ki-note">Beispielablauf mit Demodaten. Welche Systeme angebunden werden, hängt von Ihrem Betrieb und Ihren Partnern ab.</p>
+    </div>
+
+    <!-- B: KI-Agenten -->
+    <div class="ki-part">
+      <header>
+        <h3>KI-Agenten, die<br><em>mitarbeiten.</em></h3>
+        <p>Agenten übernehmen wiederkehrende Aufgaben über Abteilungsgrenzen hinweg: Sie lesen aus Ihren Systemen, bereiten vor, erinnern und dokumentieren. Entschieden und freigegeben wird weiterhin von Menschen.</p>
+      </header>
+      <div class="agents">
+        <div class="ag-tabs" role="tablist" aria-label="Agenten" id="agTabs"></div>
+        <div class="ki-card ag-run" role="tabpanel" aria-live="polite">
+          <div class="ag-head"><span class="ki-k" id="agName">Agent</span><span class="live"><i class="dot"></i>ARBEITET</span></div>
+          <div class="ag-ask" id="agAsk"></div>
+          <ul class="ag-log" id="agLog"></ul>
+          <div class="ag-res" id="agRes"></div>
+        </div>
+      </div>
+      <p class="ki-note">Beispielablauf mit Demodaten.</p>
+    </div>
+
+    <!-- C: Anlagendaten -->
+    <div class="ki-part" id="machPart">
+      <header>
+        <h3>Jede Anlage.<br><em>Ein Bild.</em></h3>
+        <p>Herstellerunabhängig: Wir greifen die relevanten Daten jeder Anlage ab, egal von welchem Hersteller und aus welchem Baujahr – und zeigen sie live, statt sie in Steuerungen und Excel-Listen zu verstecken.</p>
+      </header>
+      <div class="mach">
+        <div class="ki-card m-box">
+          <span class="ki-k">Live-Status</span><h4>Anlagen jetzt</h4>
+          <div class="assets" id="assets"></div>
+        </div>
+        <div class="ki-card m-box">
+          <span class="ki-k">Störmeldungen · 30 Tage</span><h4>Wo die Zeit verloren geht</h4>
+          <div class="par">
+            <div>Produktstau<i style="--w:100%"></i><span>27 %</span></div>
+            <div>Siegelnaht undicht<i style="--w:70%"></i><span>19 %</span></div>
+            <div>Etikettierer<i style="--w:56%"></i><span>15 %</span></div>
+            <div>Metalldetektor<i style="--w:48%"></i><span>13 %</span></div>
+            <div>Sortenwechsel<i style="--w:41%"></i><span>11 %</span></div>
+            <div>Sonstige<i style="--w:56%"></i><span>15 %</span></div>
+          </div>
+        </div>
+        <div class="ki-card m-box">
+          <span class="ki-k">Wartung nach Laufzeit</span><h4>Was als Nächstes fällig ist</h4>
+          <div class="wart">
+            <div><p>Siegelbacken Schlauchbeutler<span>1.420 / 1.500 h</span></p><i style="--w:95%;--c:var(--amber)"></i><p class="hint">Fällig in ca. 3 Produktionstagen – Termin vorgeschlagen</p></div>
+            <div><p>Förderkette Tunnelofen<span>2.600 / 4.000 h</span></p><i style="--w:65%"></i></div>
+            <div><p>Ventilatoren Spiralfroster<span>3.900 / 8.000 h</span></p><i style="--w:49%"></i></div>
+            <div><p>Teigteiler Messerwalze<span>380 / 1.000 h</span></p><i style="--w:38%"></i></div>
+          </div>
+        </div>
+      </div>
+      <p class="ki-note">Beispielansicht mit Demodaten.</p>
+    </div>
+
+    <!-- D: Personal- und Anlagenplanung -->
+    <div class="ki-part">
+      <header>
+        <h3>Planung, die mit dem<br><em>Forecast mitläuft.</em></h3>
+        <p>Rollierende Forecasts, Lagerbestände, Sperrungen, Nacharbeit, Anlagenleistung und Personal: Die KI schlägt die beste Anlagenbelegung vor. Weichen Sie bewusst davon ab, sehen Sie sofort, was es kostet.</p>
+      </header>
+      <div class="ki-card plan">
+        <div class="plan-top">
+          <span class="fc">Planungswoche <b>KW 3</b> · Forecast-Stand <b id="fcVer">V1</b></span>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn-s" type="button" id="fcNew">Neuer Forecast vom Kunden</button>
+            <button class="btn-s pri" type="button" id="toAi">KI-Vorschlag übernehmen</button>
+          </div>
+        </div>
+        <div class="plan-grid">
+          <div class="tscroll">
+            <table class="pt" id="pt">
+              <thead><tr><th>Artikel</th><th>Forecast</th><th>Lager (Logistik)</th><th>Gesperrt</th><th>Bedarf</th><th>Anlage</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <p class="ki-note">Mengen in Packungen. Forecast aus dem Kundensystem, Lager vom Logistikdienstleister. Bedarf = Forecast − frei verfügbares Lager + Sicherheitsbestand.</p>
+          </div>
+          <div>
+            <div class="lines" id="lines"></div>
+          </div>
+        </div>
+        <div class="cost">
+          <div><span>KI-Vorschlag</span><b id="cAi">–</b></div>
+          <div><span>Ihr Plan</span><b id="cMe">–</b></div>
+          <div class="dev" id="cDevBox"><span>Abweichung</span><b id="cDev">0 €</b></div>
+        </div>
+        <p class="why" id="why"></p>
+      </div>
+      <p class="ki-note">Vereinfachtes Beispiel mit Demodaten: Personalkosten, Anlagenstundensatz, Rüstkosten und Mehrarbeitszuschlag.</p>
+    </div>
+
+    <p class="ki-foot">Das ist <b>ein Beispiel</b> für ein Digitalisierungsprojekt. Was in Ihrem Betrieb sinnvoll ist – verbinden, ablösen oder erst einmal gar nichts –, klären wir gemeinsam. Gestartet wird mit einem Bereich und einem klaren Ziel.</p>
+    <button class="ki-close" type="button" id="kiClose">Beispielprojekt schließen ↑</button>
+    </div></div></div>
+
   </div>
 </section>
 
@@ -793,6 +1161,193 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 
 <script type="module" src="assets/hero.js"></script>
 <script>
+
+{
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const eur = n => Math.round(n).toLocaleString('de-DE') + ' €';
+  const num = n => Math.round(n).toLocaleString('de-DE');
+
+  /* ---------- A: Hub ---------- */
+  const SYS = [['SAP', 'ERP · Aufträge'], ['Dokumente', 'DMS · Anweisungen'], ['Instandhaltung', 'Aufträge · Teile'], ['SharePoint', 'Dateien · Listen'], ['Zeiterfassung', 'Schichten · Personal'], ['QM-System', 'Prüfungen · Sperren'], ['Anlagen', 'Steuerungen · Sensoren']];
+  const svg = $('#hubSvg'), cx = 320, cy = 200;
+  let pos = [];
+  const person = [cx, cy];
+  function buildHub() {
+  const narrow = svg.clientWidth < 520, NP = [[0, -205], [96, -112], [96, 112], [96, 205], [-96, 205], [-96, 112], [-96, -112]];
+  pos = narrow ? NP.map(([x, y]) => [cx + x, cy + y]) : SYS.map((_, i) => { const a = -Math.PI / 2 + (i / SYS.length) * Math.PI * 2; return [cx + Math.cos(a) * 250, cy + Math.sin(a) * 158]; });
+  let h = '<g class="layer" id="lyB">' + pos.map(([x, y]) => `<path class="wire direct" d="M${person[0]} ${person[1]} L${x} ${y}"/>`).join('') + '</g>';
+  h += '<g class="layer" id="lyA" style="opacity:0">' + pos.map(([x, y], i) => `<path class="wire" id="w${i}" d="M${cx} ${cy} Q${(cx + x) / 2} ${(cy + y) / 2 - 20} ${x} ${y}"/>`).join('') + '<g id="pulses"></g></g>';
+  h += pos.map(([x, y], i) => `<g class="sys" transform="translate(${x - 62} ${y - 22})"><rect width="124" height="44" rx="12"/><text x="12" y="19">${SYS[i][0]}</text><text class="s2" x="12" y="34">${SYS[i][1]}</text></g>`).join('');
+  h += `<g class="layer" id="coreB"><circle cx="${cx}" cy="${cy}" r="30" fill="#18221a" stroke="rgba(255,181,71,.6)"/><text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="#f3f0e8" font-size="20">?</text><text x="${cx}" y="${cy + 50}" text-anchor="middle" fill="#9da79b" font-family="JetBrains Mono" font-size="10" letter-spacing="1">7 LOGINS</text></g>`;
+  h += `<g class="layer core" id="coreA" style="opacity:0"><rect x="${cx - 78}" y="${cy - 30}" width="156" height="60" rx="16"/><text x="${cx}" y="${cy - 2}" text-anchor="middle">Eine Oberfläche</text><text class="s2" x="${cx}" y="${cy + 15}" text-anchor="middle" id="coreSub">+ KI-AGENTEN</text></g>`;
+  svg.innerHTML = h;
+  }
+  buildHub();
+  function fitHub() {
+    $$('#hubSvg .sys').forEach((g, i) => {
+      const t = [...g.querySelectorAll('text')].reduce((m, el) => Math.max(m, el.getComputedTextLength()), 0);
+      const w = Math.ceil(t + 26), r = g.querySelector('rect');
+      r.setAttribute('width', w); g.setAttribute('transform', `translate(${pos[i][0] - w / 2} ${pos[i][1] - 22})`);
+    });
+    const b = svg.getBBox(); svg.setAttribute('viewBox', `${b.x - 8} ${b.y - 8} ${b.width + 16} ${b.height + 16}`);
+  }
+  fitHub(); if (document.fonts) document.fonts.ready.then(fitHub);
+  let lastNarrow = svg.clientWidth < 520;
+  new ResizeObserver(() => { const n = svg.clientWidth < 520; if (n === lastNarrow) return; lastNarrow = n;
+    const m = mode; buildHub(); pulses = []; fitHub(); mode = -1; setHub(m < 0 ? 0 : m); }).observe(svg);
+  let pulses = [], hubOn = false, hubRaf = 0;
+  function hubLoop(t) {
+    if (!hubOn) return;
+    if (pulses.length < 10 && Math.random() < .08) { let i = Math.floor(Math.random() * SYS.length); if (mode === 2 && ABS.includes(i)) i = [0, 6][Math.floor(Math.random() * 2)]; const el = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); el.setAttribute('r', 3.5); el.setAttribute('class', 'pulse'); $('#pulses').append(el); pulses.push({ el, p: $('#w' + i), t: 0, dir: Math.random() < .5 }); }
+    pulses = pulses.filter(o => { o.t += .012; if (o.t >= 1) { o.el.remove(); return false; } const L = o.p.getTotalLength(), pt = o.p.getPointAtLength((o.dir ? o.t : 1 - o.t) * L); o.el.setAttribute('cx', pt.x); o.el.setAttribute('cy', pt.y); o.el.setAttribute('opacity', Math.sin(Math.PI * o.t)); return true; });
+    hubRaf = requestAnimationFrame(hubLoop);
+  }
+  // Modus 0 = heute, 1 = verbinden, 2 = ablösen (DMS, Instandhaltung, SharePoint, Zeiterfassung, QM gehen in der Plattform auf)
+  const ABS = [1, 2, 3, 4, 5];
+  const MODES = [
+    { lbl: 'Heute: jedes System einzeln', n: '7', t: 'Systeme, Logins und Oberflächen, in die sich jede Führungskraft einarbeiten muss.',
+      li: ['Daten liegen verteilt und werden von Hand abgeglichen', 'Jedes System hat eigene Lizenzen und Schulungen', 'Wissen darüber, wo was steht, hängt an Einzelnen'] },
+    { lbl: 'Verbinden: Plattform über Ihren Systemen', n: '1', t: 'Oberfläche für den Alltag. Die bestehenden Systeme laufen weiter und werden im Hintergrund gesteuert.',
+      li: ['Bestehende Investitionen bleiben erhalten', 'Daten werden automatisch zwischen den Systemen abgeglichen', 'Neue Mitarbeitende sind in Tagen statt Wochen arbeitsfähig'] },
+    { lbl: 'Ablösen: Plattform übernimmt Funktionen', n: '2', t: 'Systeme statt sieben – die Plattform bildet Dokumente, Instandhaltung, Qualität und Personal selbst ab, nur das ERP bleibt angebunden.',
+      li: ['Lizenz- und Wartungskosten für Altsysteme entfallen', 'Lücken schließen, wo bisher Excel und Papier herhalten', 'Umfang je Bereich frei wählbar: verbinden, wo es passt, ablösen, wo es sich lohnt'] },
+  ];
+  let mode = -1;
+  function setHub(m) {
+    if (m === mode) return; mode = m;
+    $$('.seg button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.m === m));
+    const on = m > 0;
+    $('#lyB').style.opacity = on ? 0 : 1; $('#coreB').style.opacity = on ? 0 : 1;
+    $('#lyA').style.opacity = on ? 1 : 0; $('#coreA').style.opacity = on ? 1 : 0;
+    $$('#hubSvg .sys').forEach((g, i) => { const abs = m === 2 && ABS.includes(i); g.classList.toggle('gone', abs); });
+    SYS.forEach((_, i) => { const w = $('#w' + i); if (w) w.style.opacity = m === 2 && ABS.includes(i) ? .15 : 1; });
+    const M = MODES[m];
+    $('#coreSub').textContent = m === 2 ? 'ERSETZT 5 SYSTEME' : '+ KI-AGENTEN';
+    $('#hubLbl').textContent = M.lbl; $('#hubNum').textContent = M.n; $('#hubTxt').textContent = M.t;
+    $('#hubList').innerHTML = M.li.map(x => `<li>${x}</li>`).join('');
+    hubOn = on && !reduced; cancelAnimationFrame(hubRaf); if (hubOn) hubRaf = requestAnimationFrame(hubLoop);
+  }
+  $$('.seg button').forEach(b => b.onclick = () => setHub(+b.dataset.m));
+  setHub(0);
+  new IntersectionObserver(([e]) => { if (e.isIntersecting && mode === 0) setTimeout(() => mode === 0 && setHub(1), 1600); }, { threshold: .5 }).observe(svg);
+
+  /* ---------- A2: beide Richtungen ---------- */
+  const biRun = () => {
+    const seq = [['pkOut', 'go', 0], ['pkOut2', 'go', 900], ['biSend', 'on', 400], ['pkBack2', 'ret', 3400], ['pkBack', 'ret', 4300], ['biBack', 'on', 4700]];
+    ['biSend', 'biBack'].forEach(id => $('#' + id).classList.remove('on'));
+    seq.forEach(([id, cls, t]) => setTimeout(() => { const el = $('#' + id); el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }, reduced ? 0 : t));
+  };
+  let biTimer = null;
+  new IntersectionObserver(([e]) => { clearInterval(biTimer); if (e.isIntersecting) { biRun(); if (!reduced) biTimer = setInterval(biRun, 8000); } }, { threshold: .4 }).observe($('#biFlow'));
+
+  /* ---------- B: Agenten ---------- */
+  const AG = [
+    { t: 'Qualifizierung', s: 'Schulungen, Einweisungen, Qualifikationsmatrix', ask: 'Wer darf nächste Woche an Linie 3 eingesetzt werden?',
+      log: [['Schichtplan KW 3 gelesen', 'Zeiterfassung'], ['Qualifikationsmatrix abgeglichen', 'SharePoint'], ['2 Einweisungen laufen in 14 Tagen ab', 'DMS'], ['Schulungstermine vorgeschlagen', 'Kalender']],
+      res: '14 Mitarbeitende freigegeben, 2 Nachschulungen terminiert – Schichtleitung informiert.' },
+    { t: 'Audits & Dokumentation', s: 'Nachweise, Versionen, Abweichungen', ask: 'Bereite die Unterlagen für das Audit im März vor.',
+      log: [['Arbeitsanweisungen auf aktuelle Version geprüft', 'DMS'], ['Schulungsnachweise zusammengestellt', 'SharePoint'], ['Prüfprotokolle der letzten 12 Monate', 'QM-System'], ['3 offene Abweichungen gefunden', 'QM-System']],
+      res: 'Auditordner vollständig bis auf 3 Punkte – Verantwortliche und Fristen sind zugewiesen.' },
+    { t: 'Maßnahmenverfolgung', s: 'Aus Besprechungen, Audits und Störungen', ask: 'Was ist bei den Maßnahmen aus dem letzten Audit offen?',
+      log: [['Maßnahmen aus Auditbericht erfasst', 'DMS'], ['Status bei Verantwortlichen abgefragt', 'E-Mail'], ['Instandhaltungsauftrag verknüpft', 'Instandhaltung'], ['2 Maßnahmen überfällig – Eskalation', 'Regeltermin']],
+      res: '9 von 12 erledigt, 1 in Arbeit, 2 überfällig – automatisch auf die Agenda der Wochenrunde gesetzt.' },
+    { t: 'Projekt- & Budgetplanung', s: 'Meilensteine, Budget, Risiken', ask: 'Wie steht das Projekt neue Verpackungslinie?',
+      log: [['Bestellungen und Rechnungen gelesen', 'SAP'], ['Meilensteine mit Projektplan abgeglichen', 'SharePoint'], ['Abnahmetermin Lieferant verschoben', 'E-Mail'], ['Budgetprognose aktualisiert', 'SAP']],
+      res: 'Budget bei 87 % Ausschöpfung im Plan, Meilenstein „Abnahme“ +9 Tage – Risiko für den Anlauf gemeldet.' },
+    { t: 'Ersatzteile', s: 'Bestellvorschläge aus Laufzeit und Bestand', ask: 'Welche Ersatzteile müssen wir jetzt bestellen?',
+      log: [['Laufzeiten und Störmeldungen ausgewertet', 'Anlagen'], ['Lagerbestand und Mindestmengen geprüft', 'SAP'], ['Lieferzeiten abgefragt', 'Lieferantenportal'], ['Bestellvorschlag angelegt', 'SAP']],
+      res: '3 Positionen zur Bestellung vorgeschlagen, u. a. Siegelbacken (Lieferzeit 3 Wochen) – wartet auf Freigabe.' },
+  ];
+  const tabs = $('#agTabs'); let agTimer = [], agI = 0, agAuto = null;
+  tabs.innerHTML = AG.map((a, i) => `<button class="ag-tab" role="tab" type="button" aria-selected="${i === 0}" data-i="${i}"><b>${a.t}</b><span>${a.s}</span></button>`).join('');
+  function runAgent(i) {
+    agI = i; agTimer.forEach(clearTimeout); agTimer = [];
+    $$('.ag-tab').forEach(b => b.setAttribute('aria-selected', +b.dataset.i === i));
+    const a = AG[i]; $('#agName').textContent = 'Agent · ' + a.t; $('#agAsk').textContent = a.ask;
+    const log = $('#agLog'); log.innerHTML = ''; $('#agRes').innerHTML = '';
+    const step = reduced ? 0 : 900;
+    a.log.forEach(([txt, sys], k) => {
+      agTimer.push(setTimeout(() => {
+        const prev = log.lastElementChild; if (prev) prev.className = 'done';
+        log.insertAdjacentHTML('beforeend', `<li class="busy"><i></i><span class="tx">${txt}</span><span class="sys">${sys}</span></li>`);
+      }, 500 + k * step));
+    });
+    agTimer.push(setTimeout(() => { const l = log.lastElementChild; if (l) l.className = 'done'; $('#agRes').innerHTML = `<div><b>Ergebnis · zur Freigabe</b><p>${a.res}</p></div>`; }, 500 + a.log.length * step + 300));
+  }
+  let agUser = false;
+  $$('.ag-tab').forEach(b => b.onclick = () => { agUser = true; clearInterval(agAuto); runAgent(+b.dataset.i); });
+  new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); if (agUser) return; runAgent(0); if (!reduced) agAuto = setInterval(() => runAgent((agI + 1) % AG.length), 7500); }, { threshold: .35 }).observe(tabs);
+
+  /* ---------- C: Anlagen ---------- */
+  const AS = [['Tunnelofen', 'Hersteller A · Bj. 2016', 'run', 2400, 'Stk/h'], ['Spiralfroster', 'Hersteller B · Bj. 2009', 'run', 2350, 'Stk/h'], ['Schlauchbeutler', 'Hersteller C · Bj. 2021', 'stop', 0, 'Btl/h'], ['Palettierer', 'Hersteller D · Bj. 2013', 'run', 3, 'Pal/h']];
+  function drawAssets() {
+    $('#assets').innerHTML = AS.map(([n, m, st, v, u]) => `<div class="asset ${st}"><i class="st"></i><div><b>${n}</b><small>${m}</small></div><span class="v">${st === 'stop' ? 'Stillstand' : num(v) + ' ' + u}</span></div>`).join('');
+  }
+  drawAssets();
+  setInterval(() => { if (reduced) return; AS.forEach(a => { if (a[2] === 'run') a[3] = a[3] * (0.97 + Math.random() * 0.06); });
+    if (Math.random() < .25) { const s = AS[2]; s[2] = s[2] === 'stop' ? 'run' : 'stop'; s[3] = s[2] === 'run' ? 1860 : 0; } drawAssets(); }, 1800);
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $('#machPart').classList.add('in'); o.disconnect(); } }, { threshold: .3 }).observe($('#machPart'));
+
+  /* ---------- D: Planer ---------- */
+  // Anlagen: Leistung (Pkg/h), Personal je Schicht, Anlagenkosten €/h, Kapazität h/Woche, welche Artikel möglich
+  const LN = [{ n: 'Linie 1', rate: 1200, ma: 6, mc: 95, cap: 80, ok: 'ABCD' }, { n: 'Linie 2', rate: 900, ma: 5, mc: 70, cap: 80, ok: 'ABC' }, { n: 'Linie 3', rate: 650, ma: 4, mc: 55, cap: 80, ok: 'BCD' }];
+  const WAGE = 38, SETUP = 420, OT = 1.3, SAFE = 0.1;
+  const BASE = [{ a: 'A', n: 'Artikel A · 400 g', fc: 52000, st: 9000, bl: 0, note: '' }, { a: 'B', n: 'Artikel B · 350 g', fc: 38000, st: 4000, bl: 2500, note: '2.500 in Prüfung' }, { a: 'C', n: 'Artikel C · 1 kg', fc: 21000, st: 6000, bl: 0, note: '' }, { a: 'D', n: 'Artikel D · 250 g', fc: 16000, st: 1500, bl: 800, note: '800 Nacharbeit' }];
+  let P = BASE.map(o => ({ ...o })), ver = 1, mine = null, best = null;
+  const need = p => Math.max(0, Math.round((p.fc * (1 + SAFE) - (p.st - p.bl)) / 100) * 100);
+  function evalPlan(asg) {
+    const load = LN.map(() => ({ h: 0, n: 0 }));
+    P.forEach((p, i) => { const l = LN[asg[i]], q = need(p); if (q > 0) { load[asg[i]].h += q / l.rate; load[asg[i]].n++; } });
+    let cost = 0;
+    load.forEach((ld, j) => { const l = LN[j], hr = l.ma * WAGE + l.mc; cost += Math.min(ld.h, l.cap) * hr + Math.max(0, ld.h - l.cap) * hr * OT + Math.max(0, ld.n - 1) * SETUP; });
+    return { cost, load };
+  }
+  function optimize() {
+    let b = null; const n = P.length;
+    for (let k = 0; k < LN.length ** n; k++) {
+      const asg = []; let x = k; for (let i = 0; i < n; i++) { asg.push(x % LN.length); x = Math.floor(x / LN.length); }
+      if (asg.some((j, i) => !LN[j].ok.includes(P[i].a))) continue;
+      const e = evalPlan(asg); if (!b || e.cost < b.cost - .01) b = { asg, ...e };
+    }
+    return b;
+  }
+  function render(flash) {
+    best = optimize();
+    if (!mine) mine = best.asg.slice();
+    const me = evalPlan(mine);
+    $('#pt tbody').innerHTML = P.map((p, i) => `<tr><td><b>${p.n}</b>${p.note ? `<span class="flag">${p.note}</span>` : ''}</td><td>${num(p.fc)}</td><td>${num(p.st)}</td><td>${p.bl ? num(p.bl) : '–'}</td><td class="net">${num(need(p))}</td>
+      <td><select data-i="${i}" class="${mine[i] !== best.asg[i] ? 'diff' : ''}" aria-label="Anlage für ${p.n}">${LN.map((l, j) => l.ok.includes(p.a) ? `<option value="${j}" ${mine[i] === j ? 'selected' : ''}>${l.n}</option>` : '').join('')}</select><span class="ai">KI: ${LN[best.asg[i]].n}</span></td></tr>`).join('');
+    $$('#pt select').forEach(s => s.onchange = () => { mine[+s.dataset.i] = +s.value; render(); });
+    $('#lines').innerHTML = LN.map((l, j) => { const ld = me.load[j], pct = ld.h / (l.cap * 1.2) * 100, shifts = Math.ceil(ld.h / 8), over = ld.h > l.cap;
+      return `<div class="ln"><header><b>${l.n}</b><span>${num(l.rate)} Pkg/h · ${l.ma} MA/Schicht</span></header><div class="bar"><i class="${over ? 'over' : ''}" style="width:${Math.min(100, pct)}%"></i></div>
+      <p><span>${num(ld.h)} h von ${l.cap} h${over ? ' · Mehrarbeit' : ''}</span><span>${shifts} Schichten · ${shifts * l.ma} Personaleinsätze</span></p></div>`; }).join('');
+    const dev = me.cost - best.cost;
+    $('#cAi').textContent = eur(best.cost); $('#cMe').textContent = eur(me.cost); $('#cDev').textContent = (dev > 0.5 ? '+' : '') + eur(dev);
+    const box = $('#cDevBox'); box.className = 'dev ' + (dev > 0.5 ? 'bad' : 'good');
+    const diffs = mine.map((m, i) => m !== best.asg[i] ? P[i].a : null).filter(Boolean);
+    $('#why').textContent = dev > 0.5
+      ? `Bewusste Abweichung bei Artikel ${diffs.join(', ')}: ${eur(dev)} Mehrkosten pro Woche – z. B. durch Mehrarbeit oder zusätzliche Rüstvorgänge. Grund dokumentieren?`
+      : flash ? `Forecast V${ver} eingerechnet – die KI hat die Belegung neu berechnet.` : 'Ihr Plan entspricht dem KI-Vorschlag. Ändern Sie eine Anlage, um die Kostenwirkung zu sehen.';
+  }
+  $('#fcNew').onclick = () => {
+    ver++; $('#fcVer').textContent = 'V' + ver;
+    P.forEach((p, i) => { p.fc = Math.round(BASE[i].fc * (0.82 + Math.random() * 0.4) / 100) * 100; });
+    render(true);
+  };
+  $('#toAi').onclick = () => { mine = best.asg.slice(); render(); };
+  render();
+}
+
+{
+  const t = document.getElementById('kiToggle'), m = document.getElementById('kiMore');
+  const set = o => { m.classList.toggle('open', o); t.setAttribute('aria-expanded', o); t.querySelector('.lbl').textContent = o ? 'Beispielprojekt schließen' : 'Beispielprojekt ansehen'; };
+  t.addEventListener('click', () => set(!m.classList.contains('open')));
+  document.getElementById('kiClose').addEventListener('click', () => { set(false); t.scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+}
+
+</script>
+<script>
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -844,7 +1399,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     ['Projekte identifizieren', 'Wo liegt das Potenzial, und was lohnt sich wirklich?', ['Potenziale in Leistung, Qualität und Kosten bewerten', 'Projekte nach Nutzen, Aufwand und Reihenfolge ordnen', 'Entscheidungsvorlage für die Geschäftsleitung'], 'Eine priorisierte Projektliste mit belastbarem Business Case.'],
     ['Neuausrichtung begleiten', 'Wenn sich der Betrieb verändern muss.', ['Wachstum, neue Linien und neue Produkte', 'Umstrukturierung von Produktion und Organisation', 'Übergänge bei Nachfolge oder Eigentümerwechsel'], 'Veränderung mit Plan – ohne dass der Betrieb aus dem Tritt kommt.'],
     ['Projekte übernehmen & durchsteuern', 'Projektleitung oder Interim, bis das Ergebnis steht.', ['Projektleitung für Anläufe, Umbauten und Einführungen', 'Verantwortung auf Zeit in der Produktion', 'Steuerung von Team, Budget, Terminen und Lieferanten'], 'Ein Projekt, das ankommt – mit einem Verantwortlichen, der durchzieht.'],
-    ['Digitalisierung mit Augenmaß', 'Wo Daten wirklich helfen, und nur dort.', ['Maschinendaten und Kennzahlen live an der Linie', 'Wissen und Anweisungen für alle Schichten verfügbar', 'KI-Anwendungen aus Ihren eigenen Daten'], 'Digitale Werkzeuge, die im Alltag genutzt werden – herstellerunabhängig.'],
+    ['Digitalisierung mit Augenmaß', 'Wo Daten wirklich helfen, und nur dort.', ['Maschinendaten und Kennzahlen live an der Linie', 'Wissen und Anweisungen für alle Schichten verfügbar', 'KI-Anwendungen aus Ihren eigenen Daten'], 'Digitale Werkzeuge, die im Alltag genutzt werden – umgesetzt mit den passenden Partnern.'],
   ];
   const sl = $('#svcList');
   sl.innerHTML = SV.map(([t, k, li, r], i) => `<div class="svc${i === 0 ? ' open' : ''}" data-reveal style="--d:${i % 4}">
@@ -916,47 +1471,6 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     const t = $('#fTopic'); t.selectedIndex = [3, 0, 2, 1][+b.dataset.i];
   }));
   showD(0, false);
-
-  const dash = $('#dash');
-  const chart = $('#dChart'); let series = Array.from({ length: 48 }, (_, i) => 1200 + Math.sin(i / 4) * 45 + Math.random() * 30);
-  function drawChart() {
-    const W = 600, H = 170, min = 1050, max = 1350, X = i => i / (series.length - 1) * W, Y = v => H - 10 - (v - min) / (max - min) * (H - 30);
-    const pts = series.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' ');
-    const ty = Y(1250);
-    chart.innerHTML = `<defs><linearGradient id="cg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9acd7c" stop-opacity=".3"/><stop offset="1" stop-color="#9acd7c" stop-opacity="0"/></linearGradient></defs>
-      ${[0, 1, 2, 3].map(k => `<line x1="0" x2="${W}" y1="${20 + k * 45}" y2="${20 + k * 45}" stroke="rgba(243,240,232,.06)"/>`).join('')}
-      <line x1="0" x2="${W}" y1="${ty}" y2="${ty}" stroke="rgba(243,240,232,.35)" stroke-dasharray="6 6"/>
-      <text x="${W - 4}" y="${ty - 6}" text-anchor="end" font-family="JetBrains Mono" font-size="11" fill="rgba(243,240,232,.5)">ZIEL 1.250</text>
-      <polygon points="0,${H} ${pts} ${W},${H}" fill="url(#cg)"/>
-      <polyline points="${pts}" fill="none" stroke="#9acd7c" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-      <circle cx="${W}" cy="${Y(series.at(-1))}" r="5" fill="#9acd7c"/>`;
-  }
-  drawChart();
-  const feed = $('#feed');
-  const EV = [['ok', 'Formatwechsel abgeschlossen – 11 min'], ['warn', 'Stillstand Verpackung: Folienriss'], ['ok', 'Schicht im Ziel: 103 %'], ['ok', 'Linie 2 wieder in Produktion'], ['warn', 'Ausschuss Prüfung leicht erhöht'], ['ok', 'Qualitätsprüfung i. O.']];
-  let evi = 0, stopMin = 14, dashTimer = null;
-  // Simulierte Uhr der Spätschicht (14–22 Uhr), unabhängig von der echten Uhrzeit
-  let simMin = 18 * 60 + 37;
-  function addEv() {
-    const [k, t] = EV[evi++ % EV.length];
-    simMin += 4 + Math.floor(Math.random() * 9); if (simMin > 21 * 60 + 50) simMin = 14 * 60 + 12 + Math.floor(Math.random() * 20);
-    const now = { getHours: () => Math.floor(simMin / 60), getMinutes: () => simMin % 60 };
-    const el = document.createElement('div'); el.className = 'ev' + (k === 'warn' ? ' warn' : '');
-    el.innerHTML = `<i></i>${t}<time>${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}</time>`;
-    feed.prepend(el); while (feed.children.length > 3) feed.lastChild.remove();
-    if (k === 'warn' && t.startsWith('Stillstand')) { stopMin += 3; $('#dStop').textContent = stopMin + ' min'; $('#dStopTile').classList.add('alert'); setTimeout(() => $('#dStopTile').classList.remove('alert'), 3500); }
-  }
-  function tickDash() {
-    const v = series.at(-1) * .7 + (1250 + Math.sin(Date.now() / 4000) * 40 + (Math.random() - .5) * 50) * .3;
-    series.push(v); series.shift(); drawChart();
-    $('#dOut').textContent = fmt(v);
-    const diff = (v / 1250 - 1) * 100, t = $('#dOutT');
-    t.textContent = (diff >= 0 ? '▲ ' : '▼ ') + fmt(Math.abs(diff), 1) + ' % zum Ziel'; t.className = diff >= 0 ? 'up' : 'down';
-    $('#dQ').textContent = fmt(.6 + Math.random() * .4, 1) + ' %';
-    if (Math.random() < .3) addEv();
-  }
-  addEv(); addEv(); addEv();
-  new IntersectionObserver(([e]) => { clearInterval(dashTimer); if (e.isIntersecting && !reduced) dashTimer = setInterval(tickDash, 1400); }).observe(dash);
 
   // Zähler
   const cio = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; cio.unobserve(e.target);
