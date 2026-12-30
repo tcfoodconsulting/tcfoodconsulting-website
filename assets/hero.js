@@ -546,6 +546,7 @@ function init() {
   function onScroll() { scrollK = Math.min(1, Math.max(0, scrollY / (hero.offsetHeight || 1))); }
   addEventListener('scroll', onScroll, { passive: true });
 
+  let started = false;
   function resize() {
     const w = hero.clientWidth, h = hero.clientHeight;
     renderer.setSize(w, h, false);
@@ -564,7 +565,7 @@ function init() {
   resize();
 
   // ---------- Loop ----------
-  let running = true, looping = false, started = false, last = performance.now(), panelT = 0, t = 0, slowSum = 0, slowN = 0;
+  let running = true, looping = false, last = performance.now(), panelT = 0, t = 0, slowSum = 0, slowN = 0;
   const kick = () => { if (started && running && !looping) { looping = true; last = performance.now(); requestAnimationFrame(frame); } };
   new IntersectionObserver(([e]) => { running = e.isIntersecting; kick(); }).observe(hero);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) last = performance.now(); });
@@ -614,7 +615,7 @@ function init() {
 
   const start = () => {
     drawPanels();
-    if (reduced) { for (let i = 0; i < 660; i++) { story(1 / 30, i / 30); stepProducts(st.speed / 30, 1 / 30); } drawPanels(); } // Standbild statt Animation
+    if (reduced) { for (let i = 0; i < 660; i++) { story(1 / 30, i / 30); stepProducts(st.speed / 30, 1 / 30); } amberPulse = scanPulse = 0; st.q = 99.2; kpi.rate = 1248; kpi.history = kpi.history.map((v, i) => i < 16 ? v : 1248 - 150 * Math.exp(-(i - 16) / 5)); drawPanels(); } // Standbild statt Animation
     started = true; kick();
     requestAnimationFrame(() => canvas.classList.add('ready'));
   };
