@@ -324,7 +324,7 @@ function init() {
   const seg = [[0, T_IN[0], HOME, stops[0].p], [T_OK[0] + .8, T_IN[1], stops[0].p, stops[1].p], [T_OK[1] + .8, T_IN[2], stops[1].p, stops[2].p], [T_BACK, T_END - 1, stops[2].p, HOME]];
   drawBoard(false);
   function story(dt, tt) {
-    st.t += dt; if (st.t >= T_END) { st.t = 0; }
+    st.t += dt; if (st.t >= T_END) { st.t = 0; kpi.rate = 1090; kpi.history = kpi.history.map((_, i) => 1085 + Math.sin(i * 1.7) * 26 + Math.sin(i / 2.3) * 24); }
     const s = st.t; st.active = -1; for (let i = 0; i < 3; i++) if (s >= T_IN[i] - 1.2 && s < T_OK[i]) st.active = i;
     T_OK.forEach((v, i) => { const ok = s >= v; if (ok !== st.ok[i]) { st.ok[i] = ok; st.dirty = true; pins[i].material.map = pinTex[i][+ok]; if (i === 0) drawBoard(ok); if (ok) { pins[i].userData.pop = 1; spawn(pins[i].position, 1, C_MINT, 16); } } });
     // Gehen und Drehen
@@ -556,7 +556,15 @@ function init() {
       camera.fov = 34;
     } else {
       camera.setViewOffset(w, h, -w * 0.07, -h * (w / h < 0.6 ? 0.335 : 0.24), w, h);
-      camera.fov = w / h < 0.7 ? 58 : 46;
+      camera.fov = w / h < 0.7 ? 2 * Math.atan(Math.tan(29 * Math.PI / 180) * Math.max(1, 0.41 * h / w)) * 180 / Math.PI : 46;
+      // Obere Tafelkante immer unter den Button legen, egal wie hoch das Display ist
+      const cta = hero.querySelector('.hero-cta');
+      if (cta && w / h < 0.7) {
+        camera.position.copy(camBase); camera.lookAt(target); camera.clearViewOffset(); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+        const top = Math.min(...[[P1X - 2.2, P1Y + 1.4, -0.6], [P1X + 2.2, P1Y + 1.4, -0.6]].map(c => (1 - new THREE.Vector3(...c).project(camera).y) / 2 * h));
+        const want = cta.getBoundingClientRect().bottom - hero.getBoundingClientRect().top + 26;
+        camera.setViewOffset(w, h, -w * 0.07, top - want, w, h);
+      }
     }
     camera.updateProjectionMatrix();
     if (reduced && started) renderer.render(scene, camera);
