@@ -117,11 +117,14 @@ main:focus{outline:none}
   .nav .links a.btn{color:var(--ink)!important}
   .links .btn{font-family:var(--sans);font-size:16px;margin-top:10px}
   .menu-open .links{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .35s}
+  @media (max-height:560px){.links{justify-content:flex-start;gap:8px;padding:78px 0 16px;overflow-y:auto}.links a{font-size:26px;line-height:1.25}.links .btn{margin-top:4px}}
   .menu-btn{display:block;position:relative;z-index:2}
-  .menu-open .menu-btn{color:var(--paper);border-color:var(--line-d)}
+  .menu-open .nav{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:transparent!important;border-color:transparent!important;transform:none!important;transition:none}
+  .menu-open .nav .menu-btn{color:var(--paper);border-color:var(--line-d)}
   .menu-open .menu-btn span:first-child{transform:translateY(2.75px) rotate(45deg)}
   .menu-open .menu-btn span:last-child{transform:translateY(-2.75px) rotate(-45deg)}
   .menu-open .brand{color:var(--paper)!important;position:relative;z-index:2}
+  .menu-open .brand .wm b i{color:var(--mint)!important}
 }
 
 /* HERO */
@@ -148,8 +151,6 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
 .live-chip b{color:var(--paper);font-weight:600;font-size:13px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(154,205,124,.6);animation:ping 2s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 10px rgba(154,205,124,0)}100%{box-shadow:0 0 0 0 rgba(154,205,124,0)}}
-.scroll-hint{position:absolute;left:50%;bottom:28px;z-index:2;width:1px;height:46px;background:linear-gradient(var(--muted-d),transparent);overflow:hidden}
-.scroll-hint::after{content:"";position:absolute;left:0;top:-20px;width:1px;height:20px;background:var(--mint);animation:drip 2.2s infinite var(--ease)}
 @keyframes drip{to{top:46px}}
 @media (max-width:820px),(max-aspect-ratio:1/1) and (max-width:1100px){
   .live-chip{font-size:11px;white-space:nowrap;padding:10px 14px}
@@ -162,7 +163,6 @@ h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform 
   .hero-cta .btn{padding:14px 22px}
   .facts{display:none}
   .hero-cta .btn-ghost{display:none}
-  .scroll-hint{display:none}
   .hero-meta .wrap{justify-content:center}
 }
 
@@ -657,6 +657,9 @@ form{display:grid;gap:14px}
 .f select{padding-top:24px;background-image:linear-gradient(45deg,transparent 50%,var(--muted-d) 50%),linear-gradient(135deg,var(--muted-d) 50%,transparent 50%);background-position:calc(100% - 22px) 55%,calc(100% - 16px) 55%;background-size:6px 6px;background-repeat:no-repeat}
 .f select option{background:var(--navy);color:var(--paper)}
 .f input:focus,.f textarea:focus,.f select:focus{border-color:var(--mint);background:rgba(154,205,124,.05)}
+.f input[aria-invalid=true]{border-color:#ffb547}
+.f-err{color:#ffb547;font-size:14px;margin:8px 0 0 19px}
+.f-err:empty{display:none}
 .f label{position:absolute;left:19px;top:8px;font-size:11px;letter-spacing:.01em;color:#c7cec4;pointer-events:none;font-weight:600}
 .form-note{font-size:13px;color:var(--muted-d)}
 form .btn{justify-self:start;margin-top:4px}
@@ -746,7 +749,6 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       </div>
     </div>
   </div>
-  <div class="scroll-hint" aria-hidden="true"></div>
 </section>
 
 <div class="marquee" aria-hidden="true">
@@ -795,7 +797,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
   <div class="wrap">
     <span class="eyebrow" data-reveal>Ziele</span>
     <h2 id="hebel-h" data-reveal style="--d:1">Woran Sie den Erfolg<br><em>messen können.</em></h2>
-    <p class="lead" data-reveal style="--d:2">Am Ende zählt nicht die Methode, sondern was in Ihrer Produktion ankommt. Jede Leistung zahlt auf mindestens eines dieser drei Ziele ein.</p>
+    <p class="lead" data-reveal style="--d:2">Am Ende zählt nicht die Methode, sondern was in Ihrer Produktion ankommt.</p>
     <div class="lever-grid">
       <article class="lever tilt" data-reveal style="--d:1">
         <div class="lever-viz" aria-hidden="true">
@@ -804,7 +806,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <span class="num">Leistung</span>
         <h3>Mehr Output.</h3>
         <p>Aus der vorhandenen Linie, mit der vorhandenen Mannschaft. Ohne dass die Qualität darunter leidet.</p>
-        <ul><li>Engpässe und Stillstände sichtbar machen und abstellen</li><li>Neue Anlagen und Linien in den Regelbetrieb bringen</li><li>Rüst- und Anlaufzeiten verkürzen, Übergaben ordnen</li><li>Tagesziele, an denen sich jede Schicht messen kann</li></ul>
+        <ul><li>Engpässe und Stillstände sichtbar machen und abstellen</li><li>Neue Anlagen und Linien in den Regelbetrieb bringen</li><li>Rüst- und Anlaufzeiten verkürzen, Übergaben ordnen</li></ul>
         <div class="when"><b>Typisch, wenn</b>die Nachfrage da ist, die Produktion aber nicht hinterherkommt oder eine neue Linie ihre Leistung nicht bringt.</div>
       </article>
       <article class="lever tilt" data-reveal style="--d:2">
@@ -814,7 +816,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <span class="num">Qualität</span>
         <h3>Weniger Ausschuss.</h3>
         <p>Gleichbleibende Qualität in jeder Schicht, auf die sich Ihre Kunden verlassen können. Und weniger Verlust, der Ihre Marge kostet.</p>
-        <ul><li>Ursachen für Ausschuss und Reklamationen finden statt Symptome bekämpfen</li><li>Arbeitsweisen, die in jeder Schicht gleich gelebt werden</li><li>Prüfungen dort, wo sie Fehler wirklich verhindern</li><li>Audits gezielt vorbereiten</li></ul>
+        <ul><li>Ursachen für Ausschuss und Reklamationen finden statt Symptome bekämpfen</li><li>Prüfungen dort, wo sie Fehler wirklich verhindern</li><li>Audits gezielt vorbereiten</li></ul>
         <div class="when"><b>Typisch, wenn</b>Reklamationen zunehmen, ein wichtiger Kunde Druck macht oder ein Audit ansteht.</div>
       </article>
       <article class="lever tilt" data-reveal style="--d:3">
@@ -824,7 +826,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         <span class="num">Stabilität</span>
         <h3>Ruhigere Schichten.</h3>
         <p>Ein Betrieb, der auch dann läuft, wenn Sie nicht danebenstehen: planbar für Sie, verlässlich für Ihre Kunden.</p>
-        <ul><li>Führungskräfte in der Produktion stärken und entlasten</li><li>Wissen aus den Köpfen Einzelner in den Betrieb holen</li><li>Klare Verantwortlichkeiten statt Feuerwehrmodus</li><li>Veränderungen, die im Alltag ankommen</li></ul>
+        <ul><li>Führungskräfte in der Produktion stärken und entlasten</li><li>Wissen aus den Köpfen Einzelner in den Betrieb holen</li><li>Klare Verantwortlichkeiten statt Feuerwehrmodus</li></ul>
         <div class="when"><b>Typisch, wenn</b>der Betrieb an wenigen Personen hängt, etwa bei Wachstum, Nachfolge oder Eigentümerwechsel.</div>
       </article>
     </div>
@@ -840,12 +842,12 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <p class="lead" data-reveal style="--d:2">Vier Sätze, die ich in Betrieben immer wieder höre. Wählen Sie den, der Ihrer Lage am nächsten kommt, und sehen Sie, wie mein erster Schritt bei Ihnen aussähe.</p>
     <div class="diag-grid">
       <div class="quotes" role="tablist" aria-label="Ausgangslagen" data-reveal style="--d:2">
-        <button class="q" role="tab" aria-selected="true" data-i="0"><span class="k">A</span><span class="t">„Die neue Linie steht, aber die Leistung kommt nicht.“</span></button>
-        <button class="q" role="tab" aria-selected="false" data-i="1"><span class="k">B</span><span class="t">„Der Ausschuss frisst unsere Marge.“</span></button>
-        <button class="q" role="tab" aria-selected="false" data-i="2"><span class="k">C</span><span class="t">„Wenn unser Schichtleiter ausfällt, steht alles.“</span></button>
-        <button class="q" role="tab" aria-selected="false" data-i="3"><span class="k">D</span><span class="t">„Wir entscheiden nach Bauchgefühl.“</span></button>
+        <button class="q" role="tab" id="q0" aria-controls="diagPanel" aria-selected="true" tabindex="0" data-i="0"><span class="k">A</span><span class="t">„Die neue Linie steht, aber die Leistung kommt nicht.“</span></button>
+        <button class="q" role="tab" id="q1" aria-controls="diagPanel" aria-selected="false" tabindex="-1" data-i="1"><span class="k">B</span><span class="t">„Der Ausschuss frisst unsere Marge.“</span></button>
+        <button class="q" role="tab" id="q2" aria-controls="diagPanel" aria-selected="false" tabindex="-1" data-i="2"><span class="k">C</span><span class="t">„Wenn unser Schichtleiter ausfällt, steht alles.“</span></button>
+        <button class="q" role="tab" id="q3" aria-controls="diagPanel" aria-selected="false" tabindex="-1" data-i="3"><span class="k">D</span><span class="t">„Wir entscheiden nach Bauchgefühl.“</span></button>
       </div>
-      <div class="answer" role="tabpanel" aria-live="polite" data-reveal style="--d:3">
+      <div class="answer" role="tabpanel" id="diagPanel" aria-labelledby="q0" aria-live="polite" data-reveal style="--d:3">
         <div class="answer-body" id="answer"></div>
       </div>
     </div>
@@ -859,7 +861,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div>
       <span class="eyebrow" data-reveal>Grundsatz</span>
       <h2 id="audit-h" data-reveal style="--d:1">Audits von Anfang<br>an mitgedacht.</h2>
-      <p class="lead" data-reveal style="--d:2">Jede Veränderung wird mit Blick auf die Audit-Anforderungen umgesetzt und dokumentiert. Lebensmittelsicherheit und Nachweise sind kein Nachgedanke, sondern Teil der Lösung.</p>
+      <p class="lead" data-reveal style="--d:2">Jede Veränderung wird mit Blick auf die Audit-Anforderungen umgesetzt und dokumentiert.</p>
       <div class="std" data-reveal style="--d:3"><span>IFS Food</span><span>BRCGS</span><span>HACCP</span><span>QM-Dokumentation</span><span>Arbeitssicherheit</span></div>
     </div>
     <ul class="checks" id="checks" data-reveal style="--d:2">
@@ -882,7 +884,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <ol class="role">
       <li><span>01</span><b>Bedarf &amp; Lastenheft</b><p>Was soll das System leisten? Aus Sicht von Produktion, Qualität, Technik und Planung.</p></li>
       <li><span>02</span><b>Partnerauswahl</b><p>Software, SAP-Spezialisten, Anlagenanbindung: aus meinem Netzwerk geprüfter Partner.</p></li>
-      <li><span>03</span><b>Projektsteuerung</b><p>Termine, Budget, Schnittstellen und Abnahmen. Ein Verantwortlicher für alle Gewerke.</p></li>
+      <li><span>03</span><b>Projektsteuerung</b><p>Termine, Budget, Schnittstellen und Abnahmen.</p></li>
       <li><span>04</span><b>Einführung an der Linie</b><p>Schulung, Begleitung im Schichtbetrieb, bis das System im Alltag genutzt wird.</p></li>
     </ol>
     <p class="ki-note">Mit welchen Partnern ich arbeite und wie, lege ich Ihnen offen.</p>
@@ -911,7 +913,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
       <div class="about-text">
         <p class="big" data-reveal>Ich kenne Produktion nicht aus Präsentationen, sondern aus dem Alltag: Schichtpläne, Anläufe, Reklamationen, Personalausfälle. Und die Frage, wie ein Betrieb trotzdem verlässlich liefert.</p>
         <p data-reveal>Angefangen habe ich an der Maschine, heute verantworte ich ganze Produktionen. Was ich dabei gelernt habe: Den Unterschied macht nicht die nächste Methode, sondern klare Führung, ehrliche Zahlen und Abläufe, die jede Schicht gleich gut hinbekommt.</p>
-        <p data-reveal>Mit TC Food Consulting begleite ich <strong>ausgewählte Mandate</strong>: pragmatisch, direkt und mit Verantwortung für das Ergebnis, nicht nur für die Empfehlung. Sie sprechen immer mit mir, nicht mit einem wechselnden Beraterteam.</p>
+        <p data-reveal>Mit TC Food Consulting begleite ich <strong>ausgewählte Mandate</strong> und übernehme Verantwortung für das Ergebnis, nicht nur für die Empfehlung. Sie sprechen immer mit mir, nicht mit einem wechselnden Beraterteam.</p>
         <div class="timeline" id="timeline">
           <i class="tl-bar" id="tlBar"></i>
           <div class="tl"><span>Der Anfang</span><b>Mit 15 die eigene kleine Lebensmittelmarke</b><p>Vegane Cookies, selbst produziert und an Cafés, Onlineshops und den Handel verkauft.</p></div>
@@ -919,9 +921,6 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
           <div class="tl"><span>Die Führung</span><b>Stellv. Produktionsleitung, dann Produktionsleitung</b><p>Führung von 250 Mitarbeitenden im Mehrschichtbetrieb: Anläufe neuer Linien, Shopfloor-Management, Führungskräfteentwicklung, Audits.</p></div>
           <div class="tl"><span>Die Digitalisierung</span><b>Daten an die Linie</b><p>Maschinendaten, Live-Kennzahlen und KI-Anwendungen im laufenden Produktionsbetrieb aufgebaut.</p></div>
           <div class="tl now"><span>Heute</span><b>TC Food Consulting</b><p>Analysen und Projekte für Lebensmittelbetriebe deutschlandweit, mit Schwerpunkt Bayern.</p></div>
-        </div>
-        <div class="principles" data-reveal>
-          <span>Ein Ansprechpartner</span><span>Ergebnis vor Empfehlung</span><span>Klein starten, dann skalieren</span><span>Ehrliche Zahlen</span>
         </div>
       </div>
     </div>
@@ -934,17 +933,17 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <span class="eyebrow" data-reveal>Zusammenarbeit</span>
     <h2 id="ablauf-h" data-reveal style="--d:1">Drei Wege,<br><em>zusammenzuarbeiten.</em></h2>
     <div class="forms">
-      <article class="form-card" data-reveal style="--d:1"><span class="mono">Kompakt</span><h3>Analyse vor Ort</h3><p>Einige Tage in Ihrer Produktion: Technik, Abläufe und Gespräche mit Ihren Mitarbeitenden. Am Ende steht ein klares Bild mit Prioritäten.</p><b>Ergebnis: Bericht und Maßnahmenplan</b></article>
+      <article class="form-card" data-reveal style="--d:1"><span class="mono">Kompakt</span><h3>Analyse vor Ort</h3><p>Einige Tage in Ihrer Produktion: Technik, Abläufe und Gespräche mit Ihren Mitarbeitenden.</p><b>Ergebnis: Bericht und Maßnahmenplan</b></article>
       <article class="form-card" data-reveal style="--d:2"><span class="mono">Begleitend</span><h3>Projekt mit Ihrem Team</h3><p>Shopfloor-Management, Führungskräfteentwicklung oder Neuausrichtung, erarbeitet mit Ihren Leuten in festem Rhythmus vor Ort.</p><b>Ergebnis: ein System, das Ihr Team trägt</b></article>
-      <article class="form-card featured" data-reveal style="--d:3"><span class="mono">Verantwortlich</span><h3>Projektleitung</h3><p>Ich übernehme die Leitung eines Projekts und steuere es durch: Team, Termine, Budget und Lieferanten, bis das Ergebnis steht.</p><b>Ergebnis: ein Projekt, das ankommt</b></article>
+      <article class="form-card featured" data-reveal style="--d:3"><span class="mono">Verantwortlich</span><h3>Projektleitung</h3><p>Ich übernehme die Leitung eines Projekts und steuere es durch: Team, Termine, Budget und Lieferanten.</p><b>Ergebnis: ein Projekt, das ankommt</b></article>
     </div>
     <h3 class="sub-h" data-reveal>So läuft der Start</h3>
     <div class="proc" id="proc" style="margin-top:40px">
       <div class="proc-line"><i></i></div>
       <div class="p-step" style="--d:0"><div class="n">01</div><h3>Kennenlernen</h3><p>Ein unverbindliches Gespräch: Wo drückt es, was soll sich ändern, passt das zusammen? Ehrlich und ohne Verkaufsdruck.</p><span class="dur">45 Minuten · kostenfrei</span><br><a class="dur-link" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Qmzmb-kZNt8gAhydH_1IpEK6afRLED3SMPdJJyBZCfti8vBK7M1dum__k2LEmJV7hkCRLUW6P" target="_blank" rel="noopener">Termin wählen →</a></div>
-      <div class="p-step" style="--d:1"><div class="n">02</div><h3>Blick in die Produktion</h3><p>Ich schaue mir Ihre Abläufe vor Ort an, spreche mit Ihren Leuten und finde die Stellen mit der größten Wirkung.</p><span class="dur">vor Ort</span></div>
+      <div class="p-step" style="--d:1"><div class="n">02</div><h3>Blick in die Produktion</h3><p>Ich schaue mir Ihre Abläufe vor Ort an, spreche mit Ihren Leuten und finde die Stellen mit der größten Wirkung.</p></div>
       <div class="p-step" style="--d:2"><div class="n">03</div><h3>Plan mit Prioritäten</h3><p>Sie bekommen einen klaren Plan: was zuerst angegangen wird, was es bringen soll und woran wir den Fortschritt messen.</p><span class="dur">schriftlich, mit Rahmen</span></div>
-      <div class="p-step" style="--d:3"><div class="n">04</div><h3>Umsetzung</h3><p>Gemeinsam mit Ihren Führungskräften, bis es im Alltag läuft. Danach übernehmen Ihre Leute, ich steuere und prüfe.</p><span class="dur">im Rhythmus Ihres Betriebs</span></div>
+      <div class="p-step" style="--d:3"><div class="n">04</div><h3>Umsetzung</h3><p>Gemeinsam mit Ihren Führungskräften, bis es im Alltag läuft. Danach übernehmen Ihre Leute, ich steuere und prüfe.</p></div>
     </div>
   </div>
 </section>
@@ -959,11 +958,9 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     <div data-reveal style="--d:2">
       <details><summary>Für welche Betriebe passt das?<span class="pm"></span></summary><div class="a">Für mittelständische Lebensmittelbetriebe mit eigener Produktion, grob 50 bis 500 Mitarbeitende, deutschlandweit mit Schwerpunkt Bayern. Ob Backwaren, Tiefkühl oder Feinkost ist zweitrangig. Wichtig ist eine Produktion, die mehr leisten, gleichmäßiger liefern oder ruhiger laufen soll.</div></details>
       <details><summary>Geht es auch ohne Digitalisierung?<span class="pm"></span></summary><div class="a">Ja. Der größte Teil meiner Arbeit hat mit Abläufen, Führung und Organisation zu tun. Digitale Werkzeuge kommen nur dort dazu, wo sie im Alltag wirklich helfen.</div></details>
-      <details><summary>Wie viel Zeit verbringen Sie bei uns im Betrieb?<span class="pm"></span></summary><div class="a">So viel wie nötig, so wenig wie möglich. Am Anfang bin ich häufiger vor Ort, um Abläufe und Leute kennenzulernen. Danach arbeiten wir in einem festen Rhythmus, der zu Ihrem Betrieb passt. Ihre Führungskräfte übernehmen Schritt für Schritt.</div></details>
-      <details><summary>Übernehmen Sie auch die Projektleitung?<span class="pm"></span></summary><div class="a">Ja. Ob Anlauf einer neuen Linie, Einführung von Shopfloor-Management oder Umstrukturierung: Ich übernehme die Verantwortung für das Projekt und steuere es mit Ihrem Team durch, bis das Ergebnis im Alltag angekommen ist.</div></details>
-      <details><summary>Wie berücksichtigen Sie Audit-Anforderungen?<span class="pm"></span></summary><div class="a">Lebensmittelsicherheit und Dokumentation laufen von Anfang an mit: Änderungen werden bewertet, freigegeben, geschult und nachweisbar dokumentiert, ausgerichtet an den Anforderungen von IFS, BRCGS und Ihrem HACCP-Konzept.</div></details>
+      <details><summary>Wie viel Zeit verbringen Sie bei uns im Betrieb?<span class="pm"></span></summary><div class="a">Am Anfang bin ich häufiger vor Ort, um Abläufe und Leute kennenzulernen. Danach arbeiten wir in einem festen Rhythmus, der zu Ihrem Betrieb passt. Ihre Führungskräfte übernehmen Schritt für Schritt.</div></details>
       <details><summary>Warum nur ausgewählte Mandate?<span class="pm"></span></summary><div class="a">Weil ich jedes Projekt selbst betreue. Lieber wenige Betriebe richtig als viele halb. Deshalb sage ich Ihnen im Erstgespräch auch offen, ob und wann es passt.</div></details>
-      <details><summary>Was kostet die Zusammenarbeit?<span class="pm"></span></summary><div class="a">Das hängt von Umfang und Dauer des Projekts ab. Im Erstgespräch klären wir Ziele und Rahmen, danach erhalten Sie ein transparentes Angebot mit klar definiertem Leistungsumfang. Maßstab ist dabei immer der wirtschaftliche Nutzen für Ihren Betrieb.</div></details>
+      <details><summary>Was kostet die Zusammenarbeit?<span class="pm"></span></summary><div class="a">Das hängt von Umfang und Dauer des Projekts ab. Im Erstgespräch klären wir Ziele und Rahmen, danach erhalten Sie ein transparentes Angebot mit klar definiertem Leistungsumfang.</div></details>
     </div>
   </div>
 </section>
@@ -989,7 +986,7 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
         </div>
       </div>
       <form id="form" data-reveal style="--d:3" novalidate>
-        <div class="f"><label for="fName">Ihr Name</label><input id="fName" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="fName">Ihr Name</label><input id="fName" name="name" autocomplete="name" required aria-describedby="fNameErr"><p class="f-err" id="fNameErr" role="alert"></p></div>
         <div class="f"><label for="fFirm">Betrieb</label><input id="fFirm" name="firm" autocomplete="organization"></div>
         <div class="f"><label for="fTopic">Worum geht es?</label>
           <select id="fTopic" name="topic"><option>Analyse vor Ort</option><option>Shopfloor-Management</option><option>Führungskräfteentwicklung</option><option>Projektleitung</option><option>Neuausrichtung</option><option>Digitalisierung</option><option>Etwas anderes</option></select></div>
@@ -1146,9 +1143,15 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
     setTimeout(() => { ans.innerHTML = html; ans.classList.remove('swap'); }, 220);
   }
   $$('.q').forEach(b => b.addEventListener('click', () => {
-    $$('.q').forEach(x => x.setAttribute('aria-selected', x === b)); showD(+b.dataset.i);
+    $$('.q').forEach(x => { x.setAttribute('aria-selected', x === b); x.tabIndex = x === b ? 0 : -1; }); $('#diagPanel').setAttribute('aria-labelledby', b.id); showD(+b.dataset.i);
     const t = $('#fTopic'); t.selectedIndex = [3, 0, 2, 1][+b.dataset.i];
   }));
+  $('.quotes').addEventListener('keydown', e => {
+    const q = $$('.q'), i = q.indexOf(document.activeElement); if (i < 0) return;
+    const n = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: q.length - 1 }[e.key];
+    if (n === undefined) return;
+    e.preventDefault(); const t = q[(n + q.length) % q.length]; t.focus(); t.click();
+  });
   showD(0, false);
 
   // Zähler
@@ -1191,10 +1194,11 @@ dialog .x{position:sticky;top:0;float:right;width:40px;height:40px;border-radius
 
   // Kontakt
   $('#copyMail').addEventListener('click', async e => { try { await navigator.clipboard.writeText('info@tcfoodconsulting.de'); e.target.textContent = 'Kopiert ✓'; } catch { e.target.textContent = 'info@tcfoodconsulting.de'; } setTimeout(() => e.target.textContent = 'Adresse kopieren', 2200); });
+  $('#fName').addEventListener('input', e => { if (e.target.value.trim()) { e.target.removeAttribute('aria-invalid'); $('#fNameErr').textContent = ''; } });
   $('#form').addEventListener('submit', e => {
     e.preventDefault();
     const f = e.target, name = f.name.value.trim();
-    if (!name) { f.name.focus(); f.name.parentElement.style.outline = '1px solid #ffb547'; f.name.parentElement.style.borderRadius = '16px'; return; }
+    if (!name) { $('#fNameErr').textContent = 'Bitte tragen Sie Ihren Namen ein.'; $('#fName').setAttribute('aria-invalid', 'true'); $('#fName').focus(); return; }
     const subject = `Anfrage: ${f.topic.value}${f.firm.value ? ', ' + f.firm.value : ''}`;
     const body = `Hallo Herr Clausen,\n\n${f.msg.value || '[Ihre Nachricht]'}\n\nViele Grüße\n${name}${f.firm.value ? '\n' + f.firm.value : ''}`;
     location.href = `mailto:info@tcfoodconsulting.de?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
